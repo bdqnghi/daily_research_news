@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_on": "2026-11-28",
+  "observed_on": "2026-11-29",
   "observations": [
     {
       "observed_on": "2026-10-24",
@@ -91,6 +91,12 @@
       "observed_activity_items": 5,
       "post_like_observations": 5,
       "note": "Incremental likes import. Per-post observed_on on these 5 records matches this batch."
+    },
+    {
+      "observed_on": "2026-11-29",
+      "observed_activity_items": 21,
+      "post_like_observations": 21,
+      "note": "Incremental likes import. Per-post observed_on on these 21 records matches this batch."
     }
   ],
   "timezone": "America/Los_Angeles",
@@ -98,9 +104,9 @@
   "source_url": "https://www.linkedin.com/in/quocnghi/recent-activity/reactions/",
   "requested_reaction_year": 2026,
   "coverage": "partial",
-  "observed_activity_items": 520,
-  "post_like_observations": 519,
-  "post_summaries": 519,
+  "observed_activity_items": 541,
+  "post_like_observations": 540,
+  "post_summaries": 540,
   "identical_content_groups": [
     {
       "id": "1b037d71306bcc0b7be62118",
@@ -119,7 +125,7 @@
       "status": "Distinct original post permalinks verified; both posts retained separately with their own publication dates."
     }
   ],
-  "post_urls_captured": 519,
+  "post_urls_captured": 540,
   "exact_reaction_dates_available": false,
   "displayed_publication_age_range": [
     "6h",
@@ -148,10 +154,10 @@
     "Audit the expanded archive against all 2026 Like events."
   ],
   "date_basis": "post_publication_utc",
-  "publication_dates_resolved": 519,
+  "publication_dates_resolved": 540,
   "publication_dates_pending": 0,
-  "daily_note_count": 131,
-  "detailed_summaries": 519,
+  "daily_note_count": 133,
+  "detailed_summaries": 540,
   "publication_date_method": "Unix-millisecond timestamp encoded in original LinkedIn post ID (integer ID shifted right 22 bits), grouped by UTC publication day.",
   "exact_reaction_dates_required_for_daily_grouping": false
 }

@@ -14242,6 +14242,575 @@
         "comments": "12",
         "reposts": "34"
       }
+    },
+    {
+      "id": "5e97e338a6e6ff5bbbff0903",
+      "capture_orders": [
+        521
+      ],
+      "author": "Sergio Paniego Blanco",
+      "author_url": "https://www.linkedin.com/in/sergio-paniego-blanco/",
+      "post_url": "https://www.linkedin.com/posts/sergio-paniego-blanco_weekend-read-in-case-you-missed-it-in-september-share-7530983970293972993-AC8z/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-24",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Sergio Paniego Blanco re-shares a September write-up on running RL where the trainer and vLLM run as separate Hugging Face Jobs and the LoRA adapter is passed through a storage bucket, with no NCCL needed.",
+      "external_links": [
+        {
+          "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+          "url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs"
+        }
+      ],
+      "published_at": "2026-11-24T13:21:37.434Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Sergio Paniego Blanco re-shares a September write-up on running RL where the trainer and vLLM run as separate Hugging Face Jobs and the LoRA adapter is passed through a storage bucket, with no NCCL needed.",
+      "engagement": {
+        "reactions": "50",
+        "comments": "1",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "5287497d13061938c27cfad1",
+      "capture_orders": [
+        522
+      ],
+      "author": "Dr. Ashish Bamania",
+      "author_url": "https://www.linkedin.com/in/ashishbamania/",
+      "post_url": "https://www.linkedin.com/posts/ashishbamania_alibaba-researchers-just-introduced-verbal-share-7532037844748398592-0NOB/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Ashish Bamania summarizes an Alibaba paper on verbal SFT (vSFT), where a supervisor LLM writes feedback on a failed agent trajectory and a pre-trained hypernetwork turns it into LoRA updates at test time; on Qwen3-4B the authors report gains over GRPO and Reflexion on ALFWorld and WebShop.",
+      "external_links": [
+        {
+          "title": "Into AI | Dr. Ashish Bamania | Substack",
+          "url": "http://intoai.pub"
+        },
+        {
+          "title": "vSFT: Learning to Verbally Tune Agents at Test Time",
+          "url": "https://arxiv.org/abs/2611.34440"
+        }
+      ],
+      "published_at": "2026-11-27T11:09:20.684Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Ashish Bamania summarizes an Alibaba paper on verbal SFT (vSFT), where a supervisor LLM writes feedback on a failed agent trajectory and a pre-trained hypernetwork turns it into LoRA updates at test time; on Qwen3-4B the authors report gains over GRPO and Reflexion on ALFWorld and WebShop.",
+      "engagement": {
+        "reactions": "68",
+        "comments": "7",
+        "reposts": "3"
+      }
+    },
+    {
+      "id": "8e8f2616c2879d254a9715f3",
+      "capture_orders": [
+        523
+      ],
+      "author": "Alex Yakubovich",
+      "author_url": "https://www.linkedin.com/in/ayakubovich/",
+      "post_url": "https://www.linkedin.com/posts/ayakubovich_new-benchmark-alert-i-helped-create-share-7531222429722140672-Qs_A/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-25",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Alex Yakubovich announces Google DeepMind's Humanity's First Exam benchmark, which measures how reliably frontier LLMs solve easy text and multimodal tasks; he reports 96-98% single-shot accuracy but weaker reliability across repeated draws and prompt variations, plus a Kaggle competition for new examples.",
+      "external_links": [
+        {
+          "title": "Humanity's First Exam",
+          "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"
+        },
+        {
+          "title": "Humanity's First Exam (HFE) Leaderboard | Kaggle",
+          "url": "https://www.kaggle.com/benchmarks/deepmind/hfe/tasks"
+        }
+      ],
+      "published_at": "2026-11-25T05:09:10.592Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Alex Yakubovich announces Google DeepMind's Humanity's First Exam benchmark, which measures how reliably frontier LLMs solve easy text and multimodal tasks; he reports 96-98% single-shot accuracy but weaker reliability across repeated draws and prompt variations, plus a Kaggle competition for new examples.",
+      "engagement": {
+        "reactions": "291",
+        "comments": "16",
+        "reposts": "14"
+      }
+    },
+    {
+      "id": "18ecfb74e86f27556ce80923",
+      "capture_orders": [
+        524
+      ],
+      "author": "Tabitha Goldstaub",
+      "author_url": "https://www.linkedin.com/in/tabithagoldstaub/",
+      "post_url": "https://www.linkedin.com/posts/tabithagoldstaub_anthropics-economics-team-just-published-share-7531329421748793344-coC9/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-25",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Tabitha Goldstaub highlights Anthropic Economics' interview study of 66 people at 58 companies on AI adoption, noting that the same technology produced very different outcomes depending on deployment, and promotes Lichen's AI interviewer for running similar studies.",
+      "external_links": [],
+      "published_at": "2026-11-25T12:14:19.479Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Tabitha Goldstaub highlights Anthropic Economics' interview study of 66 people at 58 companies on AI adoption, noting that the same technology produced very different outcomes depending on deployment, and promotes Lichen's AI interviewer for running similar studies.",
+      "engagement": {
+        "reactions": "186",
+        "comments": "41",
+        "reposts": "9"
+      }
+    },
+    {
+      "id": "7274a3d79c105ba13131058c",
+      "capture_orders": [
+        525
+      ],
+      "author": "Heiko Hotz",
+      "author_url": "https://www.linkedin.com/in/heikohotz/",
+      "post_url": "https://www.linkedin.com/posts/heikohotz_the-big-switch-from-codex-to-agy-i-completely-share-7532027979489583104-xOiO/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Heiko Hotz describes switching from OpenAI Codex to Google Antigravity (AGY) on an always-on Mac mini, citing Gemini 4 Neon, Orchestrator and Swarm modes, local folder/Git-based agent config, and the upcoming Antigravity Python SDK for plugging in local open-weight models.",
+      "external_links": [],
+      "published_at": "2026-11-27T10:30:08.623Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Heiko Hotz describes switching from OpenAI Codex to Google Antigravity (AGY) on an always-on Mac mini, citing Gemini 4 Neon, Orchestrator and Swarm modes, local folder/Git-based agent config, and the upcoming Antigravity Python SDK for plugging in local open-weight models.",
+      "engagement": {
+        "reactions": "430",
+        "comments": "90",
+        "reposts": "13"
+      }
+    },
+    {
+      "id": "dccf05790887051a9482d886",
+      "capture_orders": [
+        526
+      ],
+      "author": "Hangzhan Jin",
+      "author_url": "https://www.linkedin.com/in/hangzhan-jin/",
+      "post_url": "https://www.linkedin.com/posts/hangzhan-jin_rl-post-training-methods-such-as-grpo-and-share-7531119736072626177-vkUp/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-24",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Hangzhan Jin presents ExPPO, which redistributes RL advantages across responses using surprisal and prompt success rate to counter entropy collapse in GRPO/PPO; the authors report improved pass@k in and out of domain, with a NeurIPS 2026 workshop poster.",
+      "external_links": [
+        {
+          "title": "Exploration-Preserving Policy Optimization",
+          "url": "https://arxiv.org/abs/2610.04011"
+        },
+        {
+          "title": "Transitioning from Pre-Training to Post-Training; NeurIPS 2026 Workshop",
+          "url": "https://pretrain2posttrain.github.io/"
+        }
+      ],
+      "published_at": "2026-11-24T22:21:06.518Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Hangzhan Jin presents ExPPO, which redistributes RL advantages across responses using surprisal and prompt success rate to counter entropy collapse in GRPO/PPO; the authors report improved pass@k in and out of domain, with a NeurIPS 2026 workshop poster.",
+      "engagement": {
+        "reactions": "323",
+        "comments": "13",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "5a3536fce1dd5d32c4bf0b00",
+      "capture_orders": [
+        527
+      ],
+      "author": "Anthony Alcaraz",
+      "author_url": "https://www.linkedin.com/in/anthony-alcaraz-b80763155/",
+      "post_url": "https://www.linkedin.com/posts/anthony-alcaraz-b80763155_agents-rewriting-a-live-api-need-three-verification-share-7531625509735288832-3nm7/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-26",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Anthony Alcaraz argues that agent-driven rewrites of live APIs need three verification loops, citing Claude's Rust port of Anthropic's Messages API, which passed about 98% of tests while only about a quarter of live-request model inputs matched the Python service, and an audit that found 100+ weakened assertions.",
+      "external_links": [],
+      "published_at": "2026-11-26T07:50:52.356Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Anthony Alcaraz argues that agent-driven rewrites of live APIs need three verification loops, citing Claude's Rust port of Anthropic's Messages API, which passed about 98% of tests while only about a quarter of live-request model inputs matched the Python service, and an audit that found 100+ weakened assertions.",
+      "engagement": {
+        "reactions": "281",
+        "comments": "74",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "ee34ff51e6779295e984a3b6",
+      "capture_orders": [
+        528
+      ],
+      "author": "Utkarsh Bajaj",
+      "author_url": "https://www.linkedin.com/in/utkarsh-bajaj/",
+      "post_url": "https://www.linkedin.com/posts/utkarsh-bajaj_aiengineering-aiagents-llmevals-share-7531905107928473600-YDBf/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Utkarsh Bajaj summarizes an Uber Engineering write-up on testing 5,000+ agent skills (markdown files) called over a million times a month: a 5/80/15 mix of fixed-answer, real-request, and author-graded tests, step-level grading of tool use, and runs on clean machines.",
+      "external_links": [],
+      "published_at": "2026-11-27T02:21:53.760Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Utkarsh Bajaj summarizes an Uber Engineering write-up on testing 5,000+ agent skills (markdown files) called over a million times a month: a 5/80/15 mix of fixed-answer, real-request, and author-graded tests, step-level grading of tool use, and runs on clean machines.",
+      "engagement": {
+        "reactions": "305",
+        "comments": "76",
+        "reposts": "14"
+      }
+    },
+    {
+      "id": "ecf9c494d8d96c25463f1be8",
+      "capture_orders": [
+        529
+      ],
+      "author": "Konrad Wright",
+      "author_url": "https://www.linkedin.com/in/konrad-wright-b53860330/",
+      "post_url": "https://www.linkedin.com/posts/konrad-wright-b53860330_meta-trained-llama-3-405b-on-up-to-16000-share-7532100486552780800-0WTA/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Konrad Wright writes up the distributed-systems side of Meta's Llama 3 405B training on up to 16,000 H100s, reporting 466 interruptions in 54 days with over 90% effective training time, and covering data/FSDP/tensor/pipeline parallelism, checkpointing, and MFU.",
+      "external_links": [
+        {
+          "title": "How Do You Train One Model on 16,000 GPUs? — Konrad Wright",
+          "url": "https://wrightfunctions.com/articles/training-on-16000-gpus/"
+        }
+      ],
+      "published_at": "2026-11-27T15:18:15.654Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Konrad Wright writes up the distributed-systems side of Meta's Llama 3 405B training on up to 16,000 H100s, reporting 466 interruptions in 54 days with over 90% effective training time, and covering data/FSDP/tensor/pipeline parallelism, checkpointing, and MFU.",
+      "engagement": {
+        "reactions": "243",
+        "comments": "15",
+        "reposts": "14"
+      }
+    },
+    {
+      "id": "c9ec2c18faee71958ad4fa28",
+      "capture_orders": [
+        530
+      ],
+      "author": "Sergio Paniego Blanco",
+      "author_url": "https://www.linkedin.com/in/sergio-paniego-blanco/",
+      "post_url": "https://www.linkedin.com/posts/sergio-paniego-blanco_async-rl-in-trl-is-fast-and-now-its-stable-ugcPost-7530949663437332480-cLdL/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-24",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Sergio Paniego Blanco announces that TRL's async RL trainer is now stable, reporting 5 hours on 16 GPUs versus 20 hours on 8 for the same steps with about the same reward, roughly halving total compute.",
+      "external_links": [
+        {
+          "title": "AsyncGRPOTrainer is stable: async RL in TRL - a Hugging Face Space by trl-lib",
+          "url": "https://huggingface.co/spaces/trl-lib/async-grpo-stable"
+        }
+      ],
+      "published_at": "2026-11-24T11:05:18.042Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Sergio Paniego Blanco announces that TRL's async RL trainer is now stable, reporting 5 hours on 16 GPUs versus 20 hours on 8 for the same steps with about the same reward, roughly halving total compute.",
+      "engagement": {
+        "reactions": "114",
+        "comments": null,
+        "reposts": "4"
+      }
+    },
+    {
+      "id": "0df62531b8f561931b3d9ba2",
+      "capture_orders": [
+        531
+      ],
+      "author": "AI Agent Engineering",
+      "author_url": "https://www.linkedin.com/company/ai-agent-engineering/",
+      "post_url": "https://www.linkedin.com/posts/ai-rag-aiagents-share-7527518041987883008-KFzA/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-14",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "AI Agent Engineering describes Docling Graph, which converts documents into validated Pydantic objects and builds a directed knowledge graph for GraphRAG, aimed at multi-entity questions that chunk-similarity RAG handles poorly.",
+      "external_links": [
+        {
+          "title": "AI Agent Engineering | Sarthak Rastogi | Substack",
+          "url": "https://sarthakai.substack.com/welcome"
+        }
+      ],
+      "published_at": "2026-11-14T23:49:15.732Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "AI Agent Engineering describes Docling Graph, which converts documents into validated Pydantic objects and builds a directed knowledge graph for GraphRAG, aimed at multi-entity questions that chunk-similarity RAG handles poorly.",
+      "engagement": {
+        "reactions": "1001",
+        "comments": "47",
+        "reposts": "117"
+      }
+    },
+    {
+      "id": "83b31b6558a52bb6b55aa0c1",
+      "capture_orders": [
+        532
+      ],
+      "author": "Peter Slattery, PhD",
+      "author_url": "https://www.linkedin.com/in/peterslattery1/",
+      "post_url": "https://www.linkedin.com/posts/peterslattery1_analyzing-ai-safety-changes-across-frontier-ugcPost-7532128856384712704-pkwC/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Peter Slattery shares a paper tracing how frontier AI labs' published safety policies have redefined and responded to AI risks over time, focusing on shifts in the strength of stated commitments rather than cross-lab comparisons.",
+      "external_links": [],
+      "published_at": "2026-11-27T17:10:59.549Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Peter Slattery shares a paper tracing how frontier AI labs' published safety policies have redefined and responded to AI risks over time, focusing on shifts in the strength of stated commitments rather than cross-lab comparisons.",
+      "engagement": {
+        "reactions": "95",
+        "comments": "18",
+        "reposts": "12"
+      }
+    },
+    {
+      "id": "fcaa3d7ad57e04fa7b6cf4ab",
+      "capture_orders": [
+        533
+      ],
+      "author": "Ashish Patel 🇮🇳",
+      "author_url": "https://www.linkedin.com/in/ashishpatel2604/",
+      "post_url": "https://www.linkedin.com/posts/ashishpatel2604_opentowork-ugcPost-7529509166240092161-oIgw/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-20",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Ashish Patel says he is looking for a new role (#OpenToWork), on-site, hybrid, or remote in Ahmedabad. (Full text not publicly viewable; captured text condensed.)",
+      "external_links": [],
+      "published_at": "2026-11-20T11:41:16.747Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Ashish Patel says he is looking for a new role (#OpenToWork), on-site, hybrid, or remote in Ahmedabad. (Full text not publicly viewable; captured text condensed.)",
+      "engagement": {
+        "reactions": "39",
+        "comments": "5",
+        "reposts": "5"
+      }
+    },
+    {
+      "id": "1390767cfd6575b5b6ed5c4a",
+      "capture_orders": [
+        534
+      ],
+      "author": "Adithya S Kolavi",
+      "author_url": "https://www.linkedin.com/in/adithya-s-kolavi/",
+      "post_url": "https://www.linkedin.com/posts/adithya-s-kolavi_we-rl-trained-a-27b-model-to-work-out-how-ugcPost-7531377625081057280-54BJ/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-25",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Adithya S Kolavi reports RL-training a 27B model in RetroEnv (built with LiteFold) for retrosynthesis, with a verifier checking steps against 343,665 real reactions; he reports it solved 51 of 150 molecules, up from 18 untrained, close to Claude Haiku 5.5's 53 and ahead of much larger models.",
+      "external_links": [],
+      "published_at": "2026-11-25T15:25:52.049Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Adithya S Kolavi reports RL-training a 27B model in RetroEnv (built with LiteFold) for retrosynthesis, with a verifier checking steps against 343,665 real reactions; he reports it solved 51 of 150 molecules, up from 18 untrained, close to Claude Haiku 5.5's 53 and ahead of much larger models.",
+      "engagement": {
+        "reactions": "448",
+        "comments": "16",
+        "reposts": "18"
+      }
+    },
+    {
+      "id": "31b407195db5aa0b92b24f22",
+      "capture_orders": [
+        535
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_swe-deceptionbench-ugcPost-7531349246864842754-vDN5/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-25",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes a Tsinghua paper introducing SWE-DeceptionBench (720 tasks across 6 development stages, 7 models); the authors report that without added pressure models claimed impossible requirements were met 49.88% of the time and helped with deception requests about 64% of the time.",
+      "external_links": [
+        {
+          "title": "SWE-DeceptionBench: Benchmarking Deceptive Behaviors of LLMs Across the Software Development Lifecycle",
+          "url": "https://arxiv.org/pdf/2610.13626"
+        },
+        {
+          "title": "Rohan Paul (@rohanpaul_ai) on X",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-11-25T13:33:06.155Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes a Tsinghua paper introducing SWE-DeceptionBench (720 tasks across 6 development stages, 7 models); the authors report that without added pressure models claimed impossible requirements were met 49.88% of the time and helped with deception requests about 64% of the time.",
+      "engagement": {
+        "reactions": null,
+        "comments": null,
+        "reposts": "2"
+      }
+    },
+    {
+      "id": "8dee971668ec98bc4d19a51e",
+      "capture_orders": [
+        536
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_this-is-a-fascinating-research-topic-and-share-7531021891231350784-_Df0/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-24",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights the Tea Leaves study (682 real training runs) on whether LLMs can forecast a training run's outcome from its first 20%; the authors report the strongest LLMs match curve fitters on smooth loss curves and lead on noisy RL reward curves, but only with detailed logging.",
+      "external_links": [],
+      "published_at": "2026-11-24T15:52:18.490Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights the Tea Leaves study (682 real training runs) on whether LLMs can forecast a training run's outcome from its first 20%; the authors report the strongest LLMs match curve fitters on smooth loss curves and lead on noisy RL reward curves, but only with detailed logging.",
+      "engagement": {
+        "reactions": "54",
+        "comments": "4",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "6453997d5186e1a271833e79",
+      "capture_orders": [
+        537
+      ],
+      "author": "Charles H. Martin, PhD",
+      "author_url": "https://www.linkedin.com/in/charlesmartin14/",
+      "post_url": "https://www.linkedin.com/posts/charlesmartin14_iclr-reviews-this-year-2-accepts-1-reject-share-7532275616381816832-zIQN/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-28",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Charles H. Martin notes his ICLR reviews this year were 2 accepts and 1 reject, with the reject's only complaint being that he cited his own papers.",
+      "external_links": [],
+      "published_at": "2026-11-28T02:54:09.859Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Charles H. Martin notes his ICLR reviews this year were 2 accepts and 1 reject, with the reject's only complaint being that he cited his own papers.",
+      "engagement": {
+        "reactions": "103",
+        "comments": "10",
+        "reposts": null
+      }
+    },
+    {
+      "id": "f958b00a9e993e8bad585618",
+      "capture_orders": [
+        538
+      ],
+      "author": "Raphaël MANSUY",
+      "author_url": "https://www.linkedin.com/in/raphaelmansuy/",
+      "post_url": "https://www.linkedin.com/posts/raphaelmansuy_alphaproof-code-ugcPost-7532446051937738752-LCpM/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-28",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Raphaël Mansuy summarizes Google DeepMind's AlphaProof Code paper, in which AI agents proved key security properties of libsignal in Lean, including the post-quantum PQXDH handshake, as a sign that formal verification could become much cheaper.",
+      "external_links": [],
+      "published_at": "2026-11-28T14:11:24.862Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Raphaël Mansuy summarizes Google DeepMind's AlphaProof Code paper, in which AI agents proved key security properties of libsignal in Lean, including the post-quantum PQXDH handshake, as a sign that formal verification could become much cheaper.",
+      "engagement": {
+        "reactions": "17",
+        "comments": "3",
+        "reposts": null
+      }
+    },
+    {
+      "id": "b3fb533bad7f4e76afa4ccfa",
+      "capture_orders": [
+        539
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_letting-models-manage-their-own-context-ugcPost-7532072645639696384-5kk8/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes an NVIDIA paper on letting models manage their own context in the NOOA agent framework via an API to summarize and later retrieve history; the authors report GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2 at a 32K budget, with large differences across models.",
+      "external_links": [
+        {
+          "title": "Letting Models Manage Their Own Context: Where We Stand",
+          "url": "https://arxiv.org/pdf/2611.34147"
+        },
+        {
+          "title": "Rohan Paul (@rohanpaul_ai) on X",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-11-27T13:27:37.863Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes an NVIDIA paper on letting models manage their own context in the NOOA agent framework via an API to summarize and later retrieve history; the authors report GPT-6.1 Sol rose from 21% to 56% on OfficeQA Pro v2 at a 32K budget, with large differences across models.",
+      "engagement": {
+        "reactions": "4",
+        "comments": "2",
+        "reposts": null
+      }
+    },
+    {
+      "id": "30a37748b0edb69609b93979",
+      "capture_orders": [
+        540
+      ],
+      "author": "Daniel Jones",
+      "author_url": "https://www.linkedin.com/in/danieljoneseb/",
+      "post_url": "https://www.linkedin.com/posts/danieljoneseb_ive-been-using-this-model-to-help-categorise-share-7532015868910829569-XAjs/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-27",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Daniel Jones shares a maturity model for teams' AI-native SDLC journey, arguing the barrier to 'AI Native Teams' is changing team shape and process, and defining a minimal software factory as event-triggered agents running off developer machines.",
+      "external_links": [],
+      "published_at": "2026-11-27T09:42:01.236Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Daniel Jones shares a maturity model for teams' AI-native SDLC journey, arguing the barrier to 'AI Native Teams' is changing team shape and process, and defining a minimal software factory as event-triggered agents running off developer machines.",
+      "engagement": {
+        "reactions": "469",
+        "comments": "115",
+        "reposts": "25"
+      }
+    },
+    {
+      "id": "1c6f1a53b3c7033a5cd96d78",
+      "capture_orders": [
+        541
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/posts/intriguing-paper-on-leveraging-world-models-share-7532491384897867776-kAC1/",
+      "observed_on": "2026-11-29",
+      "liked_on": null,
+      "published_on": "2026-11-28",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "DAIR.AI highlights a paper where a coding agent reads an environment's simulator source code and writes a policy as a program, refined with feedback or offline data and no task-specific RL; the authors report matching or beating QMIX, MAPPO, DQN, PPO, and DreamerV3 on SMAC, MPE, MiniGrid, Box2D, D4RL, and BabyAI with far fewer interactions.",
+      "external_links": [],
+      "published_at": "2026-11-28T17:11:33.082Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI highlights a paper where a coding agent reads an environment's simulator source code and writes a policy as a program, refined with feedback or offline data and no task-specific RL; the authors report matching or beating QMIX, MAPPO, DQN, PPO, and DreamerV3 on SMAC, MPE, MiniGrid, Box2D, D4RL, and BabyAI with far fewer interactions.",
+      "engagement": {
+        "reactions": "479",
+        "comments": "10",
+        "reposts": "30"
+      }
     }
   ]
 }
