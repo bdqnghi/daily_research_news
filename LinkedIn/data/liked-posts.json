@@ -14811,6 +14811,116 @@
         "comments": "10",
         "reposts": "30"
       }
+    },
+    {
+      "id": "d9b1287975695aef11497043",
+      "capture_orders": [
+        542
+      ],
+      "author": "alphaXiv",
+      "author_url": "https://www.linkedin.com/company/alphaxiv/",
+      "post_url": "https://www.linkedin.com/posts/new-problem-solving-capabilities-can-emerge-share-7532835118894231552-hYbp/",
+      "observed_on": "2026-11-30",
+      "liked_on": null,
+      "published_on": "2026-11-29",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "alphaXiv highlights a paper on Recursive Collective Intelligence (RCI): the authors report that when multi-agent LLMs hold different pieces of information, collaboration beats compute-matched Pass@N by about 33% at 27B, agents self-organize into communication hubs (up to 18% accuracy gain), and recursive training on collectively verified outputs improves performance over 4-6 generations without external labels.",
+      "external_links": [
+        {
+          "title": "Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems",
+          "url": "https://www.alphaxiv.org/abs/2611.32606"
+        }
+      ],
+      "published_at": "2026-11-29T15:57:25.653Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "alphaXiv highlights a paper on Recursive Collective Intelligence (RCI): the authors report that when multi-agent LLMs hold different pieces of information, collaboration beats compute-matched Pass@N by about 33% at 27B, agents self-organize into communication hubs (up to 18% accuracy gain), and recursive training on collectively verified outputs improves performance over 4-6 generations without external labels.",
+      "engagement": {
+        "reactions": "117",
+        "comments": "10",
+        "reposts": null
+      }
+    },
+    {
+      "id": "b1fc3bc703fdda9d6ebb630f",
+      "capture_orders": [
+        543
+      ],
+      "author": "Avraham Harrar",
+      "author_url": "https://www.linkedin.com/in/avraham-harrar-b00426189/",
+      "post_url": "https://www.linkedin.com/posts/avraham-harrar-b00426189_grpo-posttraining-reinforcementlearning-share-7532815597202542592-6CSV/",
+      "observed_on": "2026-11-30",
+      "liked_on": null,
+      "published_on": "2026-11-29",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Avraham Harrar (NeoSyntropy) reports running GRPO on Qwen2.5-1.5B-Instruct and transferring the update to Qwen2.5-7B-Instruct: on 200 held-out BFCL tasks with 480 rollouts, the transfer reached 67.4% mean reward at 3.9 GiB peak GPU memory versus 66.5% at 15.5 GiB for direct GRPO on 7B, about 75% less peak VRAM; he also cites preliminary MedMNIST results.",
+      "external_links": [],
+      "published_at": "2026-11-29T14:39:51.319Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Avraham Harrar (NeoSyntropy) reports running GRPO on Qwen2.5-1.5B-Instruct and transferring the update to Qwen2.5-7B-Instruct: on 200 held-out BFCL tasks with 480 rollouts, the transfer reached 67.4% mean reward at 3.9 GiB peak GPU memory versus 66.5% at 15.5 GiB for direct GRPO on 7B, about 75% less peak VRAM; he also cites preliminary MedMNIST results.",
+      "engagement": {
+        "reactions": "111",
+        "comments": "23",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "1f129116293136ca5f83bc11",
+      "capture_orders": [
+        544
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_back-up-before-you-regret-ugcPost-7532461889599991808-S0Nc/",
+      "observed_on": "2026-11-30",
+      "liked_on": null,
+      "published_on": "2026-11-28",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes a Northeastern University paper, 'Back Up Before You Regret': on RegretBench (205 tasks from real data-loss cases) agents across 6 frontier models completed 86.1% of tasks but backed up state before the regret moment in only 15.2%; the authors' BackUpper checks every tool call, turns rm into move-to-trash, and reportedly covered every regret moment, restoring state to 92.2% similarity at $0.014 extra per task.",
+      "external_links": [
+        {
+          "title": "Back Up Before You Regret: Measuring Backup Awareness and Automating Backup in Coding Agents",
+          "url": "https://arxiv.org/pdf/2610.28934"
+        },
+        {
+          "title": "Rohan Paul (@rohanpaul_ai) on X",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-11-28T15:14:20.855Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes a Northeastern University paper, 'Back Up Before You Regret': on RegretBench (205 tasks from real data-loss cases) agents across 6 frontier models completed 86.1% of tasks but backed up state before the regret moment in only 15.2%; the authors' BackUpper checks every tool call, turns rm into move-to-trash, and reportedly covered every regret moment, restoring state to 92.2% similarity at $0.014 extra per task.",
+      "engagement": {
+        "reactions": "3",
+        "comments": "1",
+        "reposts": null
+      }
+    },
+    {
+      "id": "d6a5080e619d2a2bfd394832",
+      "capture_orders": [
+        545
+      ],
+      "author": "Ashish Patel 🇮🇳",
+      "author_url": "https://www.linkedin.com/in/ashishpatel2604/",
+      "post_url": "https://www.linkedin.com/posts/ashishpatel2604_meet-agentic-information-management-aim-share-7527589417885265920-RiX5/",
+      "observed_on": "2026-11-30",
+      "liked_on": null,
+      "published_on": "2026-11-15",
+      "published_age": null,
+      "reaction": "Like",
+      "summary": "Ashish Patel (Oracle) describes Agentic Information Management (AIM), a design he proposes for self-maintaining enterprise knowledge (ingest, organize, maintain, update, serve) so agents don't act on stale documents, listing building blocks, use cases and hard parts such as data quality, provenance and freshness-versus-cost.",
+      "external_links": [],
+      "published_at": "2026-11-15T04:32:53.072Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Ashish Patel (Oracle) describes Agentic Information Management (AIM), a design he proposes for self-maintaining enterprise knowledge (ingest, organize, maintain, update, serve) so agents don't act on stale documents, listing building blocks, use cases and hard parts such as data quality, provenance and freshness-versus-cost.",
+      "engagement": {
+        "reactions": "72",
+        "comments": "12",
+        "reposts": "7"
+      }
     }
   ]
 }
