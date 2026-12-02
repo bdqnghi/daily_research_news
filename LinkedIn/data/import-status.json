@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_on": "2026-11-30",
+  "observed_on": "2026-12-02",
   "observations": [
     {
       "observed_on": "2026-10-24",
@@ -103,6 +103,12 @@
       "observed_activity_items": 4,
       "post_like_observations": 4,
       "note": "Incremental likes import. Per-post observed_on on these 4 records matches this batch."
+    },
+    {
+      "observed_on": "2026-12-02",
+      "observed_activity_items": 6,
+      "post_like_observations": 6,
+      "note": "Incremental likes import. Per-post observed_on on these 6 records matches this batch. 14 additional reactions in the capture were already archived and are not recounted."
     }
   ],
   "timezone": "America/Los_Angeles",
@@ -110,9 +116,9 @@
   "source_url": "https://www.linkedin.com/in/quocnghi/recent-activity/reactions/",
   "requested_reaction_year": 2026,
   "coverage": "partial",
-  "observed_activity_items": 545,
-  "post_like_observations": 544,
-  "post_summaries": 544,
+  "observed_activity_items": 551,
+  "post_like_observations": 550,
+  "post_summaries": 550,
   "identical_content_groups": [
     {
       "id": "1b037d71306bcc0b7be62118",
@@ -131,7 +137,7 @@
       "status": "Distinct original post permalinks verified; both posts retained separately with their own publication dates."
     }
   ],
-  "post_urls_captured": 544,
+  "post_urls_captured": 550,
   "exact_reaction_dates_available": false,
   "displayed_publication_age_range": [
     "6h",
@@ -160,10 +166,10 @@
     "Audit the expanded archive against all 2026 Like events."
   ],
   "date_basis": "post_publication_utc",
-  "publication_dates_resolved": 544,
+  "publication_dates_resolved": 550,
   "publication_dates_pending": 0,
-  "daily_note_count": 134,
-  "detailed_summaries": 544,
+  "daily_note_count": 135,
+  "detailed_summaries": 550,
   "publication_date_method": "Unix-millisecond timestamp encoded in original LinkedIn post ID (integer ID shifted right 22 bits), grouped by UTC publication day.",
   "exact_reaction_dates_required_for_daily_grouping": false
 }

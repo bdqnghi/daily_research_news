@@ -14921,6 +14921,170 @@
         "comments": "12",
         "reposts": "7"
       }
+    },
+    {
+      "id": "ac620b4a501476cd9c80e2d6",
+      "capture_orders": [
+        546
+      ],
+      "author": "Misha Laskin",
+      "author_url": "https://www.linkedin.com/in/mishalaskin/",
+      "post_url": "https://www.linkedin.com/posts/mishalaskin_with-enough-eyeballs-all-bugs-are-shallow-share-7533150049044836352-ydav/",
+      "observed_on": "2026-12-02",
+      "liked_on": null,
+      "published_on": "2026-11-30",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Misha Laskin (Reflection) announces the safety stack behind Beam, released through Project Iris so researchers can build on safety work that usually stays private. Iris Safety Evaluations tests models before release, Iris Cyber Probe intervenes during inference, and Iris Content Guard reviews conversations afterward. The post also asks NIST to set voluntary safety standards for open-weight models, with Congress backing that work.",
+      "external_links": [
+        {
+          "title": "Project Iris — Reflection",
+          "url": "https://reflection.ai/project-iris"
+        }
+      ],
+      "published_at": "2026-11-30T12:48:50.852Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Misha Laskin (Reflection) announces the safety stack behind Beam, released through Project Iris so researchers can build on safety work that usually stays private. Iris Safety Evaluations tests models before release, Iris Cyber Probe intervenes during inference, and Iris Content Guard reviews conversations afterward. The post also asks NIST to set voluntary safety standards for open-weight models, with Congress backing that work.",
+      "engagement": {
+        "reactions": "178",
+        "comments": "5",
+        "reposts": "12"
+      }
+    },
+    {
+      "id": "37d04a18cf0b5a825f95ebc1",
+      "capture_orders": [
+        547
+      ],
+      "author": "Saad Sheikh",
+      "author_url": "https://www.linkedin.com/in/saadsheikh/",
+      "post_url": "https://www.linkedin.com/posts/saadsheikh_this-is-indeed-mind-blowing-if-you-understand-share-7532829056514383872-taMY/",
+      "observed_on": "2026-12-02",
+      "liked_on": null,
+      "published_on": "2026-11-29",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Saad Sheikh calls it mind-blowing if you understand reinforcement learning's explore-exploit tradeoff, reacting to Zain Hasan's claim that a few late-stage RL rollouts recover the performance of a thousand steps.",
+      "external_links": [],
+      "published_at": "2026-11-29T15:33:20.269Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Saad Sheikh calls it mind-blowing if you understand reinforcement learning's explore-exploit tradeoff, reacting to Zain Hasan's claim that a few late-stage RL rollouts recover the performance of a thousand steps.",
+      "engagement": {
+        "reactions": "16",
+        "comments": "1",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "c5c1a33b941aa70605c65935",
+      "capture_orders": [
+        548
+      ],
+      "author": "Joy Zhang",
+      "author_url": "https://www.linkedin.com/in/cmujoy/",
+      "post_url": "https://www.linkedin.com/posts/cmujoy_geico-machinelearning-vibemodeling-share-7532967720984772608-SDyS/",
+      "observed_on": "2026-12-02",
+      "liked_on": null,
+      "published_on": "2026-11-30",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Joy Zhang (GEICO AI) describes LLM Genetic Feature Engineering (LLM-GFE), which treats each engineered tabular feature as a gene: the LLM only mutates features by writing independent code snippets, and crossover is done without the LLM, using SHAP importance so weak features do not ride along with strong ones. Across 24 OpenML datasets with XGBoost, the authors report a median test gain of 2.20% over their own baseline on classification, versus 0.82% for LLM-FE (excluding three near-ceiling datasets), and say SHAP-guided crossover beat uniform sampling with less stagnation. Summer intern Jonathan Thompson (Stanford ICME) led the work.",
+      "external_links": [
+        {
+          "title": "LLM Genetic Feature Engineering",
+          "url": "https://arxiv.org/html/2611.31277v1"
+        }
+      ],
+      "published_at": "2026-11-30T00:44:20.455Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Joy Zhang (GEICO AI) describes LLM Genetic Feature Engineering (LLM-GFE), which treats each engineered tabular feature as a gene: the LLM only mutates features by writing independent code snippets, and crossover is done without the LLM, using SHAP importance so weak features do not ride along with strong ones. Across 24 OpenML datasets with XGBoost, the authors report a median test gain of 2.20% over their own baseline on classification, versus 0.82% for LLM-FE (excluding three near-ceiling datasets), and say SHAP-guided crossover beat uniform sampling with less stagnation. Summer intern Jonathan Thompson (Stanford ICME) led the work.",
+      "engagement": {
+        "reactions": "216",
+        "comments": "23",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "f167884c4135673cd64c1b7b",
+      "capture_orders": [
+        549
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/posts/rl-post-training-a-7b-model-now-fits-on-one-share-7533171999339118592-FhkR/",
+      "observed_on": "2026-12-02",
+      "liked_on": null,
+      "published_on": "2026-11-30",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "DAIR.AI highlights PocketRL, which trains a competitive 7B model with RLVR on a single RTX 5090 in under 8 hours for $4.71, less than 9% of the cost of comparable models. Memory drops by 84% at 7B: each layer's gradient and optimizer state are projected onto a small basis fitted to that layer's activations with a QR factorization, and weights stay in 16-bit with half an extra byte per weight for the rounding error so the same weights are used for inference. A 27B model trains on four GPUs, with a step cost more than 77% below similar codebases and no CPU offloading.",
+      "external_links": [],
+      "published_at": "2026-11-30T14:16:04.210Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI highlights PocketRL, which trains a competitive 7B model with RLVR on a single RTX 5090 in under 8 hours for $4.71, less than 9% of the cost of comparable models. Memory drops by 84% at 7B: each layer's gradient and optimizer state are projected onto a small basis fitted to that layer's activations with a QR factorization, and weights stay in 16-bit with half an extra byte per weight for the rounding error so the same weights are used for inference. A 27B model trains on four GPUs, with a step cost more than 77% below similar codebases and no CPU offloading.",
+      "engagement": {
+        "reactions": "440",
+        "comments": "11",
+        "reposts": "33"
+      }
+    },
+    {
+      "id": "10ca4d6ed8e60db76c4712ba",
+      "capture_orders": [
+        550
+      ],
+      "author": "Lewis Tunstall",
+      "author_url": "https://www.linkedin.com/in/lewis-tunstall/",
+      "post_url": "https://www.linkedin.com/posts/lewis-tunstall_idea-basins-by-dimitris-papailiopoulos-and-share-7533194465805783040-xgAv/",
+      "observed_on": "2026-12-02",
+      "liked_on": null,
+      "published_on": "2026-11-30",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Lewis Tunstall (Hugging Face) points to Dimitris Papailiopoulos and colleagues' idea basins as a way to understand why agent swarms fixate on refining their initial ideas. He says the Hugging Face journal club discussed their Fork and Flush paper and a Bespoke Labs analysis of which frontier models explore the space of ideas best in AutoResearch.",
+      "external_links": [
+        {
+          "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+          "url": "https://youtu.be/mjCzwfAA7uo"
+        }
+      ],
+      "published_at": "2026-11-30T15:45:20.633Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Lewis Tunstall (Hugging Face) points to Dimitris Papailiopoulos and colleagues' idea basins as a way to understand why agent swarms fixate on refining their initial ideas. He says the Hugging Face journal club discussed their Fork and Flush paper and a Bespoke Labs analysis of which frontier models explore the space of ideas best in AutoResearch.",
+      "engagement": {
+        "reactions": "22",
+        "comments": "2",
+        "reposts": "2"
+      }
+    },
+    {
+      "id": "560ebe954e44818124cbeb0c",
+      "capture_orders": [
+        551
+      ],
+      "author": "David Sauerwein",
+      "author_url": "https://www.linkedin.com/in/davidsauerwein/",
+      "post_url": "https://www.linkedin.com/posts/davidsauerwein_ai-llm-mlengineering-share-7532920735015567360-_DPk/",
+      "observed_on": "2026-12-02",
+      "liked_on": null,
+      "published_on": "2026-11-29",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "David Sauerwein describes how messy frontier LLM training is, using Llama 3 on 16,000 H100s: the job failed about every three hours over 54 days, with 466 interruptions (419 unexpected), about 78% confirmed or suspected hardware problems and faulty GPUs the largest single cause, yet training made progress more than 90% of the time and needed significant manual intervention only three times. Llama 3 combined four kinds of parallelism. He cites the Young-Daly checkpoint rule, saving about every √(2 × save time × time between failures), and reports model FLOPs utilization of 38–43% for Llama 3 and 46% for PaLM. The linked source is the JAX scaling book; he also points to a Konrad Wright write-up of the 16,000-GPU run.",
+      "external_links": [
+        {
+          "title": "How To Scale Your Model",
+          "url": "https://jax-ml.github.io/scaling-book/"
+        }
+      ],
+      "published_at": "2026-11-29T21:37:38.127Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "David Sauerwein describes how messy frontier LLM training is, using Llama 3 on 16,000 H100s: the job failed about every three hours over 54 days, with 466 interruptions (419 unexpected), about 78% confirmed or suspected hardware problems and faulty GPUs the largest single cause, yet training made progress more than 90% of the time and needed significant manual intervention only three times. Llama 3 combined four kinds of parallelism. He cites the Young-Daly checkpoint rule, saving about every √(2 × save time × time between failures), and reports model FLOPs utilization of 38–43% for Llama 3 and 46% for PaLM. The linked source is the JAX scaling book; he also points to a Konrad Wright write-up of the 16,000-GPU run.",
+      "engagement": {
+        "reactions": "557",
+        "comments": "42",
+        "reposts": "35"
+      }
     }
   ]
 }
