@@ -15085,6 +15085,68 @@
         "comments": "42",
         "reposts": "35"
       }
+    },
+    {
+      "id": "f6bc004e0e31db85923ca105",
+      "capture_orders": [
+        552
+      ],
+      "author": "Simon Batzner",
+      "author_url": "https://www.linkedin.com/in/simonbatzner/",
+      "post_url": "https://www.linkedin.com/posts/simonbatzner_were-hiring-on-anthropics-discovery-team-share-7533970135418593280-NCos/",
+      "observed_on": "2026-12-03",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "21h",
+      "reaction": "Like",
+      "summary": "Simon Batzner says Anthropic's Discovery team is hiring ML researchers and domain scientists. The ML researcher link is the Research Scientist, Discovery (Engineering & Applied Sciences) role, and the domain scientist link is Applied Scientist, Engineering.",
+      "external_links": [
+        {
+          "title": "Research Scientist, Discovery (Engineering & Applied Sciences) — Anthropic",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468937008"
+        },
+        {
+          "title": "Applied Scientist, Engineering — Anthropic",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468939008"
+        }
+      ],
+      "published_at": "2026-12-02T19:07:34.680Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Simon Batzner says Anthropic's Discovery team is hiring ML researchers and domain scientists. The ML researcher link is the Research Scientist, Discovery (Engineering & Applied Sciences) role, and the domain scientist link is Applied Scientist, Engineering.",
+      "engagement": {
+        "reactions": "360",
+        "comments": "4",
+        "reposts": "12"
+      }
+    },
+    {
+      "id": "68bcdd5d9f2b4e1ca0cc0e3d",
+      "capture_orders": [
+        553
+      ],
+      "author": "Pushmeet Kohli",
+      "author_url": "https://www.linkedin.com/in/pushmeet-kohli-4838994/",
+      "post_url": "https://www.linkedin.com/posts/pushmeet-kohli-4838994_as-ai-accelerates-every-stage-of-scientific-share-7533872365877919746-bibk/",
+      "observed_on": "2026-12-03",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Pushmeet Kohli (Google DeepMind) announces Scientific Literature skills in Google Antigravity, powered by Gemini 4, for grounding and verification of scientific papers. Dataset Curator turns unstructured papers, figures, and multi-tab supplements into structured datasets, checking every value and linking each cell to its bounding box in the source; across 12 expert-curated STEM benchmarks scored without LLM auto-raters, he reports that Gemini 4 drives a nearly 5x jump in multi-paper curation accuracy. Citation Checker audits bibliographies against scholarly databases and tests whether cited full texts support each in-text claim, and Paper Finder retrieves open-access papers under rate limits. Early results he names: the Sainsbury Laboratory expanded RefPlantNLR by 85% (+410 receptors) in under a week, Edible Atlas at Duke scaled FoodSeq to 22,262 verified records across 11,281 species, a Sabaragamuwa University and University of Nottingham collaboration identified 31 candidate genes related to Bambara groundnut cooking time, and Oxford's Pandemic Sciences Institute is using Antigravity to curate open infectious-disease datasets.",
+      "external_links": [
+        {
+          "title": "Scientific Data Curation and Citation Verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "published_at": "2026-12-02T12:39:04.605Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pushmeet Kohli (Google DeepMind) announces Scientific Literature skills in Google Antigravity, powered by Gemini 4, for grounding and verification of scientific papers. Dataset Curator turns unstructured papers, figures, and multi-tab supplements into structured datasets, checking every value and linking each cell to its bounding box in the source; across 12 expert-curated STEM benchmarks scored without LLM auto-raters, he reports that Gemini 4 drives a nearly 5x jump in multi-paper curation accuracy. Citation Checker audits bibliographies against scholarly databases and tests whether cited full texts support each in-text claim, and Paper Finder retrieves open-access papers under rate limits. Early results he names: the Sainsbury Laboratory expanded RefPlantNLR by 85% (+410 receptors) in under a week, Edible Atlas at Duke scaled FoodSeq to 22,262 verified records across 11,281 species, a Sabaragamuwa University and University of Nottingham collaboration identified 31 candidate genes related to Bambara groundnut cooking time, and Oxford's Pandemic Sciences Institute is using Antigravity to curate open infectious-disease datasets.",
+      "engagement": {
+        "reactions": "766",
+        "comments": "16",
+        "reposts": "64"
+      }
     }
   ]
 }
