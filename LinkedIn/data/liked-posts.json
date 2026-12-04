@@ -15147,6 +15147,365 @@
         "comments": "16",
         "reposts": "64"
       }
+    },
+    {
+      "id": "01856f21a65298c856e4b4e8",
+      "capture_orders": [
+        554
+      ],
+      "author": "Neel Nanda🔸",
+      "author_url": "https://www.linkedin.com/in/neel-nanda-993580151/",
+      "post_url": "https://www.linkedin.com/posts/neel-nanda-993580151_how-im-currently-thinking-about-interpretability-share-7534270957042151425-Cywe/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-03",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Neel Nanda (Google DeepMind) is giving a talk in Cambridge on how he currently sees the big picture of interpretability and AGI safety, including recent progress and the many things going badly, and he invites people around Cambridge and London.",
+      "external_links": [
+        {
+          "title": "How I'm currently thinking about interpretability and AGI Safety - Neel Nanda · Luma",
+          "url": "https://luma.com/lknqqwii"
+        }
+      ],
+      "published_at": "2026-12-03T15:02:56.144Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Neel Nanda (Google DeepMind) is giving a talk in Cambridge on how he currently sees the big picture of interpretability and AGI safety, including recent progress and the many things going badly, and he invites people around Cambridge and London.",
+      "engagement": {
+        "reactions": "310",
+        "comments": "11",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "9c405b13422cff221676ce95",
+      "capture_orders": [
+        555
+      ],
+      "author": "Yuan (Emily) Xue",
+      "author_url": "https://www.linkedin.com/in/yuan-emily-xue-3483012/",
+      "post_url": "https://www.linkedin.com/posts/yuan-emily-xue-3483012_ai-machinelearning-airesearch-share-7534412084961484800-S24s/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "15h",
+      "reaction": "Like",
+      "summary": "Yuan (Emily) Xue (Scale AI) introduces RSI Bench, an open benchmark of whether AI agents can do the research that improves AI. Tasks span data curation, model architecture, pre-training, post-training, inference systems, alignment, and evaluation. Each task gives an open-ended problem, a working baseline, up to 12 H100-hours, and a validation script, and a separate grader scores the submission on a hidden test. Across 45 tasks, 13 frontier and open-weight models, and 1,749 scored attempts, she reports the best model closed about 30% of the gap between the baseline and the theoretical best. GPT-6.2 Astra had the highest average, but its lead over Claude Fable 5.2 and Opus 5.5 was not statistically significant, and the open-weight models they tested trailed. Gains were largest on infrastructure and systems, including KV-cache pruning, then post-training. Pre-training was hardest: across those four tasks, even the best model closed just 6.2% of the gap. The benchmark is community-built, with tasks from more than 50 researchers. Project leads she names are Anas Mahmoud, MohammadHossein Rezaei, Darvin Yi, Advait Gosai, and Mingchen Zhuge.",
+      "external_links": [],
+      "published_at": "2026-12-04T00:23:43.662Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Yuan (Emily) Xue (Scale AI) introduces RSI Bench, an open benchmark of whether AI agents can do the research that improves AI. Tasks span data curation, model architecture, pre-training, post-training, inference systems, alignment, and evaluation. Each task gives an open-ended problem, a working baseline, up to 12 H100-hours, and a validation script, and a separate grader scores the submission on a hidden test. Across 45 tasks, 13 frontier and open-weight models, and 1,749 scored attempts, she reports the best model closed about 30% of the gap between the baseline and the theoretical best. GPT-6.2 Astra had the highest average, but its lead over Claude Fable 5.2 and Opus 5.5 was not statistically significant, and the open-weight models they tested trailed. Gains were largest on infrastructure and systems, including KV-cache pruning, then post-training. Pre-training was hardest: across those four tasks, even the best model closed just 6.2% of the gap. The benchmark is community-built, with tasks from more than 50 researchers. Project leads she names are Anas Mahmoud, MohammadHossein Rezaei, Darvin Yi, Advait Gosai, and Mingchen Zhuge.",
+      "engagement": {
+        "reactions": "83",
+        "comments": "5",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "c899c75835e8ca0854a4de2c",
+      "capture_orders": [
+        556
+      ],
+      "author": "James Zou",
+      "author_url": "https://www.linkedin.com/in/james-zou-2123a4133/",
+      "post_url": "https://www.linkedin.com/posts/james-zou-2123a4133_paperclip-share-7534315241917100032-4ioZ/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-03",
+      "published_age": "21h",
+      "reaction": "Like",
+      "summary": "James Zou (Stanford) announces a major expansion of Paperclip. On top of millions of papers, agents can now search records for 300K+ bio datasets, 10M+ SEC filings and life-science news articles, and toxicology and genetics databases, in one virtual filesystem. He gives the example of searching SEC filings for the drug targets a company is investigating, then finding genomic datasets for those targets, with instructions for how an agent should access each dataset.",
+      "external_links": [
+        {
+          "title": "300K+ bio datasets, 10M+ SEC filings and news articles, toxicology and genetics databases, now searchable in Paperclip",
+          "url": "https://gxl.ai/blog/adding-drug-discovery-datasets/"
+        }
+      ],
+      "published_at": "2026-12-03T17:58:54.481Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "James Zou (Stanford) announces a major expansion of Paperclip. On top of millions of papers, agents can now search records for 300K+ bio datasets, 10M+ SEC filings and life-science news articles, and toxicology and genetics databases, in one virtual filesystem. He gives the example of searching SEC filings for the drug targets a company is investigating, then finding genomic datasets for those targets, with instructions for how an agent should access each dataset.",
+      "engagement": {
+        "reactions": "635",
+        "comments": "12",
+        "reposts": "39"
+      }
+    },
+    {
+      "id": "9b0ad3c5405904616e38e4e4",
+      "capture_orders": [
+        557
+      ],
+      "author": "Grace H. Cheong",
+      "author_url": "https://www.linkedin.com/in/grace0607/",
+      "post_url": "https://www.linkedin.com/posts/grace0607_our-fantastic-team-at-farai-is-hiring-for-share-7533991086491422720-F4iL/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "1d (Edited)",
+      "reaction": "Like",
+      "summary": "Grace H. Cheong (FAR.AI) says the team is hiring two Frontier Safety roles and asks for referrals. The Loss of Control Lead would start FAR's LoC testing program: define the evaluation space, build the evaluations, stress-test oversight, and get findings to frontier labs and governments, working with red-teamers, safety engineers, and safety researchers. The role is global remote, with visa sponsorship possible. The Governance Lead would start FAR's US policy function: own relationships with the federal government, track the AI governance landscape, and map technical findings onto policymaker priorities. Washington DC is preferred, with visa sponsorship possible.",
+      "external_links": [
+        {
+          "title": "Loss of Control Lead (Frontier Safety) @ FAR.AI",
+          "url": "https://jobs.ashbyhq.com/far.ai/944c8ddd-8dd6-4fa2-aa54-6e8ed4fd3c15"
+        },
+        {
+          "title": "Governance Lead (Frontier Safety) @ FAR.AI",
+          "url": "https://jobs.ashbyhq.com/far.ai/e003adfd-3208-4f07-b58b-c36a0f709de6"
+        }
+      ],
+      "published_at": "2026-12-02T20:30:49.805Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Grace H. Cheong (FAR.AI) says the team is hiring two Frontier Safety roles and asks for referrals. The Loss of Control Lead would start FAR's LoC testing program: define the evaluation space, build the evaluations, stress-test oversight, and get findings to frontier labs and governments, working with red-teamers, safety engineers, and safety researchers. The role is global remote, with visa sponsorship possible. The Governance Lead would start FAR's US policy function: own relationships with the federal government, track the AI governance landscape, and map technical findings onto policymaker priorities. Washington DC is preferred, with visa sponsorship possible.",
+      "engagement": {
+        "reactions": "83",
+        "comments": "3",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "d381a28a33c146607964da1d",
+      "capture_orders": [
+        558
+      ],
+      "author": "Kilian Lieret Ph.D.",
+      "author_url": "https://www.linkedin.com/in/klieret/",
+      "post_url": "https://www.linkedin.com/posts/klieret_large-repositories-contain-hundreds-of-undiscovered-share-7534375199698272256-rU_6/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-03",
+      "published_age": "17h",
+      "reaction": "Like",
+      "summary": "Kilian Lieret (Meta Superintelligence, previously Princeton) says large repositories contain hundreds of undiscovered bugs at any time and that scores on the SWE-sweep benchmark are still very low. Scaling test-time compute with multi-agent systems helps, but not all of them are equally cost efficient. Sharing a post by Jeremy Ma (Meta Superintelligence, CS at UW), he describes mini-swarm, a simple multi-agent baseline that on SWE-sweep matches a single agent run sequentially while using fewer tokens.",
+      "external_links": [
+        {
+          "title": "Multi-agent runs | SWE-sweep",
+          "url": "https://swesweep.com/multi-agent/"
+        }
+      ],
+      "published_at": "2026-12-03T21:57:09.530Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Kilian Lieret (Meta Superintelligence, previously Princeton) says large repositories contain hundreds of undiscovered bugs at any time and that scores on the SWE-sweep benchmark are still very low. Scaling test-time compute with multi-agent systems helps, but not all of them are equally cost efficient. Sharing a post by Jeremy Ma (Meta Superintelligence, CS at UW), he describes mini-swarm, a simple multi-agent baseline that on SWE-sweep matches a single agent run sequentially while using fewer tokens.",
+      "engagement": {
+        "reactions": "5",
+        "comments": null,
+        "reposts": null
+      }
+    },
+    {
+      "id": "76f368ae062d3863a13c8087",
+      "capture_orders": [
+        559
+      ],
+      "author": "Joe Li",
+      "author_url": "https://www.linkedin.com/in/joe-li-08791120b/",
+      "post_url": "https://www.linkedin.com/posts/joe-li-08791120b_im-excited-to-share-that-i-joined-discovery-share-7534499296973312000-U9CP/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "9h",
+      "reaction": "Like",
+      "summary": "Joe Li (Stanford, member of technical staff at Discovery Loop) says he joined the founding team in September to work on recursive self-improvement, alongside Jeff Dean, Sanjay Ghemawat, Quoc V. Le, and Oriol Vinyals. He describes the mission as automating science and engineering, starting with machine learning, so one researcher can take on harder problems rather than being replaced, and he points to the $1.2B seed round announced the day before.",
+      "external_links": [],
+      "published_at": "2026-12-04T06:10:16.626Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Joe Li (Stanford, member of technical staff at Discovery Loop) says he joined the founding team in September to work on recursive self-improvement, alongside Jeff Dean, Sanjay Ghemawat, Quoc V. Le, and Oriol Vinyals. He describes the mission as automating science and engineering, starting with machine learning, so one researcher can take on harder problems rather than being replaced, and he points to the $1.2B seed round announced the day before.",
+      "engagement": {
+        "reactions": "403",
+        "comments": "31",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "961c405d0315f2cfe9407422",
+      "capture_orders": [
+        560
+      ],
+      "author": "Elias Hossain",
+      "author_url": "https://www.linkedin.com/in/elias-hossain-7448a736a/",
+      "post_url": "https://www.linkedin.com/posts/elias-hossain-7448a736a_aaai2027-peerreview-airesearch-share-7533984104665710594-yJ8M/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "1d (Edited)",
+      "reaction": "Like",
+      "summary": "Elias Hossain (PhD candidate, UCF) says an AAAI 2027 submission received scores of 6, 6, 5, and 5, with both positive reviewers more confident than the negative ones, but the meta-review dismissed the novelty without naming any overlapping work and questioned the practical use of a paper focused on mechanistic analysis and interpretability, without discussing the rebuttal evidence. He says none of the four human reviewers plus one AI reviewer identified prior work that invalidated the novelty, and that this concern was not raised in Phase 1 or Phase 2, when authors could respond. He argues that understanding why a model fails is itself a contribution, and says his NeurIPS 2026 main-track paper was received positively for that kind of failure analysis.",
+      "external_links": [],
+      "published_at": "2026-12-02T20:03:05.208Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elias Hossain (PhD candidate, UCF) says an AAAI 2027 submission received scores of 6, 6, 5, and 5, with both positive reviewers more confident than the negative ones, but the meta-review dismissed the novelty without naming any overlapping work and questioned the practical use of a paper focused on mechanistic analysis and interpretability, without discussing the rebuttal evidence. He says none of the four human reviewers plus one AI reviewer identified prior work that invalidated the novelty, and that this concern was not raised in Phase 1 or Phase 2, when authors could respond. He argues that understanding why a model fails is itself a contribution, and says his NeurIPS 2026 main-track paper was received positively for that kind of failure analysis.",
+      "engagement": {
+        "reactions": "393",
+        "comments": "27",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "719d4870f2f5ceca7f22b83d",
+      "capture_orders": [
+        561
+      ],
+      "author": "Christy Yuan Li",
+      "author_url": "https://www.linkedin.com/in/christy-yuan-li-5207bb78/",
+      "post_url": "https://www.linkedin.com/posts/christy-yuan-li-5207bb78_our-model-technical-report-from-scale-is-share-7533574670495928320-DMZm/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-01",
+      "published_age": "2d (Edited)",
+      "reaction": "Like",
+      "summary": "Christy Yuan Li (Scale AI) announces the technical report Post-Training Nemotron for Deep Research: Specialize, Rebalance, Refine, and Audit, which they presented at the NVIDIA booth at AWS re:Invent on Dec 2. Starting from NVIDIA's Nemotron 3.5 Lightning (30B-A3B), they post-trained in three stages: supervised fine-tuning on research trajectories, weight interpolation with the base model to recover instruction following, and reinforcement learning on the merged model. She reports scores of 37.2 on text-only HLE, 80.6 on GAIA, 46.4 on BrowseComp, and 76.0 on DeepSearchQA, the highest among the 30B-class research agents they compared on HLE, GAIA, and DeepSearchQA, while still behind the strongest recent agents on BrowseComp. The gain over the base model is 7.2 to 11.4 points, with MMLU-Pro and GPQA-Diamond preserved. As the agent searched more, it more often hit pages that reproduce benchmark answers; blocking those pages cost 1.1 to 2.7 points, and the training gains held. Core contributors she names are Igor Shalyminov, George Pu, and Sanjay Kumar Patnala, and Yuan (Emily) Xue conceived the project.",
+      "external_links": [],
+      "published_at": "2026-12-01T16:56:08.495Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Christy Yuan Li (Scale AI) announces the technical report Post-Training Nemotron for Deep Research: Specialize, Rebalance, Refine, and Audit, which they presented at the NVIDIA booth at AWS re:Invent on Dec 2. Starting from NVIDIA's Nemotron 3.5 Lightning (30B-A3B), they post-trained in three stages: supervised fine-tuning on research trajectories, weight interpolation with the base model to recover instruction following, and reinforcement learning on the merged model. She reports scores of 37.2 on text-only HLE, 80.6 on GAIA, 46.4 on BrowseComp, and 76.0 on DeepSearchQA, the highest among the 30B-class research agents they compared on HLE, GAIA, and DeepSearchQA, while still behind the strongest recent agents on BrowseComp. The gain over the base model is 7.2 to 11.4 points, with MMLU-Pro and GPQA-Diamond preserved. As the agent searched more, it more often hit pages that reproduce benchmark answers; blocking those pages cost 1.1 to 2.7 points, and the training gains held. Core contributors she names are Igor Shalyminov, George Pu, and Sanjay Kumar Patnala, and Yuan (Emily) Xue conceived the project.",
+      "engagement": {
+        "reactions": "428",
+        "comments": "11",
+        "reposts": "18"
+      }
+    },
+    {
+      "id": "b59fca7349acf1002336647c",
+      "capture_orders": [
+        562
+      ],
+      "author": "Alexis Kirke",
+      "author_url": "https://www.linkedin.com/in/alexiskirke/",
+      "post_url": "https://www.linkedin.com/posts/alexiskirke_came-back-to-this-one-from-september-2024-share-7533785786681307136-mqa-/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Alexis Kirke returns to a September 2024 Stanford paper, Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers, by Chenglei Si, Diyi Yang, and Tatsunori Hashimoto. More than 100 NLP researchers and an LLM ideation agent wrote ideas that were reviewed blind. He says the LLM ideas scored higher on novelty, with p < 0.05, and slightly weaker on feasibility. The failure mode he highlights from the same study is weak self-evaluation and a lack of diversity, so the model can surprise experts on novelty but still struggles to tell which ideas are worth building. He argues that for research agents, generation is no longer the bottleneck and selection is.",
+      "external_links": [
+        {
+          "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+          "url": "https://arxiv.org/abs/2409.04109"
+        }
+      ],
+      "published_at": "2026-12-02T06:55:02.516Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Alexis Kirke returns to a September 2024 Stanford paper, Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers, by Chenglei Si, Diyi Yang, and Tatsunori Hashimoto. More than 100 NLP researchers and an LLM ideation agent wrote ideas that were reviewed blind. He says the LLM ideas scored higher on novelty, with p < 0.05, and slightly weaker on feasibility. The failure mode he highlights from the same study is weak self-evaluation and a lack of diversity, so the model can surprise experts on novelty but still struggles to tell which ideas are worth building. He argues that for research agents, generation is no longer the bottleneck and selection is.",
+      "engagement": {
+        "reactions": "1187",
+        "comments": "53",
+        "reposts": "54"
+      }
+    },
+    {
+      "id": "42b802b5f29415829561f4a2",
+      "capture_orders": [
+        563
+      ],
+      "author": "Priyatham Kattakinda",
+      "author_url": "https://www.linkedin.com/in/priyathamkat/",
+      "post_url": "https://www.linkedin.com/posts/priyathamkat_were-releasing-a-new-benchmark-for-coding-share-7534297966149320705-SH68/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-03",
+      "published_age": "23h",
+      "reaction": "Like",
+      "summary": "Priyatham Kattakinda (RELAI) shares MergeReady-Bench, a coding-agent benchmark built with RELAI's open-source agent-eval-loop plugin, and encourages teams to build the same kind of eval from their own codebase. Sharing Soheil Feizi (University of Maryland, founder of RELAI.ai): a fix is merge-ready only if it passes hidden tests without breaking existing tests, reuses the repo's helpers and conventions, changes only what the issue needs, and adds tests that would catch a regression without weakening existing tests. They built 50 evals from 20 popular repos, using fixes merged after the models' training cutoffs, and ran Claude Code with Opus, Sonnet, and Haiku 5.5 plus Codex with GPT-6.2 Sol, GPT-6.2 Astra, and GPT-6.1 Terra. He reports that 44% of fixes passed the tests and only 19% were merge-ready; GPT-6.1 Terra was merge-ready as often as GPT-6.2 Sol at half the price; the merge-ready rate was 40% on one repo and 3% on another; Opus 5.5 produced a merge-ready fix for 20 tasks, but only 6 of those were merge-ready on all 3 runs; and changing Claude Code's setup on Vue raised the merge-ready rate from 23% to 49%.",
+      "external_links": [
+        {
+          "title": "GitHub - relai-ai/agent-eval-loop: Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your coding agents",
+          "url": "https://github.com/relai-ai/agent-eval-loop"
+        }
+      ],
+      "published_at": "2026-12-03T16:50:15.617Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Priyatham Kattakinda (RELAI) shares MergeReady-Bench, a coding-agent benchmark built with RELAI's open-source agent-eval-loop plugin, and encourages teams to build the same kind of eval from their own codebase. Sharing Soheil Feizi (University of Maryland, founder of RELAI.ai): a fix is merge-ready only if it passes hidden tests without breaking existing tests, reuses the repo's helpers and conventions, changes only what the issue needs, and adds tests that would catch a regression without weakening existing tests. They built 50 evals from 20 popular repos, using fixes merged after the models' training cutoffs, and ran Claude Code with Opus, Sonnet, and Haiku 5.5 plus Codex with GPT-6.2 Sol, GPT-6.2 Astra, and GPT-6.1 Terra. He reports that 44% of fixes passed the tests and only 19% were merge-ready; GPT-6.1 Terra was merge-ready as often as GPT-6.2 Sol at half the price; the merge-ready rate was 40% on one repo and 3% on another; Opus 5.5 produced a merge-ready fix for 20 tasks, but only 6 of those were merge-ready on all 3 runs; and changing Claude Code's setup on Vue raised the merge-ready rate from 23% to 49%.",
+      "engagement": {
+        "reactions": "10",
+        "comments": null,
+        "reposts": null
+      }
+    },
+    {
+      "id": "3754165c1b0efdd9b2ebe565",
+      "capture_orders": [
+        564
+      ],
+      "author": "Google AI",
+      "author_url": "https://www.linkedin.com/showcase/googleai/",
+      "post_url": "https://www.linkedin.com/posts/introducing-cellgemma-our-new-ai-model-from-share-7533584963493875712-WIBl/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-01",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Google AI introduces CellGemma, a model from Google DeepMind and Google Gemma that predicts how human cells respond to treatments, aimed at speeding cancer research. It lets researchers run thousands of virtual experiments and is light enough for a single modern GPU. The post says the model tracks only the genes that actually change during treatment, uses a vocabulary of about 20K whole human genes instead of breaking them into text pieces, and pairs each cellular response with broader context such as chemical structures and local protein networks so it can predict reactions to new drugs.",
+      "external_links": [],
+      "published_at": "2026-12-01T17:37:02.537Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Google AI introduces CellGemma, a model from Google DeepMind and Google Gemma that predicts how human cells respond to treatments, aimed at speeding cancer research. It lets researchers run thousands of virtual experiments and is light enough for a single modern GPU. The post says the model tracks only the genes that actually change during treatment, uses a vocabulary of about 20K whole human genes instead of breaking them into text pieces, and pairs each cellular response with broader context such as chemical structures and local protein networks so it can predict reactions to new drugs.",
+      "engagement": {
+        "reactions": "3918",
+        "comments": "59",
+        "reposts": "352"
+      }
+    },
+    {
+      "id": "3b3a137c155af10e49d05693",
+      "capture_orders": [
+        565
+      ],
+      "author": "Zifeng Wang",
+      "author_url": "https://www.linkedin.com/in/zifengwang-ai/",
+      "post_url": "https://www.linkedin.com/posts/zifengwang-ai_ai-ai4s-autoresearch-ugcPost-7533795820668608512-7JAD/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Zifeng Wang (ex-UIUC) introduces FrontierAI4S v0.1, an open-ended benchmark for automating AI research for science, with 20 autoresearch environments across biology, medicine, physics, chemistry, and materials science. Agents are challenged to outperform frontier models such as AlphaQubit, AlphaFold 3, and RFdiffusion. He reports more than 2,000 H100 GPU-hours and $40K of agent experiments. Given 48 hours and a single H100 per task, Claude Fable 5.2 surpassed the frontier on 7 of 20 problems and GPT-6 Astra on 3 of 20, producing new architectures, learning strategies, and domain-specific algorithms. He links the blog, the benchmark, and a collection of agent discoveries.",
+      "external_links": [
+        {
+          "title": "Introducing FrontierAI4S: Towards Automated AI Research for Science",
+          "url": "https://openssi.dev/frontier-ai4s/blog/introducing-frontierai4s/"
+        },
+        {
+          "title": "GitHub - openssi-dev/FrontierAI4S: Benchmarking AI agents on frontier AI-for-science research",
+          "url": "https://github.com/openssi-dev/FrontierAI4S"
+        },
+        {
+          "title": "GitHub - openssi-dev/FrontierAI4S-Discoveries: Discoveries by FrontierAI4S",
+          "url": "https://github.com/openssi-dev/FrontierAI4S-Discoveries"
+        }
+      ],
+      "published_at": "2026-12-02T07:34:54.805Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Zifeng Wang (ex-UIUC) introduces FrontierAI4S v0.1, an open-ended benchmark for automating AI research for science, with 20 autoresearch environments across biology, medicine, physics, chemistry, and materials science. Agents are challenged to outperform frontier models such as AlphaQubit, AlphaFold 3, and RFdiffusion. He reports more than 2,000 H100 GPU-hours and $40K of agent experiments. Given 48 hours and a single H100 per task, Claude Fable 5.2 surpassed the frontier on 7 of 20 problems and GPT-6 Astra on 3 of 20, producing new architectures, learning strategies, and domain-specific algorithms. He links the blog, the benchmark, and a collection of agent discoveries.",
+      "engagement": {
+        "reactions": "86",
+        "comments": "6",
+        "reposts": "15"
+      }
+    },
+    {
+      "id": "0d478927c9cac7e77e3706a7",
+      "capture_orders": [
+        566
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/posts/intriguing-paper-from-microsoft-bookmark-share-7533914140172677122-594S/",
+      "observed_on": "2026-12-04",
+      "liked_on": null,
+      "published_on": "2026-12-02",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "DAIR.AI highlights a Microsoft paper on how much an agent harness should decide for the model, and says that with frontier models the answer is very little. Freehand gives the model a shell, its own memory, and a cost meter, and the model decides the workflow, the timeouts, and what to keep in context, with no fixed prompt workflow, tool suite, or compaction threshold. The post says that with frontier models, Freehand beats each model's own harness (Codex, Claude Code, and Gemini CLI) in all 11 settings, scoring 5.1 points higher on average at 49% lower cost, while the other harnesses take 17-62% longer on the same tasks. With lower-tier models, the first-party harnesses win again, so the right amount of scaffolding depends on the model.",
+      "external_links": [],
+      "published_at": "2026-12-02T15:25:04.373Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI highlights a Microsoft paper on how much an agent harness should decide for the model, and says that with frontier models the answer is very little. Freehand gives the model a shell, its own memory, and a cost meter, and the model decides the workflow, the timeouts, and what to keep in context, with no fixed prompt workflow, tool suite, or compaction threshold. The post says that with frontier models, Freehand beats each model's own harness (Codex, Claude Code, and Gemini CLI) in all 11 settings, scoring 5.1 points higher on average at 49% lower cost, while the other harnesses take 17-62% longer on the same tasks. With lower-tier models, the first-party harnesses win again, so the right amount of scaffolding depends on the model.",
+      "engagement": {
+        "reactions": "952",
+        "comments": "42",
+        "reposts": "81"
+      }
     }
   ]
 }
