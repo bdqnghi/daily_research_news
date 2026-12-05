@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_on": "2026-12-04",
+  "observed_on": "2026-12-05",
   "observations": [
     {
       "observed_on": "2026-10-24",
@@ -121,6 +121,12 @@
       "observed_activity_items": 13,
       "post_like_observations": 13,
       "note": "Incremental likes import. Per-post observed_on on these 13 records matches this batch. 11 additional reactions in the capture were already archived and are not recounted."
+    },
+    {
+      "observed_on": "2026-12-05",
+      "observed_activity_items": 4,
+      "post_like_observations": 4,
+      "note": "Incremental likes import. Per-post observed_on on these 4 records matches this batch."
     }
   ],
   "timezone": "America/Los_Angeles",
@@ -128,9 +134,9 @@
   "source_url": "https://www.linkedin.com/in/quocnghi/recent-activity/reactions/",
   "requested_reaction_year": 2026,
   "coverage": "partial",
-  "observed_activity_items": 566,
-  "post_like_observations": 565,
-  "post_summaries": 565,
+  "observed_activity_items": 570,
+  "post_like_observations": 569,
+  "post_summaries": 569,
   "identical_content_groups": [
     {
       "id": "1b037d71306bcc0b7be62118",
@@ -149,7 +155,7 @@
       "status": "Distinct original post permalinks verified; both posts retained separately with their own publication dates."
     }
   ],
-  "post_urls_captured": 565,
+  "post_urls_captured": 569,
   "exact_reaction_dates_available": false,
   "displayed_publication_age_range": [
     "6h",
@@ -178,10 +184,10 @@
     "Audit the expanded archive against all 2026 Like events."
   ],
   "date_basis": "post_publication_utc",
-  "publication_dates_resolved": 565,
+  "publication_dates_resolved": 569,
   "publication_dates_pending": 0,
-  "daily_note_count": 139,
-  "detailed_summaries": 565,
+  "daily_note_count": 140,
+  "detailed_summaries": 569,
   "publication_date_method": "Unix-millisecond timestamp encoded in original LinkedIn post ID (integer ID shifted right 22 bits), grouped by UTC publication day.",
   "exact_reaction_dates_required_for_daily_grouping": false
 }
