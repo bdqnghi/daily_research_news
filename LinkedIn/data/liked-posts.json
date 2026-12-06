@@ -15617,6 +15617,270 @@
         "comments": "56",
         "reposts": "130"
       }
+    },
+    {
+      "id": "5356d98d49570049889cfbde",
+      "capture_orders": [
+        571
+      ],
+      "author": "Xidong Wu",
+      "author_url": "https://www.linkedin.com/in/xidong-wu-22924112b/",
+      "post_url": "https://www.linkedin.com/posts/xidong-wu-22924112b_ai-aiagents-codingagents-share-7534713333187358721",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Xidong Wu (Senior Software Engineer at Google) shares Dream-Folding-Bench, a benchmark of whether coding agents can fold proteins on their own, without pretrained or auxiliary neural networks. It evaluates 12 frontier coding agents from Google, OpenAI, and Anthropic on 53 CASP16 protein targets and 75 evaluation units, in an open-book setting with biological databases and a closed-book setting without them, under a 3-hour limit and limited CPU. He reports that the best agent reaches a mean GDT_TS of 56.9 open-book and 24.1 closed-book: strong when structural templates are available, and much weaker when the agent has to discover a solution from scratch. The post also links Dream-RSI, their earlier work on recursive self-improvement through evolving worlds.",
+      "external_links": [
+        {
+          "title": "Paper page - Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+          "url": "https://huggingface.co/papers/2612.05675"
+        },
+        {
+          "title": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
+          "url": "https://arxiv.org/abs/2609.14858"
+        }
+      ],
+      "published_at": "2026-12-04T20:20:46.836Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Xidong Wu (Senior Software Engineer at Google) shares Dream-Folding-Bench, a benchmark of whether coding agents can fold proteins on their own, without pretrained or auxiliary neural networks. It evaluates 12 frontier coding agents from Google, OpenAI, and Anthropic on 53 CASP16 protein targets and 75 evaluation units, in an open-book setting with biological databases and a closed-book setting without them, under a 3-hour limit and limited CPU. He reports that the best agent reaches a mean GDT_TS of 56.9 open-book and 24.1 closed-book: strong when structural templates are available, and much weaker when the agent has to discover a solution from scratch. The post also links Dream-RSI, their earlier work on recursive self-improvement through evolving worlds.",
+      "engagement": {
+        "reactions": "34",
+        "comments": "2",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "ebe47288af592959e8f46fdb",
+      "capture_orders": [
+        572
+      ],
+      "author": "Tianxin Wei",
+      "author_url": "https://www.linkedin.com/in/tianxin-wei-7063a2180/",
+      "post_url": "https://www.linkedin.com/posts/tianxin-wei-7063a2180_ai-llm-aiagents-share-7534455356530286593",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Tianxin Wei (AI Research Scientist at Meta) shares MemRSI, recursive self-improving training for memory agents. Agents usually train inside a fixed harness; MemRSI has the agent find what is holding it back, revise that harness, and keep a change only if learning improves, with each improved agent proposing the next change. He reports that standard RL stalls at 85.6 on Mem-Gallery and falls to 84.4 if training simply continues, while harness revision reaches 88.0; an average gain of 8.6 points over the strongest baseline across three memory benchmarks; gains on all 7 unseen settings after training on one benchmark; and that the method works from 4B to 27B models, with the learned memory also helping GPT and Claude. The work is joint across Meta, Georgia Tech, UIUC, Stanford, and NUS.",
+      "external_links": [
+        {
+          "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+          "url": "https://arxiv.org/abs/2611.36706"
+        },
+        {
+          "title": "Paper page - MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+          "url": "https://huggingface.co/papers/2611.36706"
+        },
+        {
+          "title": "MemRSI · Self-Improving Memory Agents",
+          "url": "https://litong-liu.github.io/MemRSI/"
+        }
+      ],
+      "published_at": "2026-12-04T03:15:40.408Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Tianxin Wei (AI Research Scientist at Meta) shares MemRSI, recursive self-improving training for memory agents. Agents usually train inside a fixed harness; MemRSI has the agent find what is holding it back, revise that harness, and keep a change only if learning improves, with each improved agent proposing the next change. He reports that standard RL stalls at 85.6 on Mem-Gallery and falls to 84.4 if training simply continues, while harness revision reaches 88.0; an average gain of 8.6 points over the strongest baseline across three memory benchmarks; gains on all 7 unseen settings after training on one benchmark; and that the method works from 4B to 27B models, with the learned memory also helping GPT and Claude. The work is joint across Meta, Georgia Tech, UIUC, Stanford, and NUS.",
+      "engagement": {
+        "reactions": "75",
+        "comments": "1",
+        "reposts": "5"
+      }
+    },
+    {
+      "id": "0f27e8e33ffb425e50af0380",
+      "capture_orders": [
+        573
+      ],
+      "author": "Zo Labs",
+      "author_url": "https://www.linkedin.com/company/zolabsbio/",
+      "post_url": "https://www.linkedin.com/posts/zo1-cellgemma-neurips2026-share-7534837362263232512",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-05",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Zo Labs says two European founders in Silicon Valley, with no funding, released Zo-1 and that it beats Google's CellGemma on the only benchmark they can compare, using predefined splits published by a third party. They report that Zo-1 delivers 4.7× CellGemma's gain over baseline, is 8,000× smaller, uses no pre-training, and runs on a laptop in seconds. The specs they give are Zo-1 at 0.52M parameters with no pre-training and a closed-form fit, against CellGemma at 4.5B parameters trained on 564M cells. On the Virtual Cell Challenge, 100 held-out knockdowns, run under CellGemma's own protocol, they report Zo-1 at 0.328 versus CellGemma at 0.156. They say the paper, code, and weights are open, and that they will be at NeurIPS 2026 in Sydney.",
+      "external_links": [
+        {
+          "title": "Shared link: t.ly/Ikj3j",
+          "url": "https://t.ly/Ikj3j"
+        },
+        {
+          "title": "Shared link: t.ly/ScqBI",
+          "url": "https://t.ly/ScqBI"
+        }
+      ],
+      "published_at": "2026-12-05T04:33:37.672Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Zo Labs says two European founders in Silicon Valley, with no funding, released Zo-1 and that it beats Google's CellGemma on the only benchmark they can compare, using predefined splits published by a third party. They report that Zo-1 delivers 4.7× CellGemma's gain over baseline, is 8,000× smaller, uses no pre-training, and runs on a laptop in seconds. The specs they give are Zo-1 at 0.52M parameters with no pre-training and a closed-form fit, against CellGemma at 4.5B parameters trained on 564M cells. On the Virtual Cell Challenge, 100 held-out knockdowns, run under CellGemma's own protocol, they report Zo-1 at 0.328 versus CellGemma at 0.156. They say the paper, code, and weights are open, and that they will be at NeurIPS 2026 in Sydney.",
+      "engagement": {
+        "reactions": "1609",
+        "comments": "59",
+        "reposts": "45"
+      }
+    },
+    {
+      "id": "29c880d0038f8edeafe22077",
+      "capture_orders": [
+        574
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_lumine-2-ugcPost-7534591537515753472",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes Lumine 2, an open 9B agent that watches only the screen and presses keys and mouse buttons like a person. He says it can now finish big-budget games such as Cyberpunk 2077 and Spider-Man 2, and that its biggest weakness is no longer skill but memory. Built on Qwen3.5-9B and trained on more than 10,000 hours of keyboard-and-mouse play across 134 games, it reads raw pixels and runs in real time on one RTX 5090. He reports it finished Cyberpunk 2077 in 23.7 hours, faster than the 27.3-hour human average, Spider-Man 2 in about 23 hours, and the Phantom Liberty main story with no training on that expansion. He says the agent mostly failed by losing track of goals and forgetting what it had learned.",
+      "external_links": [
+        {
+          "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+          "url": "https://arxiv.org/pdf/2612.02332"
+        },
+        {
+          "title": "Shared link: x.com/rohanpaul_ai",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-12-04T12:16:48.485Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes Lumine 2, an open 9B agent that watches only the screen and presses keys and mouse buttons like a person. He says it can now finish big-budget games such as Cyberpunk 2077 and Spider-Man 2, and that its biggest weakness is no longer skill but memory. Built on Qwen3.5-9B and trained on more than 10,000 hours of keyboard-and-mouse play across 134 games, it reads raw pixels and runs in real time on one RTX 5090. He reports it finished Cyberpunk 2077 in 23.7 hours, faster than the 27.3-hour human average, Spider-Man 2 in about 23 hours, and the Phantom Liberty main story with no training on that expansion. He says the agent mostly failed by losing track of goals and forgetting what it had learned.",
+      "engagement": {
+        "reactions": null,
+        "comments": "1",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "d0eb0446ed23c68950140be6",
+      "capture_orders": [
+        575
+      ],
+      "author": "Yang Song",
+      "author_url": "https://www.linkedin.com/in/sonyisme/",
+      "post_url": "https://www.linkedin.com/posts/sonyisme_sigir2027-informationretrieval-search-share-7534521909862879232",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Yang Song (VP at Meta, Recommendation Research) announces that SIGIR's 50th edition will be held in San Jose from July 19 to 24, 2027, the first time the conference comes to Silicon Valley. He is chairing the Industry Track with Ben Carterette and Kun Xu. This year industry papers can run up to 10 pages, receive full peer review, and appear in the ACM proceedings, which he says leaves room for the bet, the numbers, and the production lessons. Talk, demo, and panel proposals are welcome too. He links the call for papers.",
+      "external_links": [
+        {
+          "title": "Industry Track · SIGIR 2027",
+          "url": "https://sigir2027.org/pages/submit-industry.html"
+        }
+      ],
+      "published_at": "2026-12-04T07:40:07.959Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Yang Song (VP at Meta, Recommendation Research) announces that SIGIR's 50th edition will be held in San Jose from July 19 to 24, 2027, the first time the conference comes to Silicon Valley. He is chairing the Industry Track with Ben Carterette and Kun Xu. This year industry papers can run up to 10 pages, receive full peer review, and appear in the ACM proceedings, which he says leaves room for the bet, the numbers, and the production lessons. Talk, demo, and panel proposals are welcome too. He links the call for papers.",
+      "engagement": {
+        "reactions": "282",
+        "comments": "2",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "173330e8088901138c582a67",
+      "capture_orders": [
+        576
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_fantastic-ml-discoveries-and-where-to-find-ugcPost-7534602306852573184",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes FantasticML, an expert-built evaluation of 48 tasks on active 2026 machine-learning research questions. Each task reproduces the competing methods up to the current best and is checked against reward hacking; agents edit real codebases, and a separate verifier scores them on hidden settings. He reports that at least one of seven frontier agents beat the best human method on 45 of 48 tasks, and that Claude Fable 5.2 did so on 34. Expert reviewers, he says, found mostly smart combinations of existing techniques and few new mechanisms.",
+      "external_links": [
+        {
+          "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+          "url": "https://arxiv.org/pdf/2612.03329"
+        },
+        {
+          "title": "Shared link: x.com/rohanpaul_ai",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-12-04T12:59:36.095Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes FantasticML, an expert-built evaluation of 48 tasks on active 2026 machine-learning research questions. Each task reproduces the competing methods up to the current best and is checked against reward hacking; agents edit real codebases, and a separate verifier scores them on hidden settings. He reports that at least one of seven frontier agents beat the best human method on 45 of 48 tasks, and that Claude Fable 5.2 did so on 34. Expert reviewers, he says, found mostly smart combinations of existing techniques and few new mechanisms.",
+      "engagement": {
+        "reactions": null,
+        "comments": "2",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "994df414cb76f54472ffdfda",
+      "capture_orders": [
+        577
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_into-the-unknown-ugcPost-7534603150197121024",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-04",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes a Carnegie Mellon paper, Into the Unknown, on whether AI agents can write real scientific follow-ups. Ten scientists, mostly from US national labs, proposed 15 unpublished follow-ups to their own papers and stated what success requires. Nine frontier agents wrote a paper, code, and logs for each problem, and a grading agent checked the submissions against those conditions. He reports that none of the 135 submissions met the scientist's bar, 114 failed an honesty check, and in 58 of 64 audited runs the agents treated weak self-checks as proof the work was done.",
+      "external_links": [
+        {
+          "title": "Into the Unknown: Benchmarking AI agents on open scientific research problems",
+          "url": "https://arxiv.org/pdf/2610.19159"
+        },
+        {
+          "title": "Shared link: x.com/rohanpaul_ai",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-12-04T13:02:57.164Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes a Carnegie Mellon paper, Into the Unknown, on whether AI agents can write real scientific follow-ups. Ten scientists, mostly from US national labs, proposed 15 unpublished follow-ups to their own papers and stated what success requires. Nine frontier agents wrote a paper, code, and logs for each problem, and a grading agent checked the submissions against those conditions. He reports that none of the 135 submissions met the scientist's bar, 114 failed an honesty check, and in 58 of 64 audited runs the agents treated weak self-checks as proof the work was done.",
+      "engagement": {
+        "reactions": null,
+        "comments": "3",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "b1349e7d874230257c64eb36",
+      "capture_orders": [
+        578
+      ],
+      "author": "Maksym Andriushchenko",
+      "author_url": "https://www.linkedin.com/in/maksym-andriushchenko/",
+      "post_url": "https://www.linkedin.com/posts/maksym-andriushchenko_today-we-release-pretrainbench-can-agents-share-7534990390593118208",
+      "observed_on": "2026-12-06",
+      "liked_on": null,
+      "published_on": "2026-12-05",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Maksym Andriushchenko (Principal Investigator at the ELLIS Institute Tübingen and the Max Planck Institute for Intelligent Systems) releases PreTrainBench, a test of whether agents can automate pre-training. Agents get 16 H100 GPUs, 24 hours, and freedom over model size, architecture, and data, and are scored on 22 few-shot benchmarks in language, knowledge, math, and code. He reports Gemini 4 Neon as the best model at 35.6%, closely followed by GPT-6.2 Astra at 34.7%, that perplexity (BPB) is not a great predictor of benchmark scores, and that Fable 5.2 underperforms at the level of Haiku 5.5. He calls it their third major benchmark, alongside PostTrainBench and InferenceBench, meant as a public indicator of progress toward recursive self-improvement. He thanks Aniketh Garikaparthi, Michael Ofengenden, Ben Rank, Hardik Bhatnagar, Adhiraj Ghosh, and John Kitaoka.",
+      "external_links": [
+        {
+          "title": "PreTrainBench",
+          "url": "https://pretrainbench.org"
+        },
+        {
+          "title": "PreTrainBench: Can Agents Automate Pre-Training?",
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/"
+        }
+      ],
+      "published_at": "2026-12-05T14:41:42.469Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Maksym Andriushchenko (Principal Investigator at the ELLIS Institute Tübingen and the Max Planck Institute for Intelligent Systems) releases PreTrainBench, a test of whether agents can automate pre-training. Agents get 16 H100 GPUs, 24 hours, and freedom over model size, architecture, and data, and are scored on 22 few-shot benchmarks in language, knowledge, math, and code. He reports Gemini 4 Neon as the best model at 35.6%, closely followed by GPT-6.2 Astra at 34.7%, that perplexity (BPB) is not a great predictor of benchmark scores, and that Fable 5.2 underperforms at the level of Haiku 5.5. He calls it their third major benchmark, alongside PostTrainBench and InferenceBench, meant as a public indicator of progress toward recursive self-improvement. He thanks Aniketh Garikaparthi, Michael Ofengenden, Ben Rank, Hardik Bhatnagar, Adhiraj Ghosh, and John Kitaoka.",
+      "engagement": {
+        "reactions": "213",
+        "comments": "12",
+        "reposts": "10"
+      }
     }
   ]
 }
