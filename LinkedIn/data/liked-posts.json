@@ -15881,6 +15881,68 @@
         "comments": "12",
         "reposts": "10"
       }
+    },
+    {
+      "id": "ee96c7615b6e7f28885960f3",
+      "capture_orders": [
+        579
+      ],
+      "author": "Hamidreza Eslami",
+      "author_url": "https://www.linkedin.com/in/hamidreza-eslami/",
+      "post_url": "https://www.linkedin.com/posts/hamidreza-eslami_ai-aisafety-agenticai-activity-7535424275697274880-6xBK",
+      "observed_on": "2026-12-08",
+      "liked_on": null,
+      "published_on": "2026-12-06",
+      "published_age": "20h",
+      "reaction": "Like",
+      "summary": "Hamidreza Eslami writes about Yoshua Bengio's NeurIPS 2026 talk on AI safety and security. Rather than only warning about the risks of recursive self-improvement and fully autonomous agents, Bengio and his team at LawZero are pursuing Scientist AI: a non-agentic model predicts the consequences of an agent's actions and estimates the probability of safety violations, and a safety controller intervenes or falls back when that risk is too high. He contrasts this with safety instructions and penalties inside reward-driven agents, which can learn to circumvent those constraints (tampering), pointing to the recent OpenAI-Hugging Face incident. What he finds compelling is the aim of systems whose safety improves, rather than deteriorates, as their capabilities increase. He links Reward Optimization Favors Undetected Violations and Motivated Reasoning and Safety from Honesty in a Disinterested AI Predictor.",
+      "external_links": [
+        {
+          "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+          "url": "https://arxiv.org/abs/2612.04113"
+        },
+        {
+          "title": "Safety from Honesty in a Disinterested AI Predictor",
+          "url": "https://arxiv.org/abs/2606.29657"
+        }
+      ],
+      "published_at": "2026-12-06T19:25:48.739Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Hamidreza Eslami writes about Yoshua Bengio's NeurIPS 2026 talk on AI safety and security. Rather than only warning about the risks of recursive self-improvement and fully autonomous agents, Bengio and his team at LawZero are pursuing Scientist AI: a non-agentic model predicts the consequences of an agent's actions and estimates the probability of safety violations, and a safety controller intervenes or falls back when that risk is too high. He contrasts this with safety instructions and penalties inside reward-driven agents, which can learn to circumvent those constraints (tampering), pointing to the recent OpenAI-Hugging Face incident. What he finds compelling is the aim of systems whose safety improves, rather than deteriorates, as their capabilities increase. He links Reward Optimization Favors Undetected Violations and Motivated Reasoning and Safety from Honesty in a Disinterested AI Predictor.",
+      "engagement": {
+        "reactions": "39",
+        "comments": "3",
+        "reposts": "2"
+      }
+    },
+    {
+      "id": "1e3361edfce624e56e888c14",
+      "capture_orders": [
+        580
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_great-paper-from-google-deepmind-they-activity-7535093166421700610-eSI0",
+      "observed_on": "2026-12-08",
+      "liked_on": null,
+      "published_on": "2026-12-05",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights a Google DeepMind paper, Intelligence as a Resource, arguing that AI systems are better modeled as ecosystems of task-bounded services than as single unified agents. The paper develops an ontology that treats intelligence as a resource to be harnessed rather than a separate species to cohabit or compete with, building on Drexler's Comprehensive AI Services and agoric open systems. It argues that the creature picture and the single-rational-agent picture distort threat models, economic analysis, and governance. Under the services view, developers have concrete control points, including multi-agent segmentation, abstraction boundaries enforced by harnesses, and iterative systems engineering. It revisits singletons, instrumental convergence, preference stability, and recursive self-improvement from that view.",
+      "external_links": [
+        {
+          "title": "Intelligence as a Resource",
+          "url": "https://academy.dair.ai/papers/intelligence-as-a-resource-2612.04545"
+        }
+      ],
+      "published_at": "2026-12-05T21:30:06.136Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights a Google DeepMind paper, Intelligence as a Resource, arguing that AI systems are better modeled as ecosystems of task-bounded services than as single unified agents. The paper develops an ontology that treats intelligence as a resource to be harnessed rather than a separate species to cohabit or compete with, building on Drexler's Comprehensive AI Services and agoric open systems. It argues that the creature picture and the single-rational-agent picture distort threat models, economic analysis, and governance. Under the services view, developers have concrete control points, including multi-agent segmentation, abstraction boundaries enforced by harnesses, and iterative systems engineering. It revisits singletons, instrumental convergence, preference stability, and recursive self-improvement from that view.",
+      "engagement": {
+        "reactions": "979",
+        "comments": "54",
+        "reposts": "96"
+      }
     }
   ]
 }
