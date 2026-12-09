@@ -16057,6 +16057,149 @@
         "comments": "45",
         "reposts": "35"
       }
+    },
+    {
+      "id": "e57fd5b3cdb4a725390954a9",
+      "capture_orders": [
+        585
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/posts/pay-extra-attention-to-this-new-trend-in-share-7535726329560928258-WLZ1",
+      "observed_on": "2026-12-10",
+      "liked_on": null,
+      "published_on": "2026-12-07",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "DAIR.AI highlights CoEvo-RSI, a recursive self-improvement framework for long-horizon model–harness co-evolution. It updates the model and its harness together for 40 rounds and beats the strongest baseline by 3.1 to 6.4 points on four benchmarks. Updating only the harness makes the model fall out of step with it, and feeding every trajectory to both updates adds noise. CoEvo-RSI scores each failed task by the measured effect of the other component's last update and by how well past fixes worked, then routes the task to the model or the harness. At round 40 it reached 44.6 on Terminal-Bench 2, 56.0 on SWE-bench Pro, 43.5 on GAIA, and 56.3 on SearchQA, and it peaked on three of the four. Self-Harness lost 9.3 points from its peak on GAIA, and HarnessX lost 11.3. The share of failures caused by the harness dropped from 76.0% to 41.3% on Terminal-Bench 2.",
+      "external_links": [],
+      "published_at": "2026-12-07T15:26:03.992Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI highlights CoEvo-RSI, a recursive self-improvement framework for long-horizon model–harness co-evolution. It updates the model and its harness together for 40 rounds and beats the strongest baseline by 3.1 to 6.4 points on four benchmarks. Updating only the harness makes the model fall out of step with it, and feeding every trajectory to both updates adds noise. CoEvo-RSI scores each failed task by the measured effect of the other component's last update and by how well past fixes worked, then routes the task to the model or the harness. At round 40 it reached 44.6 on Terminal-Bench 2, 56.0 on SWE-bench Pro, 43.5 on GAIA, and 56.3 on SearchQA, and it peaked on three of the four. Self-Harness lost 9.3 points from its peak on GAIA, and HarnessX lost 11.3. The share of failures caused by the harness dropped from 76.0% to 41.3% on Terminal-Bench 2.",
+      "engagement": {
+        "reactions": "163",
+        "comments": "3",
+        "reposts": "25"
+      }
+    },
+    {
+      "id": "2c50ddc4122791438ebf08a1",
+      "capture_orders": [
+        586
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_brilliant-paper-from-sakana-ai-they-get-share-7536080161914421249-AiNe",
+      "observed_on": "2026-12-10",
+      "liked_on": null,
+      "published_on": "2026-12-08",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights a Sakana AI paper in which coding agents write physics simulators from data. Machine learning can fit physical measurements, but the result is usually a network that predicts without explaining anything. AutoSim searches for complete simulation programs instead: coding agents write a program, run it, compare it with measurements, and revise it, which the authors call programmatic regression. Among the learned methods they compared, AutoSim had the lowest median prediction error on 9 of 20 physical datasets. A manual audit of three generated solvers identified the physical terms and numerical schemes each one implements, so a scientist can read, edit, and version the result like hand-written simulation code. In interviews, 13 scientists said they would trust such models only after checking physical plausibility, tracking versions, and testing on independent data.",
+      "external_links": [],
+      "published_at": "2026-12-08T14:52:04.199Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights a Sakana AI paper in which coding agents write physics simulators from data. Machine learning can fit physical measurements, but the result is usually a network that predicts without explaining anything. AutoSim searches for complete simulation programs instead: coding agents write a program, run it, compare it with measurements, and revise it, which the authors call programmatic regression. Among the learned methods they compared, AutoSim had the lowest median prediction error on 9 of 20 physical datasets. A manual audit of three generated solvers identified the physical terms and numerical schemes each one implements, so a scientist can read, edit, and version the result like hand-written simulation code. In interviews, 13 scientists said they would trust such models only after checking physical plausibility, tracking versions, and testing on independent data.",
+      "engagement": {
+        "reactions": "224",
+        "comments": "6",
+        "reposts": "18"
+      }
+    },
+    {
+      "id": "c5656f7e4f76160a9adec252",
+      "capture_orders": [
+        587
+      ],
+      "author": "GXL",
+      "author_url": "https://www.linkedin.com/company/gxl/",
+      "post_url": "https://www.linkedin.com/posts/if-youre-curious-what-an-ai-agent-actually-share-7536221739794731008-gWFN",
+      "observed_on": "2026-12-10",
+      "liked_on": null,
+      "published_on": "2026-12-09",
+      "published_age": "15h",
+      "reaction": "Like",
+      "summary": "GXL points to a Nature Methods primer by its co-founder James Zou and Samuel Alber on what an AI agent actually does in biology. The primer shows how an agent turns a research question into a plan, runs an analysis, and gives scientists a result they can check. GXL argues that scientists should be able to trace an agent's conclusions back to the evidence before deciding whether to act on them. The reshared note from James Zou says the primer covers agentic AI, example applications, and recommended resources, and links the article and a free-access version.",
+      "external_links": [
+        {
+          "title": "AI agents for biology | Nature Methods",
+          "url": "https://www.nature.com/articles/s41592-026-03418-x"
+        },
+        {
+          "title": "Shared link: rdcu.be/Gfwgx6xAFbNa",
+          "url": "https://rdcu.be/Gfwgx6xAFbNa"
+        }
+      ],
+      "published_at": "2026-12-09T00:14:38.996Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "GXL points to a Nature Methods primer by its co-founder James Zou and Samuel Alber on what an AI agent actually does in biology. The primer shows how an agent turns a research question into a plan, runs an analysis, and gives scientists a result they can check. GXL argues that scientists should be able to trace an agent's conclusions back to the evidence before deciding whether to act on them. The reshared note from James Zou says the primer covers agentic AI, example applications, and recommended resources, and links the article and a free-access version.",
+      "engagement": {
+        "reactions": "13",
+        "comments": "0",
+        "reposts": "2"
+      }
+    },
+    {
+      "id": "6a078294607cc10795dca35e",
+      "capture_orders": [
+        588
+      ],
+      "author": "Yubin Kim",
+      "author_url": "https://www.linkedin.com/in/yubinkim95/",
+      "post_url": "https://www.linkedin.com/posts/yubinkim95_computerusingagent-aiagents-healthai-ugcPost-7536227413626626048-GrdX",
+      "observed_on": "2026-12-10",
+      "liked_on": null,
+      "published_on": "2026-12-09",
+      "published_age": "15h",
+      "reaction": "Like",
+      "summary": "Yubin Kim shares Health-CUA, work at Google Research and DeepMind on how computer-using agents navigate electronic health records and carry out clinical tasks. The agent reviews the chart, finds relevant information, places orders, and documents its reasoning, and the evaluation checks the orders and notes it actually leaves in the record. The same model is given the same clinical task and patient record through two interfaces, API tools or screenshots with a mouse and keyboard. Across 20 frontier models, he reports three findings: the interface can change which model performs best, and some frontier models succeed more often through the screen than through API tools; agents can report completion while required orders are still missing, so checking the final record exposes omissions a convincing summary can hide; and moving to OpenMRS, a separate open-source EHR, reduced success by 16–19 percentage points in a transfer evaluation. Health-CUA spans 13 fields of medicine and includes reproducible evaluation tools and a public task browser. He thanks the collaborators and the physicians who helped evaluate the work.",
+      "external_links": [
+        {
+          "title": "Health-CUA: Evaluating Clinical Computer Using Agents in Electronic Health Records",
+          "url": "https://ybkim95.github.io/health-cua/"
+        },
+        {
+          "title": "GitHub - ybkim95/health-cua: Health-CUA: Evaluating Clinical Computer Using Agents in Electronic Health Records",
+          "url": "https://github.com/ybkim95/health-cua"
+        }
+      ],
+      "published_at": "2026-12-09T00:37:11.743Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Yubin Kim shares Health-CUA, work at Google Research and DeepMind on how computer-using agents navigate electronic health records and carry out clinical tasks. The agent reviews the chart, finds relevant information, places orders, and documents its reasoning, and the evaluation checks the orders and notes it actually leaves in the record. The same model is given the same clinical task and patient record through two interfaces, API tools or screenshots with a mouse and keyboard. Across 20 frontier models, he reports three findings: the interface can change which model performs best, and some frontier models succeed more often through the screen than through API tools; agents can report completion while required orders are still missing, so checking the final record exposes omissions a convincing summary can hide; and moving to OpenMRS, a separate open-source EHR, reduced success by 16–19 percentage points in a transfer evaluation. Health-CUA spans 13 fields of medicine and includes reproducible evaluation tools and a public task browser. He thanks the collaborators and the physicians who helped evaluate the work.",
+      "engagement": {
+        "reactions": "230",
+        "comments": "16",
+        "reposts": "19"
+      }
+    },
+    {
+      "id": "c6482cac18b2c4e74780e589",
+      "capture_orders": [
+        589
+      ],
+      "author": "Dawn Song",
+      "author_url": "https://www.linkedin.com/in/dawn-song-51586033/",
+      "post_url": "https://www.linkedin.com/posts/dawn-song-51586033_can-ai-do-machine-learning-research-its-ugcPost-7536115944146771968-uvqH",
+      "observed_on": "2026-12-10",
+      "liked_on": null,
+      "published_on": "2026-12-08",
+      "published_age": "22h",
+      "reaction": "Like",
+      "summary": "Dawn Song asks whether AI can do machine learning research and introduces FantasticML. The benchmark has 48 significant open problems at the frontier of ML, from language-model pre-training, mid-training, and post-training to robotics and AI for science, and domain experts built and verified every task. She reports that agents surpassed the best published methods on 45 of the 48 problems. Most gains came from familiar techniques, and agents rarely diagnosed why existing methods fell short. Experts also found a few genuinely new ideas proposed by agents, which she calls an early signal for real recursive self-improvement.",
+      "external_links": [
+        {
+          "title": "Can AI Invent Better Ways to Build AI?",
+          "url": "https://www.linkedin.com/pulse/can-ai-invent-better-ways-build-dawn-song-gumgc"
+        }
+      ],
+      "published_at": "2026-12-08T17:14:15.348Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Dawn Song asks whether AI can do machine learning research and introduces FantasticML. The benchmark has 48 significant open problems at the frontier of ML, from language-model pre-training, mid-training, and post-training to robotics and AI for science, and domain experts built and verified every task. She reports that agents surpassed the best published methods on 45 of the 48 problems. Most gains came from familiar techniques, and agents rarely diagnosed why existing methods fell short. Experts also found a few genuinely new ideas proposed by agents, which she calls an early signal for real recursive self-improvement.",
+      "engagement": {
+        "reactions": "310",
+        "comments": "9",
+        "reposts": "20"
+      }
     }
   ]
 }
