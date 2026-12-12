@@ -16200,6 +16200,83 @@
         "comments": "9",
         "reposts": "20"
       }
+    },
+    {
+      "id": "59bb11b3f8b870194483e2c3",
+      "capture_orders": [
+        590
+      ],
+      "author": "Bryan Bonnet",
+      "author_url": "https://www.linkedin.com/in/bryanbonnet/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536819423912026112/",
+      "observed_on": "2026-12-13",
+      "liked_on": null,
+      "published_on": "2026-12-10",
+      "published_age": "2d • Edited",
+      "reaction": "Like",
+      "summary": "Bryan Bonnet describes finishing a day of coding with AI agents having shipped more code than usual and still feeling more drained than writing it by hand. He looked into research on flow, variable rewards, and context switching, shared a short writeup internally at Google that resonated with colleagues, and published it externally along with a few habits that have helped. He asks whether others hit the same fatigue and what has worked for them.",
+      "external_links": [
+        {
+          "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+          "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/"
+        }
+      ],
+      "published_at": "2026-12-10T15:49:37.994Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Bryan Bonnet describes finishing a day of coding with AI agents having shipped more code than usual and still feeling more drained than writing it by hand. He looked into research on flow, variable rewards, and context switching, shared a short writeup internally at Google that resonated with colleagues, and published it externally along with a few habits that have helped. He asks whether others hit the same fatigue and what has worked for them.",
+      "engagement": {
+        "reactions": "854",
+        "comments": "61",
+        "reposts": "45"
+      }
+    },
+    {
+      "id": "ca46c777915897c72fabfabe",
+      "capture_orders": [
+        591
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7537161850816278528/",
+      "observed_on": "2026-12-13",
+      "liked_on": null,
+      "published_on": "2026-12-11",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "DAIR.AI highlights a Meta FAIR paper on agents that automate AI research, aimed at people tracking recursive self-improvement. Mini-Frontier-Lab gives agents 29 long research tasks on real training stacks (vLLM, verl, TRL, and Megatron-LM) and a full 8-GPU node, with clocks of 3 to 14 hours. Each task has a performance bar set by human experts. In the full-loop setting, the agent carries its own output from pre-training through mid-training, SFT, RL, and RLHF, building an LLM from scratch. Across 8 frontier models, the best reaches the bar 3.4% of the time (pass@1) and closes less than half of the gap between the task baseline and the bar. Behavior logs show that after reading a result, agents rerun a variant of the same idea about five times as often as they switch to a new one, and those reruns rarely help.",
+      "external_links": [],
+      "published_at": "2026-12-11T14:30:18.930Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI highlights a Meta FAIR paper on agents that automate AI research, aimed at people tracking recursive self-improvement. Mini-Frontier-Lab gives agents 29 long research tasks on real training stacks (vLLM, verl, TRL, and Megatron-LM) and a full 8-GPU node, with clocks of 3 to 14 hours. Each task has a performance bar set by human experts. In the full-loop setting, the agent carries its own output from pre-training through mid-training, SFT, RL, and RLHF, building an LLM from scratch. Across 8 frontier models, the best reaches the bar 3.4% of the time (pass@1) and closes less than half of the gap between the task baseline and the bar. Behavior logs show that after reading a result, agents rerun a variant of the same idea about five times as often as they switch to a new one, and those reruns rarely help.",
+      "engagement": {
+        "reactions": "141",
+        "comments": "4",
+        "reposts": "10"
+      }
+    },
+    {
+      "id": "5012113b0e29b0a1537302d3",
+      "capture_orders": [
+        592
+      ],
+      "author": "Anup Vanarse",
+      "author_url": "https://www.linkedin.com/in/anupvanarse/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536538701896536064/",
+      "observed_on": "2026-12-13",
+      "liked_on": null,
+      "published_on": "2026-12-09",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Anup Vanarse reports from day 2 of NeurIPS 2026 on work beyond LLMs. He highlights efficiency as an architectural choice, including fully ternary vision transformers and the evolution of Mamba and state-space models for computer vision; multimodal models moving from single images toward events across video, audio, and time, with NVIDIA's Audio-Visual Flamingo as an example; agents shifting from following instructions to experimenting and improving their own approaches, including on resource-constrained devices; and world models for physical AI that anticipate consequences rather than only reacting. Beyond posters, he mentions Sony's multimodal embeddings, NVIDIA's Nemotron, and Base Compute, a Melbourne company working on sovereign edge AI. He and Tanvesh Takawale from Arkeus are at the conference for conversations on edge ML, computer vision, and AI.",
+      "external_links": [],
+      "published_at": "2026-12-09T21:14:08.650Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Anup Vanarse reports from day 2 of NeurIPS 2026 on work beyond LLMs. He highlights efficiency as an architectural choice, including fully ternary vision transformers and the evolution of Mamba and state-space models for computer vision; multimodal models moving from single images toward events across video, audio, and time, with NVIDIA's Audio-Visual Flamingo as an example; agents shifting from following instructions to experimenting and improving their own approaches, including on resource-constrained devices; and world models for physical AI that anticipate consequences rather than only reacting. Beyond posters, he mentions Sony's multimodal embeddings, NVIDIA's Nemotron, and Base Compute, a Melbourne company working on sovereign edge AI. He and Tanvesh Takawale from Arkeus are at the conference for conversations on edge ML, computer vision, and AI.",
+      "engagement": {
+        "reactions": "241",
+        "comments": "3",
+        "reposts": "3"
+      }
     }
   ]
 }
