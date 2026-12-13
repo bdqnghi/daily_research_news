@@ -16277,6 +16277,131 @@
         "comments": "3",
         "reposts": "3"
       }
+    },
+    {
+      "id": "afee78874961942587f4f7a6",
+      "capture_orders": [
+        593
+      ],
+      "author": "Pascal Biese",
+      "author_url": "https://www.linkedin.com/in/pascalbiese/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7537104674504687616/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-11",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Pascal Biese says harness benchmarks are broken, and the problem is not the data. Researchers from MIT, Microsoft, and six other institutions released Nacra, an open-source control plane to stop infrastructure crashes from corrupting AI agent evaluations and training data. Teams running thousands of agent trials usually rely on ad hoc scripts that score every non-passing run as zero, even when an API rate limit, a container crash, or an outdated test caused the failure, which drags down evaluation scores and poisons reinforcement-learning data. Nacra sits between RL training frameworks and agent testing tools and manages all run state in one place. It isolates credentials, scrubs leaked secrets before saving logs, and enforces a rule that infrastructure faults, timeouts, and stale tests never receive a numeric score. Humans and AI coding agents operate it under the same server-enforced permissions, with human-only approval gates. In sustained stress tests, a single Nacra process handled about 344 completed trials a minute, or over 500,000 trials a day. Throughput plateaus near 350 trials a minute on that single process, and starting a fresh server per trial still takes 9 to 11 seconds for frameworks built around long-lived environments. The code is public on GitHub under an Apache 2.0 license. He says that half the time an AI agent looks broken in a benchmark, the problem is the test rig, not the model.",
+      "external_links": [],
+      "published_at": "2026-12-11T10:43:07.035Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pascal Biese says harness benchmarks are broken, and the problem is not the data. Researchers from MIT, Microsoft, and six other institutions released Nacra, an open-source control plane to stop infrastructure crashes from corrupting AI agent evaluations and training data. Teams running thousands of agent trials usually rely on ad hoc scripts that score every non-passing run as zero, even when an API rate limit, a container crash, or an outdated test caused the failure, which drags down evaluation scores and poisons reinforcement-learning data. Nacra sits between RL training frameworks and agent testing tools and manages all run state in one place. It isolates credentials, scrubs leaked secrets before saving logs, and enforces a rule that infrastructure faults, timeouts, and stale tests never receive a numeric score. Humans and AI coding agents operate it under the same server-enforced permissions, with human-only approval gates. In sustained stress tests, a single Nacra process handled about 344 completed trials a minute, or over 500,000 trials a day. Throughput plateaus near 350 trials a minute on that single process, and starting a fresh server per trial still takes 9 to 11 seconds for frameworks built around long-lived environments. The code is public on GitHub under an Apache 2.0 license. He says that half the time an AI agent looks broken in a benchmark, the problem is the test rig, not the model.",
+      "engagement": {
+        "reactions": "44",
+        "comments": "26",
+        "reposts": "4"
+      }
+    },
+    {
+      "id": "713ed149360ec5fd494c9e7c",
+      "capture_orders": [
+        594
+      ],
+      "author": "Maksym Andriushchenko",
+      "author_url": "https://www.linkedin.com/in/maksym-andriushchenko/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7537277932004794368/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-11",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Maksym Andriushchenko (Principal Investigator at the ELLIS Institute Tübingen and the Max Planck Institute for Intelligent Systems) says it is good to see PostTrainBench used as one of the five benchmarks that informed OpenAI's assessment of the AI self-improvement capabilities of GPT-6.3 Astra. As recursive self-improvement approaches, he argues that more high-quality evaluations are needed to decide how to handle this development. He points to the GPT-6.3 Astra System Card for the details, including the results on PostTrainBench (Lite).",
+      "external_links": [
+        {
+          "title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra/"
+        }
+      ],
+      "published_at": "2026-12-11T22:11:34.842Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Maksym Andriushchenko (Principal Investigator at the ELLIS Institute Tübingen and the Max Planck Institute for Intelligent Systems) says it is good to see PostTrainBench used as one of the five benchmarks that informed OpenAI's assessment of the AI self-improvement capabilities of GPT-6.3 Astra. As recursive self-improvement approaches, he argues that more high-quality evaluations are needed to decide how to handle this development. He points to the GPT-6.3 Astra System Card for the details, including the results on PostTrainBench (Lite).",
+      "engagement": {
+        "reactions": "56",
+        "comments": "0",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "36555d44e4a10d34799005ae",
+      "capture_orders": [
+        595
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536435001052221440/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-09",
+      "published_age": "4d",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights a CMU paper that trains small language models to orchestrate their own exploration across parallel agents. As a chain of thought gets longer, more of its compute goes to refining approaches it already tried, which the authors call exploration contraction. Multi-agent orchestration should help, since an orchestrator can pick distinct directions and send them to parallel workers, but he says current LLMs make poor orchestrators: they solve the problem themselves, propose redundant directions, and stop early, and scaling the model does not change this. LOrE trains the orchestrator in two stages. Midtraining on synthetic rollouts teaches good orchestration behavior, then multi-turn RL with an exploration bonus improves it. Workers send back short summaries, so the orchestrator's context grows slowly. The 9B and 27B orchestrators keep improving as test-time compute passes 1M tokens on research-level math, computer science, and science benchmarks, including FrontierScience Olympiad and HLE-Diamond. He concludes that orchestration is a skill a model has to be trained for, and that a bigger base model does not provide it out of the box.",
+      "external_links": [],
+      "published_at": "2026-12-09T14:22:04.442Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights a CMU paper that trains small language models to orchestrate their own exploration across parallel agents. As a chain of thought gets longer, more of its compute goes to refining approaches it already tried, which the authors call exploration contraction. Multi-agent orchestration should help, since an orchestrator can pick distinct directions and send them to parallel workers, but he says current LLMs make poor orchestrators: they solve the problem themselves, propose redundant directions, and stop early, and scaling the model does not change this. LOrE trains the orchestrator in two stages. Midtraining on synthetic rollouts teaches good orchestration behavior, then multi-turn RL with an exploration bonus improves it. Workers send back short summaries, so the orchestrator's context grows slowly. The 9B and 27B orchestrators keep improving as test-time compute passes 1M tokens on research-level math, computer science, and science benchmarks, including FrontierScience Olympiad and HLE-Diamond. He concludes that orchestration is a skill a model has to be trained for, and that a bigger base model does not provide it out of the box.",
+      "engagement": {
+        "reactions": "681",
+        "comments": "24",
+        "reposts": "70"
+      }
+    },
+    {
+      "id": "5c278ecbf356a1d9f008adaf",
+      "capture_orders": [
+        596
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7536801918560563200/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-10",
+      "published_age": "3d",
+      "reaction": "Like",
+      "summary": "DAIR.AI summarizes a paper finding that recursive harness improvement does not compound yet. Self-improvement papers usually compare the first generation with the last; this work measured every intermediate generation. A creator agent edits the harness of a web search agent. Both share one base model, and the creator itself evolves over generations. The question is whether each new creator improves the harness more than the previous one. Across three web search benchmarks and three base models, evolved creators can beat the initial creator, but their gains rise and fall between generations instead of adding up. The executors do improve: on BrowseComp-Plus, recall rises from 82.3% to over 92% with fewer searches. The authors trace the plateau to attribution. Effective creators judge each edit within a single round and miss side effects that build up over several rounds.",
+      "external_links": [],
+      "published_at": "2026-12-10T14:40:04.393Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI summarizes a paper finding that recursive harness improvement does not compound yet. Self-improvement papers usually compare the first generation with the last; this work measured every intermediate generation. A creator agent edits the harness of a web search agent. Both share one base model, and the creator itself evolves over generations. The question is whether each new creator improves the harness more than the previous one. Across three web search benchmarks and three base models, evolved creators can beat the initial creator, but their gains rise and fall between generations instead of adding up. The executors do improve: on BrowseComp-Plus, recall rises from 82.3% to over 92% with fewer searches. The authors trace the plateau to attribution. Effective creators judge each edit within a single round and miss side effects that build up over several rounds.",
+      "engagement": {
+        "reactions": "62",
+        "comments": "4",
+        "reposts": "9"
+      }
+    },
+    {
+      "id": "1e192f5adca38b0673700271",
+      "capture_orders": [
+        597
+      ],
+      "author": "Pinxin Liu",
+      "author_url": "https://www.linkedin.com/in/pinxin-liu-8793891b5/",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7537560015256236032/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-12",
+      "published_age": "23h",
+      "reaction": "Like",
+      "summary": "Pinxin Liu says academic conferences are brutal now. You submit a paper with GPT-5.6, and two months later Reviewer 2 drops the PDF into Astra 6.3. Thirty seconds later you get three stronger baselines and one ablation request: \"Have you tried removing your entire contribution?\"",
+      "external_links": [],
+      "published_at": "2026-12-12T16:52:28.730Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pinxin Liu says academic conferences are brutal now. You submit a paper with GPT-5.6, and two months later Reviewer 2 drops the PDF into Astra 6.3. Thirty seconds later you get three stronger baselines and one ablation request: \"Have you tried removing your entire contribution?\"",
+      "engagement": {
+        "reactions": "847",
+        "comments": "21",
+        "reposts": "11"
+      }
     }
   ]
 }
