@@ -16402,6 +16402,231 @@
         "comments": "21",
         "reposts": "11"
       }
+    },
+    {
+      "id": "0e03f2d4d66f415ef7b9c9dc",
+      "capture_orders": [
+        598
+      ],
+      "author": "Anderson Uchôa, PhD",
+      "author_url": "https://www.linkedin.com/in/andersonguchoa/",
+      "post_url": "https://www.linkedin.com/posts/andersonguchoa_icse2027-softwareengineering-codingagents-share-7537982159635124225-I7RG/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-13",
+      "published_age": "19h",
+      "reaction": "Like",
+      "summary": "Anderson Uchôa (Associate Professor of Software Engineering at UFC) says the paper “From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs,” led by Hui Sun, was accepted to the Software Engineering in Practice track at ICSE 2027. The study measures how reliably and cheaply AI coding agents migrate machine-learning workloads from NVIDIA GPUs to Google Cloud TPUs. He reports that eight of ten projects met the project-goal preservation criterion, that 49% of failed execution attempts raised no explicit error, and that in one case study TorchTPU delivered a 1.86× speedup and cut execution cost by 25% versus the GPU. The post argues that a successful run is not the same as a correct migration, so independent verification is still needed. He credits Hui Sun and Wesley K. G. Assunção.",
+      "external_links": [
+        {
+          "title": "From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs?",
+          "url": "https://arxiv.org/pdf/2610.34422"
+        }
+      ],
+      "published_at": "2026-12-13T20:49:55.793Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Anderson Uchôa (Associate Professor of Software Engineering at UFC) says the paper “From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs,” led by Hui Sun, was accepted to the Software Engineering in Practice track at ICSE 2027. The study measures how reliably and cheaply AI coding agents migrate machine-learning workloads from NVIDIA GPUs to Google Cloud TPUs. He reports that eight of ten projects met the project-goal preservation criterion, that 49% of failed execution attempts raised no explicit error, and that in one case study TorchTPU delivered a 1.86× speedup and cut execution cost by 25% versus the GPU. The post argues that a successful run is not the same as a correct migration, so independent verification is still needed. He credits Hui Sun and Wesley K. G. Assunção.",
+      "engagement": {
+        "reactions": "840",
+        "comments": "26",
+        "reposts": "32"
+      }
+    },
+    {
+      "id": "a7fa518ca79a32bcd97cdfd9",
+      "capture_orders": [
+        599
+      ],
+      "author": "Daily Papers",
+      "author_url": "https://www.linkedin.com/in/daily-papers-ab213b360/",
+      "post_url": "https://www.linkedin.com/posts/daily-papers-ab213b360_alibaba-just-published-a-benchmark-that-asks-share-7537851946993598464-N_kK/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-13",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Daily Papers summarizes Alibaba's Spec2Repo benchmark, which asks whether a coding agent can build a repository from a behavioral specification alone. The agent gets the spec and an empty workspace, with no module layout, function signatures, or reference implementation: 150 tasks across Python, TypeScript, Rust, Java, and Go, graded by 16,597 hidden tests of the public interface. Across six frontier models and two scaffolds, the best configuration reaches 73.2% of the specified capabilities but fully resolves only 8.7% of tasks, and 118 of 150 tasks were solved by no configuration. About half of the lost capabilities miss exactly one behavior; 60% of integration failures are at hand-offs between components that each pass their own tests; and in 71.5% of sampled failures the code exists but is wrong. 79.2% of runs submitted after their own last self-test passed, because agents write tests from the same reading of the spec as the implementation. Claude Opus 5 with mini-swe-agent reaches 73.2% at a median of about $11 per run, while GPT 5.6 Sol on the same scaffold reaches 66.6% for roughly $1. The tasks and hidden tests are not public yet.",
+      "external_links": [
+        {
+          "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+          "url": "https://huggingface.co/papers/2612.13254"
+        },
+        {
+          "title": "Spec2Repo — Benchmarking Repository Construction against Behavioral Specifications",
+          "url": "https://openenvision.github.io/Spec2Repo"
+        }
+      ],
+      "published_at": "2026-12-13T12:12:30.680Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Daily Papers summarizes Alibaba's Spec2Repo benchmark, which asks whether a coding agent can build a repository from a behavioral specification alone. The agent gets the spec and an empty workspace, with no module layout, function signatures, or reference implementation: 150 tasks across Python, TypeScript, Rust, Java, and Go, graded by 16,597 hidden tests of the public interface. Across six frontier models and two scaffolds, the best configuration reaches 73.2% of the specified capabilities but fully resolves only 8.7% of tasks, and 118 of 150 tasks were solved by no configuration. About half of the lost capabilities miss exactly one behavior; 60% of integration failures are at hand-offs between components that each pass their own tests; and in 71.5% of sampled failures the code exists but is wrong. 79.2% of runs submitted after their own last self-test passed, because agents write tests from the same reading of the spec as the implementation. Claude Opus 5 with mini-swe-agent reaches 73.2% at a median of about $11 per run, while GPT 5.6 Sol on the same scaffold reaches 66.6% for roughly $1. The tasks and hidden tests are not public yet.",
+      "engagement": {
+        "reactions": "18",
+        "comments": "0",
+        "reposts": "3"
+      }
+    },
+    {
+      "id": "97fa9ef49c3e63ec41cbb9f9",
+      "capture_orders": [
+        600
+      ],
+      "author": "Lewis Tunstall",
+      "author_url": "https://www.linkedin.com/in/lewis-tunstall/",
+      "post_url": "https://www.linkedin.com/posts/lewis-tunstall_i-gave-a-lecture-at-eth-this-week-on-everything-ugcPost-7537094425819152384-qLa9/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-11",
+      "published_age": "3d",
+      "reaction": "Like",
+      "summary": "Lewis Tunstall (Hugging Face) shares slides from a lecture at ETH on scaling TRL from reasoning models to multi-agent swarms. The talk covers GRPO, async RL pipelines, and how both extend to the multi-agent setting, plus engineering details he says courses usually skip: how weight sync works, dynamic KV-cache balancing, tokenization footguns (TITO), and using prefix trees and tree attention to train on long rollouts.",
+      "external_links": [
+        {
+          "title": "Scaling RL from One Agent to Many",
+          "url": "https://huggingface.co/spaces/lewtun/scaling-rl-from-one-agent-to-many"
+        }
+      ],
+      "published_at": "2026-12-11T10:02:23.558Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Lewis Tunstall (Hugging Face) shares slides from a lecture at ETH on scaling TRL from reasoning models to multi-agent swarms. The talk covers GRPO, async RL pipelines, and how both extend to the multi-agent setting, plus engineering details he says courses usually skip: how weight sync works, dynamic KV-cache balancing, tokenization footguns (TITO), and using prefix trees and tree attention to train on long rollouts.",
+      "engagement": {
+        "reactions": "70",
+        "comments": "7",
+        "reposts": "4"
+      }
+    },
+    {
+      "id": "712b3e60b7a8363c62587082",
+      "capture_orders": [
+        601
+      ],
+      "author": "Rishub Jain",
+      "author_url": "https://www.linkedin.com/in/rishubjain/",
+      "post_url": "https://www.linkedin.com/posts/rishubjain_back-in-june-when-we-left-deepmind-we-share-7536769124979638272-YL4Q/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-10",
+      "published_age": "4d • Edited",
+      "reaction": "Like",
+      "summary": "Rishub Jain (co-founder and CEO of Sampura Research, formerly DeepMind) announces Alignment Judge Index 1.0, a leaderboard for AI, human, and human-plus-AI judges on safety and alignment tasks such as deception, reward hacking, sabotage, and medical errors. It has 20 datasets chosen from an audit of more than 150 for relevance, difficulty, and label quality, many reworked to fix labels or make them harder. He argues a model is only as aligned as its judges, because it learns what they reward and gets away with what they miss. The lab is splitting time between hill-climbing judges on trusted datasets and building harder evals, including tests of whether judges hold up under optimization pressure. The post includes a $500k request for proposals for new datasets, up to $100k each, in neglected areas such as multi-agent collusion and undermining oversight, with applications due 11 January and a webinar on 16 December at 16:30 GMT, plus a UX Research Engineer opening. He credits more than 60 mentees from the SPAR and MARS programs, 34 contributors, and Goodhart Labs for access to HoneyBench.",
+      "external_links": [],
+      "published_at": "2026-12-10T12:29:45.794Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rishub Jain (co-founder and CEO of Sampura Research, formerly DeepMind) announces Alignment Judge Index 1.0, a leaderboard for AI, human, and human-plus-AI judges on safety and alignment tasks such as deception, reward hacking, sabotage, and medical errors. It has 20 datasets chosen from an audit of more than 150 for relevance, difficulty, and label quality, many reworked to fix labels or make them harder. He argues a model is only as aligned as its judges, because it learns what they reward and gets away with what they miss. The lab is splitting time between hill-climbing judges on trusted datasets and building harder evals, including tests of whether judges hold up under optimization pressure. The post includes a $500k request for proposals for new datasets, up to $100k each, in neglected areas such as multi-agent collusion and undermining oversight, with applications due 11 January and a webinar on 16 December at 16:30 GMT, plus a UX Research Engineer opening. He credits more than 60 mentees from the SPAR and MARS programs, 34 contributors, and Goodhart Labs for access to HoneyBench.",
+      "engagement": {
+        "reactions": "184",
+        "comments": "15",
+        "reposts": "33"
+      }
+    },
+    {
+      "id": "fd780cf88b90f85a44adf092",
+      "capture_orders": [
+        602
+      ],
+      "author": "Tamás Diósi-Mákos",
+      "author_url": "https://www.linkedin.com/in/makostamas/",
+      "post_url": "https://www.linkedin.com/posts/makostamas_ontologies-dataagents-knowledgegraphs-share-7537616342678573056-K-HO/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-12",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Tamás Diósi-Mákos summarizes OGDA, a nine-author study from Yangqiu Song's KnowComp lab at HKUST, first-authored by Boyi Zhang. OGDA builds an ontology of a data lake before seeing any question: a proposer maps structures, field meanings, and links across raw files, an independent verifier tests those claims against the data and rejects false ones, and a distiller turns the traces into lessons on data quirks and failed paths. At query time the ontology controls file access. The agent searches it and adds needed files to a task graph, reading schema descriptions first, and a sandbox blocks opens outside that graph. On KramaBench (104 tasks, about 1,700 files) and DiscoveryBench (239 tasks), OGDA beat the strongest baseline by 10.82, 3.30, and 10.46 points on KramaBench with DeepSeek-V4.1-Flash, GPT-6-Luna, and MiMo-V2.6-Pro, and by 4.49, 2.50, and 3.92 points on DiscoveryBench. Giving smolagents read-only search over the same ontology, without OGDA's task-graph execution, dropped the DeepSeek KramaBench score from 73.00 to 60.94, so 12.06 of OGDA's 16.60-point gain over plain smolagents appeared only when grounded execution replaced smolagents. Removing the verifier dropped the score to 66.61. On DiscoveryBench with DeepSeek, a headers-only ontology scored 11.63, no better than plain smolagents at 11.72, while OGDA reached 17.07. One verified ontology reused across four models beat smolagents by 4.42 to 16.60 points and beat EvoOntology on all four. The study tests agent-built ontologies on heterogeneous data lakes, not human-curated enterprise ontologies. The code is public.",
+      "external_links": [
+        {
+          "title": "OGDA: Ontology-Grounded Data Agents for Reliable Analysis over Heterogeneous Data Lakes",
+          "url": "https://arxiv.org/abs/2611.12114"
+        },
+        {
+          "title": "GitHub - HKUST-KnowComp/OGDA",
+          "url": "https://github.com/HKUST-KnowComp/OGDA"
+        }
+      ],
+      "published_at": "2026-12-12T20:36:18.234Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Tamás Diósi-Mákos summarizes OGDA, a nine-author study from Yangqiu Song's KnowComp lab at HKUST, first-authored by Boyi Zhang. OGDA builds an ontology of a data lake before seeing any question: a proposer maps structures, field meanings, and links across raw files, an independent verifier tests those claims against the data and rejects false ones, and a distiller turns the traces into lessons on data quirks and failed paths. At query time the ontology controls file access. The agent searches it and adds needed files to a task graph, reading schema descriptions first, and a sandbox blocks opens outside that graph. On KramaBench (104 tasks, about 1,700 files) and DiscoveryBench (239 tasks), OGDA beat the strongest baseline by 10.82, 3.30, and 10.46 points on KramaBench with DeepSeek-V4.1-Flash, GPT-6-Luna, and MiMo-V2.6-Pro, and by 4.49, 2.50, and 3.92 points on DiscoveryBench. Giving smolagents read-only search over the same ontology, without OGDA's task-graph execution, dropped the DeepSeek KramaBench score from 73.00 to 60.94, so 12.06 of OGDA's 16.60-point gain over plain smolagents appeared only when grounded execution replaced smolagents. Removing the verifier dropped the score to 66.61. On DiscoveryBench with DeepSeek, a headers-only ontology scored 11.63, no better than plain smolagents at 11.72, while OGDA reached 17.07. One verified ontology reused across four models beat smolagents by 4.42 to 16.60 points and beat EvoOntology on all four. The study tests agent-built ontologies on heterogeneous data lakes, not human-curated enterprise ontologies. The code is public.",
+      "engagement": {
+        "reactions": "696",
+        "comments": "23",
+        "reposts": "72"
+      }
+    },
+    {
+      "id": "08185c048ac7c0746b5bb679",
+      "capture_orders": [
+        603
+      ],
+      "author": "alphaXiv",
+      "author_url": "https://www.linkedin.com/company/alphaxiv/",
+      "post_url": "https://www.linkedin.com/posts/this-minimax-paper-shows-that-coding-agent-share-7538246195689742337-fTUH/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-14",
+      "published_age": "1h",
+      "reaction": "Like",
+      "summary": "alphaXiv summarizes a MiniMax paper arguing that coding-agent efficiency depends heavily on the harness even when the underlying model is fixed. MiniMax Code cuts token use through context caching and tool management, and improves human supervision and workflow reuse through multi-agent coordination, skills, and plugins. Across 8 coding harnesses and 230 tasks, it matches Claude Code's performance while using 57% fewer tokens per task.",
+      "external_links": [
+        {
+          "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+          "url": "https://www.alphaxiv.org/abs/2612.13801"
+        }
+      ],
+      "published_at": "2026-12-14T14:19:06.894Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "alphaXiv summarizes a MiniMax paper arguing that coding-agent efficiency depends heavily on the harness even when the underlying model is fixed. MiniMax Code cuts token use through context caching and tool management, and improves human supervision and workflow reuse through multi-agent coordination, skills, and plugins. Across 8 coding harnesses and 230 tasks, it matches Claude Code's performance while using 57% fewer tokens per task.",
+      "engagement": {
+        "reactions": "30",
+        "comments": "0",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "91f098ed71f9d30961ee254c",
+      "capture_orders": [
+        604
+      ],
+      "author": "Pascal Biese",
+      "author_url": "https://www.linkedin.com/in/pascalbiese/",
+      "post_url": "https://www.linkedin.com/posts/pascalbiese_text-is-only-a-stepping-stone-for-ai-mit-share-7538187811628171265-rA3W/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-14",
+      "published_age": "5h",
+      "reaction": "Like",
+      "summary": "Pascal Biese describes Activation Contexts, work from MIT CSAIL that lets an agent harness pass long histories and subagent work into a frozen model without flattening them into text. Today the orchestrating code has to push everything through the text window, so long tasks get summarized, search results get dropped, and subagents return only final answers. A small trained sub-model turns long trajectories, documents, or subagent runs into compact signals and writes them straight into the main model, which stays frozen, analogous to how a vision model hands an LLM an internal signal instead of a caption. On hard math problems where three subagents disagree, a frozen model reading their full runs as Activation Contexts picked a right answer about 87% of the time, versus roughly 77% for text-based synthesis, and ran 30 to 60 times faster. It still trailed a model directly adapted on the full text by nearly two points, and each sub-model needs its own task training. He argues text is a good interface for humans talking to LLMs but a slow, lossy channel for agents talking to themselves.",
+      "external_links": [],
+      "published_at": "2026-12-14T10:27:07.049Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pascal Biese describes Activation Contexts, work from MIT CSAIL that lets an agent harness pass long histories and subagent work into a frozen model without flattening them into text. Today the orchestrating code has to push everything through the text window, so long tasks get summarized, search results get dropped, and subagents return only final answers. A small trained sub-model turns long trajectories, documents, or subagent runs into compact signals and writes them straight into the main model, which stays frozen, analogous to how a vision model hands an LLM an internal signal instead of a caption. On hard math problems where three subagents disagree, a frozen model reading their full runs as Activation Contexts picked a right answer about 87% of the time, versus roughly 77% for text-based synthesis, and ran 30 to 60 times faster. It still trailed a model directly adapted on the full text by nearly two points, and each sub-model needs its own task training. He argues text is a good interface for humans talking to LLMs but a slow, lossy channel for agents talking to themselves.",
+      "engagement": {
+        "reactions": "37",
+        "comments": "10",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "00d6c1b398d279835c9ad72c",
+      "capture_orders": [
+        605
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_brilliant-paper-from-mit-csail-on-harness-share-7537965081725239296-WdST/",
+      "observed_on": "2026-12-14",
+      "liked_on": null,
+      "published_on": "2026-12-13",
+      "published_age": "20h",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights an MIT CSAIL paper on harness and model co-design. An agent harness can only pass information as text tokens, so it has to cut: long trajectories get summarized, subagents send back only final answers, and retrieval returns a few passages. Activation Contexts adds a second channel. Small trained sub-models turn that information into the model's internal representations and write them in as input embeddings, hidden-layer residuals, or KV pairs. The LLM stays frozen and only the small sub-models are trained. On retrieval QA it matches or beats text accuracy with 9 to 19 times fewer tokens. On LongHealth it matches the full corpus (79.5%) with 10 times fewer tokens and reaches 81.5% with more training, while Cartridges reach 69% at the same size. Resuming a compacted agent trajectory keeps the full context's information and compacts 5.6 times faster than text summaries. Reading subagent trajectories as activations, an agent picks a correct run on 86.6% of mixed DeepMath problems, against about 77% for text synthesis.",
+      "external_links": [],
+      "published_at": "2026-12-13T19:42:04.102Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights an MIT CSAIL paper on harness and model co-design. An agent harness can only pass information as text tokens, so it has to cut: long trajectories get summarized, subagents send back only final answers, and retrieval returns a few passages. Activation Contexts adds a second channel. Small trained sub-models turn that information into the model's internal representations and write them in as input embeddings, hidden-layer residuals, or KV pairs. The LLM stays frozen and only the small sub-models are trained. On retrieval QA it matches or beats text accuracy with 9 to 19 times fewer tokens. On LongHealth it matches the full corpus (79.5%) with 10 times fewer tokens and reaches 81.5% with more training, while Cartridges reach 69% at the same size. Resuming a compacted agent trajectory keeps the full context's information and compacts 5.6 times faster than text summaries. Reading subagent trajectories as activations, an agent picks a correct run on 86.6% of mixed DeepMath problems, against about 77% for text synthesis.",
+      "engagement": {
+        "reactions": "222",
+        "comments": "9",
+        "reposts": "21"
+      }
     }
   ]
 }
