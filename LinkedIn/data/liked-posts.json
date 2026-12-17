@@ -17012,6 +17012,122 @@
         "comments": "0",
         "reposts": "1"
       }
+    },
+    {
+      "id": "f0b644f5dfae1557e81f0db0",
+      "capture_orders": [
+        620
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/posts/most-self-improving-harness-methods-usually-share-7539341652453335040-TSza/",
+      "observed_on": "2026-12-17",
+      "liked_on": null,
+      "published_on": "2026-12-17",
+      "published_age": "1h",
+      "reaction": "Like",
+      "summary": "DAIR.AI describes NavRSI, a self-improving harness method that optimizes task success, safety, token use, and tool-call cost together, rather than task success alone. On SWE-bench Verified with Gemini-4-Argon, it matches the Meta-Harness resolve rate with 43% fewer tokens and 26% fewer tool calls. The search keeps a Pareto frontier of harnesses across the four objectives. Each round it picks a strong harness and works on its weakest objective, or explores trade-offs the frontier does not cover yet. A small skill base called NavSkill records which past edits helped or hurt each objective, from both successful and failed attempts, and the next edit to the harness hooks uses that record so earlier gains are not undone. Across four benchmarks and five backbone models at the same optimization token budget, NavRSI had the best overall score on all five models on Terminal-Bench 2.0 and on three of five on SWE-bench, up to 63% and 138% above the base harness. The harnesses it finds also transfer to other benchmarks.",
+      "external_links": [
+        {
+          "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+          "url": "https://academy.dair.ai/papers/navrsi-navigating-multi-objective-recursive-self-improvement-of-agent-harnesses-2612.25663"
+        }
+      ],
+      "published_at": "2026-12-17T14:52:04.139Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI describes NavRSI, a self-improving harness method that optimizes task success, safety, token use, and tool-call cost together, rather than task success alone. On SWE-bench Verified with Gemini-4-Argon, it matches the Meta-Harness resolve rate with 43% fewer tokens and 26% fewer tool calls. The search keeps a Pareto frontier of harnesses across the four objectives. Each round it picks a strong harness and works on its weakest objective, or explores trade-offs the frontier does not cover yet. A small skill base called NavSkill records which past edits helped or hurt each objective, from both successful and failed attempts, and the next edit to the harness hooks uses that record so earlier gains are not undone. Across four benchmarks and five backbone models at the same optimization token budget, NavRSI had the best overall score on all five models on Terminal-Bench 2.0 and on three of five on SWE-bench, up to 63% and 138% above the base harness. The harnesses it finds also transfer to other benchmarks.",
+      "engagement": {
+        "reactions": "15",
+        "comments": "1",
+        "reposts": "0"
+      }
+    },
+    {
+      "id": "d583878f0f27e612a8406c38",
+      "capture_orders": [
+        621
+      ],
+      "author": "Pascal Biese",
+      "author_url": "https://www.linkedin.com/in/pascalbiese/",
+      "post_url": "https://www.linkedin.com/posts/pascalbiese_controlling-robotic-agents-from-your-own-share-7538908771960471552-8xOU/",
+      "observed_on": "2026-12-17",
+      "liked_on": null,
+      "published_on": "2026-12-16",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Pascal Biese describes Fast-RUA, built by the RobotEra RUA Team, which runs on the user's own device and controls a robot locally. AI agents that control physical robots usually rely on expensive cloud models and can take tens of minutes for a single tabletop task; Fast-RUA makes each robot decision in under a second. The speed problem comes from asking a language model to do heavy 3D geometry in its head while writing long reasoning chains. Fast-RUA hands that spatial math to dedicated 3D perception tools inside a persistent Python session. The team then trained a local vision-language model on short, direct tool calls in simulation, followed by reinforcement learning. Without any training data from real robots, Fast-RUA transferred directly to a physical robot arm and completed 70% of trials across five unseen tasks, compared with 18% for the untrained base model using the same tools. Discrete tool calls do not fit fast, force-sensitive work such as handling soft objects, and the system still depends on clean 3D sensor readings. The harness and code are public on GitHub under an Apache-2.0 license. He suggests the bottleneck in robot agents may have been forcing a language model to do spatial math itself.",
+      "external_links": [
+        {
+          "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+          "url": "https://arxiv.org/abs/2612.06021"
+        }
+      ],
+      "published_at": "2026-12-16T10:11:57.387Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pascal Biese describes Fast-RUA, built by the RobotEra RUA Team, which runs on the user's own device and controls a robot locally. AI agents that control physical robots usually rely on expensive cloud models and can take tens of minutes for a single tabletop task; Fast-RUA makes each robot decision in under a second. The speed problem comes from asking a language model to do heavy 3D geometry in its head while writing long reasoning chains. Fast-RUA hands that spatial math to dedicated 3D perception tools inside a persistent Python session. The team then trained a local vision-language model on short, direct tool calls in simulation, followed by reinforcement learning. Without any training data from real robots, Fast-RUA transferred directly to a physical robot arm and completed 70% of trials across five unseen tasks, compared with 18% for the untrained base model using the same tools. Discrete tool calls do not fit fast, force-sensitive work such as handling soft objects, and the system still depends on clean 3D sensor readings. The harness and code are public on GitHub under an Apache-2.0 license. He suggests the bottleneck in robot agents may have been forcing a language model to do spatial math itself.",
+      "engagement": {
+        "reactions": "31",
+        "comments": "11",
+        "reposts": "5"
+      }
+    },
+    {
+      "id": "6273e456162aa3e8d8f5379b",
+      "capture_orders": [
+        622
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_stop-tuning-agent-harnesses-by-hand-folks-share-7538996682957574145-CnXT/",
+      "observed_on": "2026-12-17",
+      "liked_on": null,
+      "published_on": "2026-12-16",
+      "published_age": "23h",
+      "reaction": "Like",
+      "summary": "Elvis Saravia describes AnchorOpt, from IBM Research and MIT, which learns small controllers at specific decision points in an agent harness. It targets failures that keep coming back in production agents, such as bad tool calls, stale memory writes, and weak error recovery, without patching the harness by hand each time. On BFCL with MiniMax, it raised strict test success from 42.7% to 46.7%, while a self-editing harness baseline kept the original harness. The method traces each remaining failure back to the decision that caused it, such as a tool call, a memory write, or an error recovery step. At that point it searches for a local policy using only the signals available there, and adds new signals if the search stalls. Accepted controllers are installed one at a time. Failures are mined again after each one, and downstream task success judges every candidate. On AppWorld with Granite 4.1-30B, a learned controller added 3.3 points of task goal completion. The controllers also combined with GEPA prompt optimization for extra gains on two hosts.",
+      "external_links": [
+        {
+          "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+          "url": "https://academy.dair.ai/papers/anchoropt-structured-runtime-optimization-in-agent-harnesses-2612.25069"
+        }
+      ],
+      "published_at": "2026-12-16T16:01:17.002Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia describes AnchorOpt, from IBM Research and MIT, which learns small controllers at specific decision points in an agent harness. It targets failures that keep coming back in production agents, such as bad tool calls, stale memory writes, and weak error recovery, without patching the harness by hand each time. On BFCL with MiniMax, it raised strict test success from 42.7% to 46.7%, while a self-editing harness baseline kept the original harness. The method traces each remaining failure back to the decision that caused it, such as a tool call, a memory write, or an error recovery step. At that point it searches for a local policy using only the signals available there, and adds new signals if the search stalls. Accepted controllers are installed one at a time. Failures are mined again after each one, and downstream task success judges every candidate. On AppWorld with Granite 4.1-30B, a learned controller added 3.3 points of task goal completion. The controllers also combined with GEPA prompt optimization for extra gains on two hosts.",
+      "engagement": {
+        "reactions": "119",
+        "comments": "10",
+        "reposts": "9"
+      }
+    },
+    {
+      "id": "a6ba90e2e4007e761ffacc99",
+      "capture_orders": [
+        623
+      ],
+      "author": "Pushmeet Kohli",
+      "author_url": "https://www.linkedin.com/in/pushmeet-kohli-4838994/",
+      "post_url": "https://www.linkedin.com/posts/pushmeet-kohli-4838994_today-our-team-google-deepmind-is-announcing-share-7539003580729507841-NhPq/",
+      "observed_on": "2026-12-17",
+      "liked_on": null,
+      "published_on": "2026-12-16",
+      "published_age": "23h",
+      "reaction": "Like",
+      "summary": "Pushmeet Kohli (Chief Scientist, Google Cloud, and VP of Science at Google DeepMind) announces Gemini Titanium, a dedicated model for cyber defense and authorized security testing. He says Titanium is a significant step up from what Google's general-purpose Gemini models can offer, and that it will be available through Fairwind Beacon, a new, more tightly governed tier within the Fairwind Program, to help secure critical infrastructure. He credits Raluca Ada Popa and the teams across Google DeepMind and Google, and links the announcement.",
+      "external_links": [
+        {
+          "title": "Introducing Gemini Titanium for frontier cyber defense",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "published_at": "2026-12-16T16:28:41.559Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pushmeet Kohli (Chief Scientist, Google Cloud, and VP of Science at Google DeepMind) announces Gemini Titanium, a dedicated model for cyber defense and authorized security testing. He says Titanium is a significant step up from what Google's general-purpose Gemini models can offer, and that it will be available through Fairwind Beacon, a new, more tightly governed tier within the Fairwind Program, to help secure critical infrastructure. He credits Raluca Ada Popa and the teams across Google DeepMind and Google, and links the announcement.",
+      "engagement": {
+        "reactions": "320",
+        "comments": "8",
+        "reposts": "13"
+      }
     }
   ]
 }
