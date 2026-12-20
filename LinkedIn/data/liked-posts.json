@@ -17186,6 +17186,83 @@
         "comments": "3",
         "reposts": "3"
       }
+    },
+    {
+      "id": "0918b522f45741f1e1494051",
+      "capture_orders": [
+        626
+      ],
+      "author": "Jackson Stokes",
+      "author_url": "https://www.linkedin.com/in/jacksonstokes/",
+      "post_url": "https://www.linkedin.com/posts/jacksonstokes_last-month-i-trained-the-worlds-1-ranked-share-7539364615827210240-bvM2/",
+      "observed_on": "2026-12-20",
+      "liked_on": null,
+      "published_on": "2026-12-17",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Jackson Stokes (cofounder at TrainLoop, ex-Google) says he trained the world's #1 ranked Catan model on his laptop: 487K parameters, PPO self-play followed by AlphaZero-style reinforcement learning, and custom Metal kernels that run over 2x faster than stock MLX. It won 74 of 100 games against the previous leader. He argues that the economic transformation of AI is gated by training models that can do real work as well as the best employees, and by serving those models on the compute businesses already have. He says people underestimate how much intelligence can fit in small models when the training target is exact, and that TrainLoop often sees important workloads that could run 100x more efficiently. Catan is a useful research environment because, like real work, it needs long-term planning, decisions under uncertainty, and learning from outcomes that can be hundreds of actions removed from the decisions that caused them, while millions of experiments can run on a laptop. He released the code, weights, and entire training process.",
+      "external_links": [
+        {
+          "title": "GitHub - jvstokes/catan: A 487,335-parameter network for two-player Catan, trained on a MacBook",
+          "url": "https://github.com/jvstokes/catan"
+        }
+      ],
+      "published_at": "2026-12-17T16:23:19.034Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Jackson Stokes (cofounder at TrainLoop, ex-Google) says he trained the world's #1 ranked Catan model on his laptop: 487K parameters, PPO self-play followed by AlphaZero-style reinforcement learning, and custom Metal kernels that run over 2x faster than stock MLX. It won 74 of 100 games against the previous leader. He argues that the economic transformation of AI is gated by training models that can do real work as well as the best employees, and by serving those models on the compute businesses already have. He says people underestimate how much intelligence can fit in small models when the training target is exact, and that TrainLoop often sees important workloads that could run 100x more efficiently. Catan is a useful research environment because, like real work, it needs long-term planning, decisions under uncertainty, and learning from outcomes that can be hundreds of actions removed from the decisions that caused them, while millions of experiments can run on a laptop. He released the code, weights, and entire training process.",
+      "engagement": {
+        "reactions": "384",
+        "comments": "27",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "3d444fd08cd818199a0efa40",
+      "capture_orders": [
+        627
+      ],
+      "author": "Eleni H.",
+      "author_url": "https://www.linkedin.com/in/eleni-h-bb9a3178/",
+      "post_url": "https://www.linkedin.com/posts/eleni-h-bb9a3178_join-our-applied-ai-research-team-our-applied-share-7539703133787316224-zInH/",
+      "observed_on": "2026-12-20",
+      "liked_on": null,
+      "published_on": "2026-12-18",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Eleni H., a software engineering manager at Meta, is hiring Senior and Staff+ ML, LLM, and AI talent with a strong research focus for Meta's Applied AI Research team. She says the work shapes the next generation of Muse models, including Muse Code and Muse Assistant. Openings include NYC, Bellevue, and Menlo Park, with multiple roles for experienced AI researchers and research-driven engineers. She is particularly interested in candidates with a PhD and/or a strong publication record, and asks interested people to DM her.",
+      "external_links": [],
+      "published_at": "2026-12-18T14:48:28.005Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Eleni H., a software engineering manager at Meta, is hiring Senior and Staff+ ML, LLM, and AI talent with a strong research focus for Meta's Applied AI Research team. She says the work shapes the next generation of Muse models, including Muse Code and Muse Assistant. Openings include NYC, Bellevue, and Menlo Park, with multiple roles for experienced AI researchers and research-driven engineers. She is particularly interested in candidates with a PhD and/or a strong publication record, and asks interested people to DM her.",
+      "engagement": {
+        "reactions": "305",
+        "comments": "19",
+        "reposts": "4"
+      }
+    },
+    {
+      "id": "0d7b1d51776ffb7ef7c487be",
+      "capture_orders": [
+        628
+      ],
+      "author": "Dr. Hassan Mohy-ud-Din",
+      "author_url": "https://www.linkedin.com/in/hmohyuddin/",
+      "post_url": "https://www.linkedin.com/posts/hmohyuddin_iclr2027-artificialintelligence-machinelearning-share-7539713769955012608-1j07/",
+      "observed_on": "2026-12-20",
+      "liked_on": null,
+      "published_on": "2026-12-18",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Dr. Hassan Mohy-ud-Din, a professor at LUMS, says he is struggling to read an ICLR 2027 accepted paper even after a personal reading list of more than 1,000 papers since 2012. He describes the language as unscientific, pompous, and poorly structured, with frivolous jargon and no meaningful flow of thought, and says the related-work section suggests the authors have not understood the papers they cite. He questions whether reviewers read papers end to end, and whether the mentor allowed the submission because quantity was valued over quality. He doubts the group had the background to develop the idea, wants a long author lecture rather than a short talk, and says he will still read the paper word by word. He adds that rules, laws, and monetary compensation cannot serve as inductive biases for everything in a human society, and that after a certain point conscience must take over.",
+      "external_links": [],
+      "published_at": "2026-12-18T15:30:43.865Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Dr. Hassan Mohy-ud-Din, a professor at LUMS, says he is struggling to read an ICLR 2027 accepted paper even after a personal reading list of more than 1,000 papers since 2012. He describes the language as unscientific, pompous, and poorly structured, with frivolous jargon and no meaningful flow of thought, and says the related-work section suggests the authors have not understood the papers they cite. He questions whether reviewers read papers end to end, and whether the mentor allowed the submission because quantity was valued over quality. He doubts the group had the background to develop the idea, wants a long author lecture rather than a short talk, and says he will still read the paper word by word. He adds that rules, laws, and monetary compensation cannot serve as inductive biases for everything in a human society, and that after a certain point conscience must take over.",
+      "engagement": {
+        "reactions": "976",
+        "comments": "42",
+        "reposts": "14"
+      }
     }
   ]
 }
