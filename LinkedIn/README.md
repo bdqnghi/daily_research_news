@@ -4,7 +4,9 @@ Daily research notes grouped by the exact publication day of each liked post, ma
 
 ## Daily notes
 
-- [2026-12-18](2026/12/2026-12-18.md) — 4 posts
+- [2026-12-21](2026/12/2026-12-21.md) — 1 post
+- [2026-12-20](2026/12/2026-12-20.md) — 1 post
+- [2026-12-18](2026/12/2026-12-18.md) — 7 posts
 - [2026-12-17](2026/12/2026-12-17.md) — 2 posts
 - [2026-12-16](2026/12/2026-12-16.md) — 3 posts
 - [2026-12-15](2026/12/2026-12-15.md) — 7 posts
@@ -166,8 +168,8 @@ Dates use UTC, matching the existing X pipeline. The precise timestamp is decode
 
 ## Coverage
 
-- 627 post summaries from 627 observed post-like items.
-- 627 posts placed into 153 exact daily notes; 0 remain undated.
+- 632 post summaries from 632 observed post-like items.
+- 632 posts placed into 155 exact daily notes; 0 remain undated.
 - Earlier 2026 history remains incomplete. The requested LinkedIn account export is still pending and will help reconcile the complete inventory; it is not required to date a post with an original permalink.
 - Repeated wording is retained as separate posts when original permalinks differ. Two such pairs were verified. One comment-like was excluded.
 

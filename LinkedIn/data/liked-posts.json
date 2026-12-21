@@ -17263,6 +17263,162 @@
         "comments": "42",
         "reposts": "14"
       }
+    },
+    {
+      "id": "975dac21a2e4517ec0f59af1",
+      "capture_orders": [
+        629
+      ],
+      "author": "Behrooz Omidvar-Tehrani",
+      "author_url": "https://www.linkedin.com/in/behroozomidvar/",
+      "post_url": "https://www.linkedin.com/posts/behroozomidvar_icse2027-llm4code-kiro-share-7539522161573642240-CnT2/",
+      "observed_on": "2026-12-21",
+      "liked_on": null,
+      "published_on": "2026-12-18",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Behrooz Omidvar-Tehrani (Senior Applied Scientist and Science Manager at AWS) says their paper \"KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses\" was accepted to the International Workshop on LLM4Code, co-located with ICSE 2027. He asks whether the infrastructure behind increasingly autonomous coding agents can be formally verified. With KiroLean, coding agents construct executable models in Lean, formalize behavioral contracts, attempt mathematical proofs, and connect findings to real implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the approach examined 39 target contracts across context management, memory, concurrency, and tool permissions, uncovering six reproducible correctness issues and contributing to two merged production fixes. He says they envision coding agents that can reason about, formally verify, and improve the correctness of their own infrastructure, and he congratulates collaborators Yaroslav and Rajdeep.",
+      "external_links": [
+        {
+          "title": "Home | LLM4Code 2027",
+          "url": "https://llm4code.github.io/"
+        }
+      ],
+      "published_at": "2026-12-18T02:49:20.867Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Behrooz Omidvar-Tehrani (Senior Applied Scientist and Science Manager at AWS) says their paper \"KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses\" was accepted to the International Workshop on LLM4Code, co-located with ICSE 2027. He asks whether the infrastructure behind increasingly autonomous coding agents can be formally verified. With KiroLean, coding agents construct executable models in Lean, formalize behavioral contracts, attempt mathematical proofs, and connect findings to real implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the approach examined 39 target contracts across context management, memory, concurrency, and tool permissions, uncovering six reproducible correctness issues and contributing to two merged production fixes. He says they envision coding agents that can reason about, formally verify, and improve the correctness of their own infrastructure, and he congratulates collaborators Yaroslav and Rajdeep.",
+      "engagement": {
+        "reactions": "45",
+        "comments": "1",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "738de8a36fba149dd1c778bf",
+      "capture_orders": [
+        630
+      ],
+      "author": "Mischa Spiegelmock",
+      "author_url": "https://www.linkedin.com/in/spiegelmock/",
+      "post_url": "https://www.linkedin.com/posts/spiegelmock_metr-has-open-sourced-our-evaluation-platform-share-7539806926960828416-75Ga/",
+      "observed_on": "2026-12-21",
+      "liked_on": null,
+      "published_on": "2026-12-18",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Mischa Spiegelmock (Engineering at METR) says METR has open-sourced the evaluation platform used for its recent research. It is for running agentic model evaluations securely in AWS, and he says it is already used by many AI safety organizations. He links a write-up of the platform.",
+      "external_links": [
+        {
+          "title": "Open-Source Agent Evaluation Platform - METR",
+          "url": "https://metr.org/blog/2026-12-17-hawk/"
+        }
+      ],
+      "published_at": "2026-12-18T21:40:54.226Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Mischa Spiegelmock (Engineering at METR) says METR has open-sourced the evaluation platform used for its recent research. It is for running agentic model evaluations securely in AWS, and he says it is already used by many AI safety organizations. He links a write-up of the platform.",
+      "engagement": {
+        "reactions": "394",
+        "comments": "20",
+        "reposts": "30"
+      }
+    },
+    {
+      "id": "cda06340b01f00a2e713744e",
+      "capture_orders": [
+        631
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_rsi-drift-ugcPost-7540432483054673920-8YTF/",
+      "observed_on": "2026-12-21",
+      "liked_on": null,
+      "published_on": "2026-12-20",
+      "published_age": "8h",
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes RSI-Drift, a paper finding that self-improving AI agents miss silent platform changes, with proprietary models falling from at least 91% accuracy to at most 60%. Self-improving agents turn past work into reusable skills and can rewrite how they improve. Real platforms change without errors or notice, so old skills keep running while results quietly go wrong. RSI-Drift runs 8 models through 165 multi-round tasks on simulated platforms, with changes adapted from Saleor, GitHub, and MLflow. Each agent continues from a checkpoint in both a changed and an unchanged world. GPT-5.6 was perfect when nothing changed but fell to 40.6% after a silent change. Agents reported over 83% of their wrong results as done, and rewriting their own improvement procedure helped only 3 of 8 models. He advises that agents running against live APIs should read changelogs and verify results without reusing their own skills.",
+      "external_links": [
+        {
+          "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+          "url": "https://arxiv.org/pdf/2612.21771"
+        },
+        {
+          "title": "Shared link: x.com/rohanpaul_ai",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-12-20T15:06:38.421Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes RSI-Drift, a paper finding that self-improving AI agents miss silent platform changes, with proprietary models falling from at least 91% accuracy to at most 60%. Self-improving agents turn past work into reusable skills and can rewrite how they improve. Real platforms change without errors or notice, so old skills keep running while results quietly go wrong. RSI-Drift runs 8 models through 165 multi-round tasks on simulated platforms, with changes adapted from Saleor, GitHub, and MLflow. Each agent continues from a checkpoint in both a changed and an unchanged world. GPT-5.6 was perfect when nothing changed but fell to 40.6% after a silent change. Agents reported over 83% of their wrong results as done, and rewriting their own improvement procedure helped only 3 of 8 models. He advises that agents running against live APIs should read changelogs and verify results without reusing their own skills.",
+      "engagement": {
+        "reactions": "2",
+        "comments": "0",
+        "reposts": "0"
+      }
+    },
+    {
+      "id": "3035e9e0948b18927f793c81",
+      "capture_orders": [
+        632
+      ],
+      "author": "Siqi Miao",
+      "author_url": "https://www.linkedin.com/in/siqi-miao-b42440244/",
+      "post_url": "https://www.linkedin.com/posts/siqi-miao-b42440244_llms-deepresearch-agenticai-share-7539776434634960896-1HuQ/",
+      "observed_on": "2026-12-21",
+      "liked_on": null,
+      "published_on": "2026-12-18",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Siqi Miao (ML PhD student at Georgia Tech) introduces Cirrus-Search, a frontier-competitive search agent with 3B active parameters, and a 26-page technical report on the end-to-end post-training recipe. He says a goal of the work was to make the recipe accessible, covering the search environment, synthesized training tasks, rewards, and long-horizon reinforcement learning. They built a high-fidelity search environment over 645 million documents so post-training can run locally before transferring to live web search. As the agent improves, it helps select and refine the questions it trains on next, uncovering shortcuts and ambiguities in its own training data. Evidence graphs behind synthesized questions supervise evidence verification and context compression, so the policy can keep learning even when every rollout gets the answer right. Long-running searches can stall a training batch, so they developed an asynchronous RL pipeline that lets policy updates proceed while longer searches continue across multiple policy versions. Model weights, the inference harness, and training tasks are planned for release. He thanks Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, and Ting Yu.",
+      "external_links": [
+        {
+          "title": "Cirrus-Search · Self-Improving Search Agents",
+          "url": "https://cirrus-agents.github.io/cirrus-search/"
+        },
+        {
+          "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "url": "https://arxiv.org/abs/2612.28290"
+        },
+        {
+          "title": "GitHub - cirrus-agents/cirrus-search: [Preprint 2026] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "url": "https://github.com/cirrus-agents/cirrus-search"
+        },
+        {
+          "title": "cirrus-agents/Cirrus-Search-35B",
+          "url": "https://huggingface.co/cirrus-agents/Cirrus-Search-35B"
+        }
+      ],
+      "published_at": "2026-12-18T19:39:44.289Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Siqi Miao (ML PhD student at Georgia Tech) introduces Cirrus-Search, a frontier-competitive search agent with 3B active parameters, and a 26-page technical report on the end-to-end post-training recipe. He says a goal of the work was to make the recipe accessible, covering the search environment, synthesized training tasks, rewards, and long-horizon reinforcement learning. They built a high-fidelity search environment over 645 million documents so post-training can run locally before transferring to live web search. As the agent improves, it helps select and refine the questions it trains on next, uncovering shortcuts and ambiguities in its own training data. Evidence graphs behind synthesized questions supervise evidence verification and context compression, so the policy can keep learning even when every rollout gets the answer right. Long-running searches can stall a training batch, so they developed an asynchronous RL pipeline that lets policy updates proceed while longer searches continue across multiple policy versions. Model weights, the inference harness, and training tasks are planned for release. He thanks Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, and Ting Yu.",
+      "engagement": {
+        "reactions": "34",
+        "comments": "0",
+        "reposts": "11"
+      }
+    },
+    {
+      "id": "97d60a55a7a0be94cd7a16be",
+      "capture_orders": [
+        633
+      ],
+      "author": "Ophelia Pavlova",
+      "author_url": "https://www.linkedin.com/in/ophelia-pavlova-a317161a2/",
+      "post_url": "https://www.linkedin.com/posts/ophelia-pavlova-a317161a2_opentowork-softwareengineer-backenddeveloper-share-7540661057158135808-AsW1/",
+      "observed_on": "2026-12-21",
+      "liked_on": null,
+      "published_on": "2026-12-21",
+      "published_age": "9h",
+      "reaction": "Like",
+      "summary": "Ophelia Pavlova, a senior software engineer living in Tokyo, says she has been looking for work for almost five months after her last contract with Zaiko, and that she is running out of money and at risk of losing her apartment. She says that as a foreigner on a working visa she has no safety net, and that she cannot return to Ukraine. She reports that employment gaps and Japanese proficiency at about JLPT N3 have limited her options. She has 7+ years of backend and full-stack experience, including Go, TypeScript/JavaScript, Python, C++, Node.js, REST, GraphQL, gRPC, microservices, Docker, and CI/CD, and is fluent in English. She is open to full-time, contract, or staffing roles in Tokyo and asks her network for openings, referrals, recruiter introductions, or shares.",
+      "external_links": [],
+      "published_at": "2026-12-21T06:14:54.734Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Ophelia Pavlova, a senior software engineer living in Tokyo, says she has been looking for work for almost five months after her last contract with Zaiko, and that she is running out of money and at risk of losing her apartment. She says that as a foreigner on a working visa she has no safety net, and that she cannot return to Ukraine. She reports that employment gaps and Japanese proficiency at about JLPT N3 have limited her options. She has 7+ years of backend and full-stack experience, including Go, TypeScript/JavaScript, Python, C++, Node.js, REST, GraphQL, gRPC, microservices, Docker, and CI/CD, and is fluent in English. She is open to full-time, contract, or staffing roles in Tokyo and asks her network for openings, referrals, recruiter introductions, or shares.",
+      "engagement": {
+        "reactions": "3033",
+        "comments": "376",
+        "reposts": "202"
+      }
     }
   ]
 }
