@@ -17419,6 +17419,183 @@
         "comments": "376",
         "reposts": "202"
       }
+    },
+    {
+      "id": "223e05413315954cb61c19a0",
+      "capture_orders": [
+        634
+      ],
+      "author": "Kevin A.",
+      "author_url": "https://www.linkedin.com/in/alwell-kevin/",
+      "post_url": "https://www.linkedin.com/posts/alwell-kevin_when-i-first-joined-openai-i-lived-for-releases-share-7540800494437507073-x8Mg/",
+      "observed_on": "2026-12-22",
+      "liked_on": null,
+      "published_on": "2026-12-21",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Kevin A., an applied AI engineer at OpenAI, says that when he first joined OpenAI he lived for releases that felt as though the foundations of the modern world were shifting. A little over two years later, he is still struck by what he describes as a modern renaissance across virtually every field of science and engineering. He links OpenAI's Voyager announcement.",
+      "external_links": [
+        {
+          "title": "Introducing OpenAI Voyager | OpenAI",
+          "url": "https://openai.com/index/voyager/"
+        }
+      ],
+      "published_at": "2026-12-21T15:28:59.172Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Kevin A., an applied AI engineer at OpenAI, says that when he first joined OpenAI he lived for releases that felt as though the foundations of the modern world were shifting. A little over two years later, he is still struck by what he describes as a modern renaissance across virtually every field of science and engineering. He links OpenAI's Voyager announcement.",
+      "engagement": {
+        "reactions": "105",
+        "comments": "1",
+        "reposts": "2"
+      }
+    },
+    {
+      "id": "67b01bc635e2687cc088a390",
+      "capture_orders": [
+        635
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_banger-paper-from-salesforce-ai-research-share-7540794479558062080-OYIH/",
+      "observed_on": "2026-12-22",
+      "liked_on": null,
+      "published_on": "2026-12-21",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights a Salesforce AI Research paper on agent swarms and coordination. The study finds that agents in a swarm verify each other's work in fewer than 9% of tasks, write competing file versions in up to 77% of tasks, and build on the winning version in at most 21%. The study runs swarms of up to eight coding agents across two frontier and two open-weight models, five benchmarks, and two harnesses, separating how agents communicate, whether they share a workspace, and how results get merged. He reports that organization mattered more than messaging: limiting frontier swarms to pull-request communication cost less than 3%, while a shared workspace raised scores by up to 2x. Gains also depend on how much room a single worker leaves: eight workers improved Qwen3.8-27B by 32% on NL2RepoBench and GLM-5.3-Flash by 19%. Explicit ownership and stopping rules cut token use by more than 33% with the same performance.",
+      "external_links": [
+        {
+          "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+          "url": "https://academy.dair.ai/papers/decentralized-agent-swarms-how-do-agents-communicate-and-coordinate-2612.31265"
+        }
+      ],
+      "published_at": "2026-12-21T15:05:05.113Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights a Salesforce AI Research paper on agent swarms and coordination. The study finds that agents in a swarm verify each other's work in fewer than 9% of tasks, write competing file versions in up to 77% of tasks, and build on the winning version in at most 21%. The study runs swarms of up to eight coding agents across two frontier and two open-weight models, five benchmarks, and two harnesses, separating how agents communicate, whether they share a workspace, and how results get merged. He reports that organization mattered more than messaging: limiting frontier swarms to pull-request communication cost less than 3%, while a shared workspace raised scores by up to 2x. Gains also depend on how much room a single worker leaves: eight workers improved Qwen3.8-27B by 32% on NL2RepoBench and GLM-5.3-Flash by 19%. Explicit ownership and stopping rules cut token use by more than 33% with the same performance.",
+      "engagement": {
+        "reactions": "126",
+        "comments": "13",
+        "reposts": "16"
+      }
+    },
+    {
+      "id": "370aabc68d771d05ab81b1ae",
+      "capture_orders": [
+        636
+      ],
+      "author": "Rohan Varma",
+      "author_url": "https://www.linkedin.com/in/rohannvarma/",
+      "post_url": "https://www.linkedin.com/posts/rohannvarma_its-never-been-a-better-time-to-join-greptile-share-7540829059312939009--0kl/",
+      "observed_on": "2026-12-22",
+      "liked_on": null,
+      "published_on": "2026-12-21",
+      "published_age": "22h",
+      "reaction": "Like",
+      "summary": "Rohan Varma, who is building Greptile, says it has never been a better time to join the company. In the two months he has been there, he says they doubled revenue, launched a new eight-figure ARR product, got a new office, built a new internal way of working, and brokered partnerships with the labs. He says they hired world-class people in engineering, research, and product, including people who turned down OpenAI, TML, Cognition, SpaceX, Jane Street, and bio research. He is hiring a Platform PM, Core PM, Security PM, Product Engineer, Infra Engineer, and Research Engineer, and asks people to reach out if they know someone great for those roles.",
+      "external_links": [],
+      "published_at": "2026-12-21T17:22:29.569Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Varma, who is building Greptile, says it has never been a better time to join the company. In the two months he has been there, he says they doubled revenue, launched a new eight-figure ARR product, got a new office, built a new internal way of working, and brokered partnerships with the labs. He says they hired world-class people in engineering, research, and product, including people who turned down OpenAI, TML, Cognition, SpaceX, Jane Street, and bio research. He is hiring a Platform PM, Core PM, Security PM, Product Engineer, Infra Engineer, and Research Engineer, and asks people to reach out if they know someone great for those roles.",
+      "engagement": {
+        "reactions": "250",
+        "comments": "24",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "1361cb6323e8cb924439062b",
+      "capture_orders": [
+        637
+      ],
+      "author": "Koza Kurumlu",
+      "author_url": "https://www.linkedin.com/in/koza-kurumlu-15428b246/",
+      "post_url": "https://www.linkedin.com/posts/koza-kurumlu-15428b246_were-training-a-2-billion-parameter-language-share-7540491727824994304-g7_X/",
+      "observed_on": "2026-12-22",
+      "liked_on": null,
+      "published_on": "2026-12-20",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Koza Kurumlu, co-president of the CMU AI Club, says they are training a 2-billion-parameter language model from scratch at Carnegie Mellon. With a group of CMU students, Koza is kicking off two open-source projects: a 2B LLM from scratch, then 10B, and a world model for billiards that plays on a physical table. Everything will be completely open source, and they need compute. Koza invites labs, GPU clouds, or hardware companies interested in backing the students to DM, and names fellow co-presidents Jayden Ishihara and Kento Terao.",
+      "external_links": [
+        {
+          "title": "CMU AI Club | Student-led AI research at Carnegie Mellon University",
+          "url": "https://cmuaiclub.com/"
+        }
+      ],
+      "published_at": "2026-12-20T19:02:03.475Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Koza Kurumlu, co-president of the CMU AI Club, says they are training a 2-billion-parameter language model from scratch at Carnegie Mellon. With a group of CMU students, Koza is kicking off two open-source projects: a 2B LLM from scratch, then 10B, and a world model for billiards that plays on a physical table. Everything will be completely open source, and they need compute. Koza invites labs, GPU clouds, or hardware companies interested in backing the students to DM, and names fellow co-presidents Jayden Ishihara and Kento Terao.",
+      "engagement": {
+        "reactions": "888",
+        "comments": "40",
+        "reposts": "20"
+      }
+    },
+    {
+      "id": "0301bc01706ce7f14fa84830",
+      "capture_orders": [
+        638
+      ],
+      "author": "Alexander Toshev",
+      "author_url": "https://www.linkedin.com/in/alexander-toshev-9270726/",
+      "post_url": "https://www.linkedin.com/posts/alexander-toshev-9270726_excited-to-see-that-my-ex-team-at-apple-ml-share-7540561403754033152-hT3n/",
+      "observed_on": "2026-12-22",
+      "liked_on": null,
+      "published_on": "2026-12-20",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Alexander Toshev, research director at Wayve and formerly at Apple and Google Brain, says he is glad to see his former Apple ML Research team doing strong work and to see their latest papers published and presented. He highlights RLTLDR: Self-improvement by Internalizing Self-generated Feedback, accepted to ICLR 2027, which uses failed attempts as detailed feedback so the policy can reach performance superior to GRPO-style learning on tool-use and coding. He also highlights Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis, accepted to ICLR 2027, which studies what matters when scaling generated APIs as training environments for computer-use and tool-use agents. He notes Expanding LLM Agent Boundaries via Strategy Guided Exploration, with Andrew Szot, Omar Attia, and Michael Kirchhof, at NeurIPS 2026.",
+      "external_links": [
+        {
+          "title": "RLTLDR: Self-improvement by Internalizing Self-generated Feedback",
+          "url": "https://arxiv.org/abs/2609.37633"
+        },
+        {
+          "title": "Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis",
+          "url": "https://arxiv.org/abs/2610.37648"
+        },
+        {
+          "title": "Expanding LLM Agent Boundaries with Strategy-Guided Exploration",
+          "url": "https://arxiv.org/abs/2603.02045"
+        }
+      ],
+      "published_at": "2026-12-20T23:38:55.511Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Alexander Toshev, research director at Wayve and formerly at Apple and Google Brain, says he is glad to see his former Apple ML Research team doing strong work and to see their latest papers published and presented. He highlights RLTLDR: Self-improvement by Internalizing Self-generated Feedback, accepted to ICLR 2027, which uses failed attempts as detailed feedback so the policy can reach performance superior to GRPO-style learning on tool-use and coding. He also highlights Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis, accepted to ICLR 2027, which studies what matters when scaling generated APIs as training environments for computer-use and tool-use agents. He notes Expanding LLM Agent Boundaries via Strategy Guided Exploration, with Andrew Szot, Omar Attia, and Michael Kirchhof, at NeurIPS 2026.",
+      "engagement": {
+        "reactions": "79",
+        "comments": "1",
+        "reposts": "3"
+      }
+    },
+    {
+      "id": "3f45230f702b9aa1ac1d1677",
+      "capture_orders": [
+        639
+      ],
+      "author": "Federico Bianchi",
+      "author_url": "https://www.linkedin.com/in/federico-bianchi-3b7998121/",
+      "post_url": "https://www.linkedin.com/posts/federico-bianchi-3b7998121_the-barbarians-are-at-the-gate-at-iclr2027-share-7540835081586876416-HsCA/",
+      "observed_on": "2026-12-22",
+      "liked_on": null,
+      "published_on": "2026-12-21",
+      "published_age": "22h",
+      "reaction": "Like",
+      "summary": "Federico Bianchi, a staff scientist at Together AI, announces the inaugural Barbarians at the Gate workshop at ICLR 2027, focused on how trust, verification, and scale come together as AI agents take on systems building. He invites AI and infrastructure leaders from OpenAI, Datadog, Together AI, Columbia University, Technische Universität Darmstadt, and Bauplan. The CFP is out, including two-page Tiny Papers for busy practitioners. He thanks fellow organizers Jacopo Tagliabue, Audrey Cheng, Elaine Ang, Othmane Abou-Amal, Carsten Binnig, and Ameet Talwalkar, and says the workshop will be in San Francisco.",
+      "external_links": [
+        {
+          "title": "Barbarians at the Gate (BAG) — ICLR 2027 Workshop",
+          "url": "https://bauplanlabs.github.io/BAG-workshop/"
+        }
+      ],
+      "published_at": "2026-12-21T17:46:25.391Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Federico Bianchi, a staff scientist at Together AI, announces the inaugural Barbarians at the Gate workshop at ICLR 2027, focused on how trust, verification, and scale come together as AI agents take on systems building. He invites AI and infrastructure leaders from OpenAI, Datadog, Together AI, Columbia University, Technische Universität Darmstadt, and Bauplan. The CFP is out, including two-page Tiny Papers for busy practitioners. He thanks fellow organizers Jacopo Tagliabue, Audrey Cheng, Elaine Ang, Othmane Abou-Amal, Carsten Binnig, and Ameet Talwalkar, and says the workshop will be in San Francisco.",
+      "engagement": {
+        "reactions": "42",
+        "comments": "2",
+        "reposts": "1"
+      }
     }
   ]
 }
