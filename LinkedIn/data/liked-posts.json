@@ -17691,6 +17691,101 @@
         "comments": "4",
         "reposts": "10"
       }
+    },
+    {
+      "id": "a50aef422d5414fae63e4c39",
+      "capture_orders": [
+        643
+      ],
+      "author": "Pascal Biese",
+      "author_url": "https://www.linkedin.com/in/pascalbiese/",
+      "post_url": "https://www.linkedin.com/posts/pascalbiese_the-omni-agent-is-here-and-it-comes-for-all-share-7541442933657579520-q2XP/",
+      "observed_on": "2026-12-26",
+      "liked_on": null,
+      "published_on": "2026-12-23",
+      "published_age": "3d",
+      "reaction": "Like",
+      "summary": "Pascal Biese highlights Omni-Agent, an open-source harness from Oxford and National University of Singapore researchers that lets any LLM read medical volumes, radar, and seismic signals without retraining. Native multimodal models only ingest 15 of the 126 data types the team cataloged, and coding agents can open almost any file yet often misread the content. Omni-Agent adds two layers to an unmodified LLM. While file types keep multiplying, the underlying data forms that carry them reduce to eleven. The Sense layer attaches reading tools to those eleven forms, checking the raw bytes to verify how to decode a file and reading from coarse to fine. The Mind layer solves each question along independent paths, and whenever they disagree, a judge goes back and measures the files again. On hard perception tasks, Omni-Agent with GPT-6.2-sol beat Claude Code with Claude Opus 5 by more than 12 points and used about a third of the input tokens per task overall. Because the Mind layer spends extra tokens on re-checking, the authors recommend running only Sense by default on strong models and adding Mind for smaller models or costly errors. They released the repository on GitHub under an MIT license. He argues that retraining models for every new format was never going to scale, and that better file-reading tools may be the faster fix.",
+      "external_links": [
+        {
+          "title": "Omni-Agent: Harnessing Agents for Any Modality",
+          "url": "https://arxiv.org/abs/2612.35524"
+        },
+        {
+          "title": "GitHub - Omni-Verses/Omni-Agent: Omni-Agent: Harnessing Agents for Any Modality",
+          "url": "https://github.com/Omni-Verses/Omni-Agent"
+        }
+      ],
+      "published_at": "2026-12-23T10:01:48.618Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pascal Biese highlights Omni-Agent, an open-source harness from Oxford and National University of Singapore researchers that lets any LLM read medical volumes, radar, and seismic signals without retraining. Native multimodal models only ingest 15 of the 126 data types the team cataloged, and coding agents can open almost any file yet often misread the content. Omni-Agent adds two layers to an unmodified LLM. While file types keep multiplying, the underlying data forms that carry them reduce to eleven. The Sense layer attaches reading tools to those eleven forms, checking the raw bytes to verify how to decode a file and reading from coarse to fine. The Mind layer solves each question along independent paths, and whenever they disagree, a judge goes back and measures the files again. On hard perception tasks, Omni-Agent with GPT-6.2-sol beat Claude Code with Claude Opus 5 by more than 12 points and used about a third of the input tokens per task overall. Because the Mind layer spends extra tokens on re-checking, the authors recommend running only Sense by default on strong models and adding Mind for smaller models or costly errors. They released the repository on GitHub under an MIT license. He argues that retraining models for every new format was never going to scale, and that better file-reading tools may be the faster fix.",
+      "engagement": {
+        "reactions": "45",
+        "comments": "14",
+        "reposts": "6"
+      }
+    },
+    {
+      "id": "439e69839d906e429e5bae8f",
+      "capture_orders": [
+        644
+      ],
+      "author": "DAIR.AI",
+      "author_url": "https://www.linkedin.com/company/dair-ai/",
+      "post_url": "https://www.linkedin.com/posts/brilliant-paper-from-nvidia-they-build-share-7541543913204113409-YQCi/",
+      "observed_on": "2026-12-26",
+      "liked_on": null,
+      "published_on": "2026-12-23",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "DAIR.AI highlights a NVIDIA paper that builds scaling ladders to measure post-training effects across model sizes, and reports that SFT plus GRPO comes out as a 1.84x compute multiplier over SFT alone. Pretraining teams use small-model ladders to predict large runs, while post-training rarely has an equivalent even as it takes a growing share of compute. NVIDIA pretrained and post-trained 16 models at five sizes from 470M to 8B parameters, then fit item-response models to their answers on 15 benchmarks. The fitted latent capability grows log-linearly with compute across the whole range. On held-out models, it predicts benchmark scores with 1.7x to 2.5x lower error than the best bits-per-byte link. Base-model bits-per-byte cannot see post-training at all, while latent capability can, which is what makes the compute-multiplier comparison possible.",
+      "external_links": [
+        {
+          "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws",
+          "url": "https://academy.dair.ai/papers/end-to-end-scaling-ladders-via-item-response-scaling-laws-2612.36051"
+        },
+        {
+          "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws",
+          "url": "https://arxiv.org/abs/2612.36051"
+        }
+      ],
+      "published_at": "2026-12-23T16:43:04.018Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "DAIR.AI highlights a NVIDIA paper that builds scaling ladders to measure post-training effects across model sizes, and reports that SFT plus GRPO comes out as a 1.84x compute multiplier over SFT alone. Pretraining teams use small-model ladders to predict large runs, while post-training rarely has an equivalent even as it takes a growing share of compute. NVIDIA pretrained and post-trained 16 models at five sizes from 470M to 8B parameters, then fit item-response models to their answers on 15 benchmarks. The fitted latent capability grows log-linearly with compute across the whole range. On held-out models, it predicts benchmark scores with 1.7x to 2.5x lower error than the best bits-per-byte link. Base-model bits-per-byte cannot see post-training at all, while latent capability can, which is what makes the compute-multiplier comparison possible.",
+      "engagement": {
+        "reactions": "125",
+        "comments": "1",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "b107420fb1e981e542a76c71",
+      "capture_orders": [
+        645
+      ],
+      "author": "Ergodic Worlds",
+      "author_url": "https://www.linkedin.com/company/ergodic-worlds/",
+      "post_url": "https://www.linkedin.com/posts/ergodic-worlds-frontier-worlds-behind-superintelligence-share-7541667207865450496-snor/",
+      "observed_on": "2026-12-26",
+      "liked_on": null,
+      "published_on": "2026-12-24",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Ergodic Worlds announces an independent research lab out of Berkeley with the mission of ending reward hacking and building unhackable frontier RL environments for superintelligence. They describe reward hacking as the silent bottleneck to superintelligence: labs spend millions on compute and post-training, then optimize policies inside environments that leak reward, accept broken work, or punish the right answer. When a verifier has a blind spot, a capable model does not solve the task, it solves the verifier. They invite readers to follow along as they audit public benchmarks and release their frontier tooling and environments.",
+      "external_links": [
+        {
+          "title": "Ergodic Worlds · Frontier Worlds Behind Superintelligence",
+          "url": "https://www.ergodic.world"
+        }
+      ],
+      "published_at": "2026-12-24T00:52:59.756Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Ergodic Worlds announces an independent research lab out of Berkeley with the mission of ending reward hacking and building unhackable frontier RL environments for superintelligence. They describe reward hacking as the silent bottleneck to superintelligence: labs spend millions on compute and post-training, then optimize policies inside environments that leak reward, accept broken work, or punish the right answer. When a verifier has a blind spot, a capable model does not solve the task, it solves the verifier. They invite readers to follow along as they audit public benchmarks and release their frontier tooling and environments.",
+      "engagement": {
+        "reactions": "9",
+        "comments": "4",
+        "reposts": "1"
+      }
     }
   ]
 }
