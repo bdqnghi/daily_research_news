@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_on": "2026-12-27",
+  "observed_on": "2026-12-28",
   "observations": [
     {
       "observed_on": "2026-10-24",
@@ -235,6 +235,12 @@
       "observed_activity_items": 5,
       "post_like_observations": 1,
       "note": "Incremental likes import. Per-post observed_on on this record matches this batch. 4 additional reactions in the capture were already archived and are not recounted."
+    },
+    {
+      "observed_on": "2026-12-28",
+      "observed_activity_items": 7,
+      "post_like_observations": 3,
+      "note": "Incremental likes import. Per-post observed_on on these 3 records matches this batch. 4 additional reactions in the capture were already archived and are not recounted."
     }
   ],
   "timezone": "America/Los_Angeles",
@@ -242,9 +248,9 @@
   "source_url": "https://www.linkedin.com/in/quocnghi/recent-activity/reactions/",
   "requested_reaction_year": 2026,
   "coverage": "partial",
-  "observed_activity_items": 827,
-  "post_like_observations": 645,
-  "post_summaries": 645,
+  "observed_activity_items": 834,
+  "post_like_observations": 648,
+  "post_summaries": 648,
   "identical_content_groups": [
     {
       "id": "1b037d71306bcc0b7be62118",
@@ -263,7 +269,7 @@
       "status": "Distinct original post permalinks verified; both posts retained separately with their own publication dates."
     }
   ],
-  "post_urls_captured": 645,
+  "post_urls_captured": 648,
   "exact_reaction_dates_available": false,
   "displayed_publication_age_range": [
     "6h",
@@ -292,10 +298,10 @@
     "Audit the expanded archive against all 2026 Like events."
   ],
   "date_basis": "post_publication_utc",
-  "publication_dates_resolved": 645,
+  "publication_dates_resolved": 648,
   "publication_dates_pending": 0,
-  "daily_note_count": 160,
-  "detailed_summaries": 645,
+  "daily_note_count": 161,
+  "detailed_summaries": 648,
   "publication_date_method": "Unix-millisecond timestamp encoded in original LinkedIn post ID (integer ID shifted right 22 bits), grouped by UTC publication day.",
   "exact_reaction_dates_required_for_daily_grouping": false
 }

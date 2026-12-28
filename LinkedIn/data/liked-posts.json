@@ -17810,6 +17810,101 @@
         "comments": "178",
         "reposts": "49"
       }
+    },
+    {
+      "id": "90da88985755a1c084dba05c",
+      "capture_orders": [
+        647
+      ],
+      "author": "Moustafa Rashidy",
+      "author_url": "https://www.linkedin.com/in/moustafa-rashidy-407b8b198/",
+      "post_url": "https://www.linkedin.com/posts/moustafa-rashidy-407b8b198_operationsresearch-optimization-llm4or-share-7542538014065942528-ArJ9/",
+      "observed_on": "2026-12-28",
+      "liked_on": null,
+      "published_on": "2026-12-26",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Moustafa Rashidy says textbook optimization is easy for LLMs, but real operations research is not. He cites a 2026 LLM4OR survey by Xiu et al. reporting that LLM accuracy drops sharply, often below 50%, as benchmarks move from textbook word problems to realistic industrial or multi-constraint OR tasks. He lists drops such as ORLM-Qwen2.5-7B from 86.1% on NL4Opt to 25.0% on IndustryOR, OR-R1-Qwen3-8B from 88.3% on NL4Opt to 35.3% on IndustryOR and 46.3% on ComplexOR, and LLMOPT-Qwen1.5-14B from 93.0% on NL4Opt to 46.0% on IndustryOR. He attributes the drop to constraint and logic fragility, including omitted rules, infeasibility, and silent modeling drift; to data and scale mismatch, because production systems live in external tables, millions of variables, and multi-stage uncertainty rather than clean paragraphs; and to context and governance limits, because long-horizon routing and scheduling strain spatial reasoning while sensitive operational data restricts cloud APIs. He argues LLMs earn their keep in OR by sitting inside verified loops: drafting initial formulations, decomposing constraints via retrieval, evolving candidate heuristics, and helping diagnose infeasibility alongside solvers and deterministic checks.",
+      "external_links": [
+        {
+          "title": "Large Language Models for Operations Research: A Comprehensive Survey",
+          "url": "https://arxiv.org/abs/2605.20849"
+        }
+      ],
+      "published_at": "2026-12-26T10:33:16.133000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Moustafa Rashidy says textbook optimization is easy for LLMs, but real operations research is not. He cites a 2026 LLM4OR survey by Xiu et al. reporting that LLM accuracy drops sharply, often below 50%, as benchmarks move from textbook word problems to realistic industrial or multi-constraint OR tasks. He lists drops such as ORLM-Qwen2.5-7B from 86.1% on NL4Opt to 25.0% on IndustryOR, OR-R1-Qwen3-8B from 88.3% on NL4Opt to 35.3% on IndustryOR and 46.3% on ComplexOR, and LLMOPT-Qwen1.5-14B from 93.0% on NL4Opt to 46.0% on IndustryOR. He attributes the drop to constraint and logic fragility, including omitted rules, infeasibility, and silent modeling drift; to data and scale mismatch, because production systems live in external tables, millions of variables, and multi-stage uncertainty rather than clean paragraphs; and to context and governance limits, because long-horizon routing and scheduling strain spatial reasoning while sensitive operational data restricts cloud APIs. He argues LLMs earn their keep in OR by sitting inside verified loops: drafting initial formulations, decomposing constraints via retrieval, evolving candidate heuristics, and helping diagnose infeasibility alongside solvers and deterministic checks.",
+      "engagement": {
+        "reactions": "73",
+        "comments": "6",
+        "reposts": "4"
+      }
+    },
+    {
+      "id": "c7058a96cb2cab83eac2d591",
+      "capture_orders": [
+        648
+      ],
+      "author": "Yash Thapliyal",
+      "author_url": "https://www.linkedin.com/in/yashdthapliyal/",
+      "post_url": "https://www.linkedin.com/posts/yashdthapliyal_posttraining-reinforcementlearning-llm-share-7542766074640138241-KYNB/",
+      "observed_on": "2026-12-28",
+      "liked_on": null,
+      "published_on": "2026-12-27",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Yash Thapliyal asks whether RL actually beats SFT for small-model tool calling. He ran 13 post-training runs on Mistral AI's Ministral 3B and Qwen2.5-3B. On Ministral, plain SFT still beat vanilla GRPO, and the training logs explained a lot of it. First, 78% of GRPO prompt groups had zero reward variance across their 8 rollouts, so every advantage was zero and they added nothing to the gradient; on 325 of 819 steps that was true of the whole batch, so the policy got no gradient at all. Second, the ToolRL paper's reward gives full marks for not calling a tool when none is needed, and after GRPO both Ministral and Qwen skipped tool calls more often than their base versions. To fix the zero-variance problem, he dropped the 55% of prompts the base model always aced or always failed, which cut RL training time in half and got GRPO level with SFT on the Berkeley Function Calling Leaderboard.",
+      "external_links": [
+        {
+          "title": "Does RL Teach Ministral 3B to Call Tools Better Than Fine-Tuning? | Yash Thapliyal",
+          "url": "https://yashdthapliyal.com/blog/ministral-toolrl.html"
+        },
+        {
+          "title": "GitHub - YashDThapliyal/ministral-toolrl: SFT vs GRPO for tool calling on Ministral 3 3B: pipeline, results, and why most GRPO groups had no learning signal",
+          "url": "https://github.com/YashDThapliyal/ministral-toolrl"
+        }
+      ],
+      "published_at": "2026-12-27T01:39:30.011000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Yash Thapliyal asks whether RL actually beats SFT for small-model tool calling. He ran 13 post-training runs on Mistral AI's Ministral 3B and Qwen2.5-3B. On Ministral, plain SFT still beat vanilla GRPO, and the training logs explained a lot of it. First, 78% of GRPO prompt groups had zero reward variance across their 8 rollouts, so every advantage was zero and they added nothing to the gradient; on 325 of 819 steps that was true of the whole batch, so the policy got no gradient at all. Second, the ToolRL paper's reward gives full marks for not calling a tool when none is needed, and after GRPO both Ministral and Qwen skipped tool calls more often than their base versions. To fix the zero-variance problem, he dropped the 55% of prompts the base model always aced or always failed, which cut RL training time in half and got GRPO level with SFT on the Berkeley Function Calling Leaderboard.",
+      "engagement": {
+        "reactions": "174",
+        "comments": "60",
+        "reposts": "1"
+      }
+    },
+    {
+      "id": "8af92cd3edbde8980d36f80d",
+      "capture_orders": [
+        649
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_great-paper-on-self-improving-agent-harnesses-share-7542632838706167808-E7z4/",
+      "observed_on": "2026-12-28",
+      "liked_on": null,
+      "published_on": "2026-12-26",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights a paper on self-improving agent harnesses. With the weights fixed, Claude Opus 5 rewrote its own harness and gained 8.33 points on held-out tasks, while GPT-5.5 gained 0.55 points overall. The work proposes RSIBench, which runs a simple loop: the agent reads its task trajectories and edits its open-source Pi harness, a revision is kept only if it scores better on training tasks, and the agent then uses the new harness to propose the next revision. The final harness is scored on held-out tasks in four domains, which are Terminal, Environment Learning, Software Engineering, and Science. Seven models ran 100 tasks. GPT-5.5 improved on Science training tasks and lost 8.33 points on Science held-out tasks, and transfer from one domain to another also varied widely.",
+      "external_links": [
+        {
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "url": "https://arxiv.org/abs/2612.41450"
+        },
+        {
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses? | DAIR.AI Academy",
+          "url": "https://academy.dair.ai/papers/rsibench-can-ai-agents-improve-their-own-harnesses-2612.41450"
+        }
+      ],
+      "published_at": "2026-12-26T16:50:04.089000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights a paper on self-improving agent harnesses. With the weights fixed, Claude Opus 5 rewrote its own harness and gained 8.33 points on held-out tasks, while GPT-5.5 gained 0.55 points overall. The work proposes RSIBench, which runs a simple loop: the agent reads its task trajectories and edits its open-source Pi harness, a revision is kept only if it scores better on training tasks, and the agent then uses the new harness to propose the next revision. The final harness is scored on held-out tasks in four domains, which are Terminal, Environment Learning, Software Engineering, and Science. Seven models ran 100 tasks. GPT-5.5 improved on Science training tasks and lost 8.33 points on Science held-out tasks, and transfer from one domain to another also varied widely.",
+      "engagement": {
+        "reactions": "378",
+        "comments": "45",
+        "reposts": "27"
+      }
     }
   ]
 }
