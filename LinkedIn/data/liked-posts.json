@@ -17905,6 +17905,68 @@
         "comments": "45",
         "reposts": "27"
       }
+    },
+    {
+      "id": "24ccc3953fed817703cbaeab",
+      "capture_orders": [
+        650
+      ],
+      "author": "Pascal Biese",
+      "author_url": "https://www.linkedin.com/in/pascalbiese/",
+      "post_url": "https://www.linkedin.com/posts/pascalbiese_researchers-built-an-async-agent-harness-share-7543252336585015296-3xaF/",
+      "observed_on": "2026-12-29",
+      "liked_on": null,
+      "published_on": "2026-12-28",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Pascal Biese highlights an async agent harness that stops wasting the user's time. His example: you ask an agent to reply to a batch of unread emails, then while it works you ask when tomorrow's flight leaves, then you change your mind and want every reply saved as a draft. An agent that handles messages in order makes the flight question wait, and by the time it reads the change of plan it has already sent the emails. He describes O-Machine as running the tasks side by side in one conversation. It holds back actions that can wait, like emails sitting in an outbox, so a late instruction can still withdraw them; once an action has to go out immediately, it cannot be withdrawn. Across test tasks, the typical wait for a quick question fell from about five minutes to 25 seconds compared with handling messages in order. A simpler method that runs only look-up questions in parallel was as fast and cheaper on those tasks, but it makes a second task wait when both need to change something. The code is on GitHub with an MPL-2.0 license. He argues that deciding which chat to open and which task to run first is coordination work that agents should not struggle with.",
+      "external_links": [
+        {
+          "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+          "url": "https://arxiv.org/abs/2612.34304"
+        },
+        {
+          "title": "GitHub - EricSanchezok/o-machine: A personal AI agent you can shape with skills, tools, and extensions that run across your machines. Built in Rust.",
+          "url": "https://github.com/EricSanchezok/o-machine"
+        }
+      ],
+      "published_at": "2026-12-28T09:51:43.893000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Pascal Biese highlights an async agent harness that stops wasting the user's time. His example: you ask an agent to reply to a batch of unread emails, then while it works you ask when tomorrow's flight leaves, then you change your mind and want every reply saved as a draft. An agent that handles messages in order makes the flight question wait, and by the time it reads the change of plan it has already sent the emails. He describes O-Machine as running the tasks side by side in one conversation. It holds back actions that can wait, like emails sitting in an outbox, so a late instruction can still withdraw them; once an action has to go out immediately, it cannot be withdrawn. Across test tasks, the typical wait for a quick question fell from about five minutes to 25 seconds compared with handling messages in order. A simpler method that runs only look-up questions in parallel was as fast and cheaper on those tasks, but it makes a second task wait when both need to change something. The code is on GitHub with an MPL-2.0 license. He argues that deciding which chat to open and which task to run first is coordination work that agents should not struggle with.",
+      "engagement": {
+        "reactions": "35",
+        "comments": "12",
+        "reposts": "7"
+      }
+    },
+    {
+      "id": "186a4ba5ee28296f417fd51f",
+      "capture_orders": [
+        651
+      ],
+      "author": "AfterQuery",
+      "author_url": "https://www.linkedin.com/company/afterquery/",
+      "post_url": "https://www.linkedin.com/posts/afterquery-co-authored-openphysics-bench-share-7543328432202543104-kneW/",
+      "observed_on": "2026-12-29",
+      "liked_on": null,
+      "published_on": "2026-12-28",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "AfterQuery says it co-authored OpenPhysics-Bench with OpenRSI Foundation, and that the benchmark reached #1 on Hugging Face Papers earlier this week. The benchmark tests whether AI agents can make verifiable progress on 41 open problems in physics. AfterQuery reports that agents advanced past established results on 30 of them and produced 35 new scientific results. The team sourced the physicists who reviewed dozens of its problems. They invite readers interested in OpenPhysics-Bench or their expert physics training data and evals to email research@afterquery.com, and say the full paper is in the comments.",
+      "external_links": [
+        {
+          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+          "url": "https://arxiv.org/abs/2612.18501"
+        }
+      ],
+      "published_at": "2026-12-28T14:54:06.502000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "AfterQuery says it co-authored OpenPhysics-Bench with OpenRSI Foundation, and that the benchmark reached #1 on Hugging Face Papers earlier this week. The benchmark tests whether AI agents can make verifiable progress on 41 open problems in physics. AfterQuery reports that agents advanced past established results on 30 of them and produced 35 new scientific results. The team sourced the physicists who reviewed dozens of its problems. They invite readers interested in OpenPhysics-Bench or their expert physics training data and evals to email research@afterquery.com, and say the full paper is in the comments.",
+      "engagement": {
+        "reactions": "93",
+        "comments": "10",
+        "reposts": "2"
+      }
     }
   ]
 }
