@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_on": "2026-12-29",
+  "observed_on": "2026-12-31",
   "observations": [
     {
       "observed_on": "2026-10-24",
@@ -247,6 +247,12 @@
       "observed_activity_items": 7,
       "post_like_observations": 2,
       "note": "Incremental likes import. Per-post observed_on on these 2 records matches this batch. 5 additional reactions in the capture were already archived and are not recounted."
+    },
+    {
+      "observed_on": "2026-12-31",
+      "observed_activity_items": 6,
+      "post_like_observations": 1,
+      "note": "Incremental likes import. Per-post observed_on on this record matches this batch. 5 additional reactions in the capture were already archived and are not recounted."
     }
   ],
   "timezone": "America/Los_Angeles",
@@ -254,9 +260,9 @@
   "source_url": "https://www.linkedin.com/in/quocnghi/recent-activity/reactions/",
   "requested_reaction_year": 2026,
   "coverage": "partial",
-  "observed_activity_items": 841,
-  "post_like_observations": 650,
-  "post_summaries": 650,
+  "observed_activity_items": 847,
+  "post_like_observations": 651,
+  "post_summaries": 651,
   "identical_content_groups": [
     {
       "id": "1b037d71306bcc0b7be62118",
@@ -275,7 +281,7 @@
       "status": "Distinct original post permalinks verified; both posts retained separately with their own publication dates."
     }
   ],
-  "post_urls_captured": 650,
+  "post_urls_captured": 651,
   "exact_reaction_dates_available": false,
   "displayed_publication_age_range": [
     "6h",
@@ -304,10 +310,10 @@
     "Audit the expanded archive against all 2026 Like events."
   ],
   "date_basis": "post_publication_utc",
-  "publication_dates_resolved": 650,
+  "publication_dates_resolved": 651,
   "publication_dates_pending": 0,
   "daily_note_count": 162,
-  "detailed_summaries": 650,
+  "detailed_summaries": 651,
   "publication_date_method": "Unix-millisecond timestamp encoded in original LinkedIn post ID (integer ID shifted right 22 bits), grouped by UTC publication day.",
   "exact_reaction_dates_required_for_daily_grouping": false
 }

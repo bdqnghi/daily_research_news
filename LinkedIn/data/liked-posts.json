@@ -17967,6 +17967,30 @@
         "comments": "10",
         "reposts": "2"
       }
+    },
+    {
+      "id": "03ea20deb98f633e8b3cfde0",
+      "capture_orders": [
+        652
+      ],
+      "author": "Soham Mehta",
+      "author_url": "https://www.linkedin.com/in/sohmehta/",
+      "post_url": "https://www.linkedin.com/posts/sohmehta_jensen-huang-is-doing-to-openai-what-google-share-7542749581051236353-VpoY/",
+      "observed_on": "2026-12-31",
+      "liked_on": null,
+      "published_on": "2026-12-27",
+      "published_age": "4d",
+      "reaction": "Like",
+      "summary": "Soham Mehta argues that Jensen Huang is doing to OpenAI what Google did to Microsoft. He says Huang this week described Nvidia as becoming a frontier AI model company that builds models and then gives them away. Many people are calling that a war on Nvidia's own customers; Mehta thinks it is much smarter than that. OpenAI and Anthropic have to make money on the model, while Nvidia does not: every time someone runs a free model, somebody has to buy the chips to run it on. He compares this with Microsoft charging phone makers for Windows until Google gave them Android for free because its money was in search. Losing to Android became the greatest mistake of Bill Gates's life and, by Gates's own count, cost Microsoft $400 billion. Mehta adds that OpenAI was started so AI would not belong to one company, yet eleven years later people pay OpenAI while the company selling the chips is the one giving the models away.",
+      "external_links": [],
+      "published_at": "2026-12-27T00:33:57.633000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Soham Mehta argues that Jensen Huang is doing to OpenAI what Google did to Microsoft. He says Huang this week described Nvidia as becoming a frontier AI model company that builds models and then gives them away. Many people are calling that a war on Nvidia's own customers; Mehta thinks it is much smarter than that. OpenAI and Anthropic have to make money on the model, while Nvidia does not: every time someone runs a free model, somebody has to buy the chips to run it on. He compares this with Microsoft charging phone makers for Windows until Google gave them Android for free because its money was in search. Losing to Android became the greatest mistake of Bill Gates's life and, by Gates's own count, cost Microsoft $400 billion. Mehta adds that OpenAI was started so AI would not belong to one company, yet eleven years later people pay OpenAI while the company selling the chips is the one giving the models away.",
+      "engagement": {
+        "reactions": "2485",
+        "comments": "239",
+        "reposts": "57"
+      }
     }
   ]
 }
