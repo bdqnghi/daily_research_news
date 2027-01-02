@@ -17991,6 +17991,63 @@
         "comments": "239",
         "reposts": "57"
       }
+    },
+    {
+      "id": "397930e312824cf63f90bcf5",
+      "capture_orders": [
+        653
+      ],
+      "author": "Elvis Saravia",
+      "author_url": "https://www.linkedin.com/in/omarsar/",
+      "post_url": "https://www.linkedin.com/posts/omarsar_nvidia-released-dory20-a-4b-looped-language-share-7544419360480751616-lIv2/",
+      "observed_on": "2027-01-02",
+      "liked_on": null,
+      "published_on": "2026-12-31",
+      "published_age": "2d",
+      "reaction": "Like",
+      "summary": "Elvis Saravia highlights NVIDIA's Dory2.0, a 4B looped language model. He says running the shared block four times instead of once lifts its average score across 13 benchmarks from 43.3 to 58.6, on par with a model that has almost 9x the parameters. Dory2.0 can send each token through the same set of layers up to four times, so the number of passes can be chosen at inference for a fast, cheap setting or a slower, more accurate one. In the last training stage, each loop setting learns to match the same model running one loop deeper, so no outside teacher is needed; this raised the average across settings, and the cheapest one-loop setting gained the most, from 38.5 to 43.3. At four loops, outputs are 44% shorter, which offsets part of the extra compute. Last-loop KV caching keeps attention memory at its one-loop size, and self-speculative decoding uses the cheap loop count to draft for the expensive one, reaching up to 1.78x throughput. Weights are available in BF16, NVFP4, and GGUF.",
+      "external_links": [],
+      "published_at": "2026-12-31T15:09:04.072000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Elvis Saravia highlights NVIDIA's Dory2.0, a 4B looped language model. He says running the shared block four times instead of once lifts its average score across 13 benchmarks from 43.3 to 58.6, on par with a model that has almost 9x the parameters. Dory2.0 can send each token through the same set of layers up to four times, so the number of passes can be chosen at inference for a fast, cheap setting or a slower, more accurate one. In the last training stage, each loop setting learns to match the same model running one loop deeper, so no outside teacher is needed; this raised the average across settings, and the cheapest one-loop setting gained the most, from 38.5 to 43.3. At four loops, outputs are 44% shorter, which offsets part of the extra compute. Last-loop KV caching keeps attention memory at its one-loop size, and self-speculative decoding uses the cheap loop count to draft for the expensive one, reaching up to 1.78x throughput. Weights are available in BF16, NVFP4, and GGUF.",
+      "engagement": {
+        "reactions": "749",
+        "comments": "28",
+        "reposts": "49"
+      }
+    },
+    {
+      "id": "91a6a06747eaa704d5680a59",
+      "capture_orders": [
+        654
+      ],
+      "author": "Rohan Paul",
+      "author_url": "https://www.linkedin.com/in/rohan-paul-ai/",
+      "post_url": "https://www.linkedin.com/posts/rohan-paul-ai_vibe-attention-ugcPost-7544381986380013568-cqYo/",
+      "observed_on": "2027-01-02",
+      "liked_on": null,
+      "published_on": "2026-12-31",
+      "published_age": "1d",
+      "reaction": "Like",
+      "summary": "Rohan Paul summarizes a new Tsinghua paper in which AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising. Agents running GPT-5.5 and Claude Opus 4.7 wrote the chip's code, its tests, and most of its physical layout, while the 2 designers set the goals, chose the architecture, and reviewed each stage. He reports the finished chip matched the expected answer on all 2,097,152 recorded values. It handles only 1 attention head, a small building block of an LLM, and the team tested 1 chip.",
+      "external_links": [
+        {
+          "title": "Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days",
+          "url": "https://arxiv.org/pdf/2612.43926"
+        },
+        {
+          "title": "Shared link: x.com/rohanpaul_ai",
+          "url": "https://x.com/rohanpaul_ai"
+        }
+      ],
+      "published_at": "2026-12-31T12:40:33.392000Z",
+      "publication_date_source": "Timestamp encoded in the original LinkedIn post identifier (UTC).",
+      "details": "Rohan Paul summarizes a new Tsinghua paper in which AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising. Agents running GPT-5.5 and Claude Opus 4.7 wrote the chip's code, its tests, and most of its physical layout, while the 2 designers set the goals, chose the architecture, and reviewed each stage. He reports the finished chip matched the expected answer on all 2,097,152 recorded values. It handles only 1 attention head, a small building block of an LLM, and the team tested 1 chip.",
+      "engagement": {
+        "reactions": "5",
+        "comments": "0",
+        "reposts": "0"
+      }
     }
   ]
 }
